@@ -3,6 +3,12 @@ from __future__ import annotations
 
 import datetime as dt
 import os
+import json
+from pathlib import Path
+import requests
+
+snapshot = Path("data/dashboard.json")
+pending = []
 
 from signal_timing_guard import candle_is_closed, should_emit_signal
 import signal_engine
@@ -65,6 +71,7 @@ def _ingest_dashboard(
             if isinstance(result, dict) and all(key in result for key in ("nome", "voto", "motivo", "attivo"))
         ],
     }
+    pending.append(payload)
     if segnale_crypto_binance.invia_dashboard(payload):
         segnale_crypto_binance.log.info("[%s] Dashboard ingest OK | telegram=%s", payload.get("pair", "?"), telegram_status)
     else:
@@ -124,6 +131,9 @@ def controlla_coppia_con_timing_guard(pair: str) -> None:
         segnale_crypto_binance.log.info("[%s] ALERT GATE -> SUPPRESS DUPLICATE", pair)
         return
 
+    if os.getenv("DASHBOARD_ONLY") == "1":
+        _ingest_dashboard(record, analysis, "NOT_SENT")
+        return
     testo = segnale_crypto_binance.costruisci_report(pair, analysis)
     telegram_status = "SENT" if segnale_crypto_binance.invia_telegram(testo, pair) else "FAILED"
     if telegram_status == "SENT":
@@ -138,9 +148,51 @@ def controlla_coppia_con_timing_guard(pair: str) -> None:
 
 segnale_crypto_binance.controlla_coppia = controlla_coppia_con_timing_guard
 
-if __name__ == "__main__":
+def restore():
+    if not snapshot.exists():
+        return
+    try:
+        previous = json.loads(snapshot.read_text(encoding="utf8"))
+        if not isinstance(previous, list) or not all(isinstance(x, dict) for x in previous):
+            raise ValueError
+    except (OSError, ValueError):
+        segnale_crypto_binance.log.warning("Invalid dashboard snapshot")
+        return
+    pending.extend(previous[-200:])
+    bot = segnale_crypto_binance
+    if not bot.DASHBOARD_URL or not bot.DASHBOARD_INGEST_TOKEN:
+        return
+    try:
+        response = requests.get(bot.DASHBOARD_URL + "/api/history", timeout=(5, 75))
+        response.raise_for_status()
+        history = response.json()
+        if isinstance(history, list) and pending:
+            response = requests.post(
+                bot.DASHBOARD_URL + "/api/ingest",
+                headers={"X-Dashboard-Token": bot.DASHBOARD_INGEST_TOKEN},
+                json={"restore": pending}, timeout=(5, 20), allow_redirects=False,
+            )
+            response.raise_for_status()
+            bot.log.info("Dashboard snapshot synchronized")
+    except (requests.RequestException, ValueError):
+        bot.log.warning("Dashboard unavailable during recovery")
+
+
+def main():
+    if signal_engine.MODALITA_TEST:
+        if not segnale_crypto_binance.invia_telegram("Test Telegram Trading System"):
+            raise SystemExit("Telegram test failed")
+        return
+    restore()
     for pair in segnale_crypto_binance.COPPIE_MONITORATE:
         try:
             controlla_coppia_con_timing_guard(pair)
         except Exception as exc:
             segnale_crypto_binance.log.exception("[%s] Errore controllo: %s", pair, exc)
+    if pending:
+        snapshot.parent.mkdir(exist_ok=True)
+        snapshot.write_text(json.dumps(pending[-200:]), encoding="utf8")
+
+
+if __name__ == "__main__":
+    main()
