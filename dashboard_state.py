@@ -74,6 +74,15 @@ def _append_record(state, record):
         telegram["last_alert"] = record
 
 
+def restore_history(records):
+    state = read_state()
+    merged = {(r["timestamp"], r["pair"]): r for r in records + state["history"]}
+    state["history"] = []
+    for key in sorted(merged)[-MAX_HISTORY:]:
+        _append_record(state, merged[key])
+    _write_state(state)
+
+
 def save_ingested_record(record):
     """Persist un record V2.2 già prodotto dal runner remoto.
 
