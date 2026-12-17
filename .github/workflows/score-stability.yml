@@ -30,9 +30,43 @@ jobs:
       - name: Run fresh six-month replay
         run: python historical_engine_runner.py
       - name: Run 1h score stability analysis
-        run: python research/score_stability_1h.py
-      - name: Validate output
-        run: python -m json.tool research/score_stability_1h_results.json > /dev/null
+        run: python -m research.score_stability_1h
+      - name: Verify the 1h report against this replay and summarize the evidence
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          from research_quality_gate import evaluate
+
+          replay = json.loads(Path("backtest_results.json").read_text(encoding="utf-8"))
+          report = json.loads(Path("research/score_stability_1h_results.json").read_text(encoding="utf-8"))
+          hourly = replay["timeframes"]["1h"]
+          analysis = report["analysis"]
+          if report["timeframe"] != "1h" or any(
+              report[k] != replay[k] for k in ("symbol", "generated_at", "history_days")
+          ):
+              raise SystemExit("Report does not belong to this 1h replay")
+          if not hourly["records"] or analysis["signals"] != len(hourly["records"]):
+              raise SystemExit("Missing or incomplete 1h sample")
+          if analysis != replay["score_stability"]["timeframes"]["1h"]:
+              raise SystemExit("Score analysis differs from the replay")
+          for part in ("train", "validation", "oos"):
+              if analysis["partitions"][part]["closed"] != hourly[part]["closed"]:
+                  raise SystemExit(f"Closed trade count mismatch in {part}")
+
+          gate = evaluate(hourly["oos"])
+          stats = analysis["stability"]
+          summary = (
+              f"### {report['symbol']} 1h — research only\n\n"
+              f"- Score stability: {stats['research_status']}\n"
+              f"- Positive lift windows: {stats['walk_forward_positive_lift_windows']}/{stats['walk_forward_windows']}\n"
+              f"- Closed out-of-sample trades: {gate['oos_closed']} (minimum {gate['min_oos_trades']})\n"
+              f"- Out-of-sample check: {gate['status']} — {gate['reason']}\n"
+          )
+          print(summary)
+          Path(os.environ["GITHUB_STEP_SUMMARY"]).write_text(summary, encoding="utf-8")
+          PY
       - name: Upload score stability artifact
         uses: actions/upload-artifact@v4
         with:
