@@ -17,6 +17,10 @@ concurrency:
 
 jobs:
   controlla-segnale:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'schedule' || vars.EXTERNAL_SCHEDULER != '1')
+    permissions:
+      actions: read
+      contents: read
     runs-on: ubuntu-latest
     steps:
       - name: Scarica il codice del repository
@@ -46,6 +50,7 @@ jobs:
             crypto-universe-v1-
 
       - name: Scopri universo crypto dinamico con cache
+        if: ${{ !inputs.modalita_test }}
         env:
           CRYPTO_TOP_N: 10
           DYNAMIC_CRYPTO_UNIVERSE: 1
@@ -55,6 +60,17 @@ jobs:
           PAIRS=$(python crypto_universe_cache.py)
           echo "PAIRS=$PAIRS" >> "$GITHUB_ENV"
           echo "Universo crypto: $PAIRS"
+
+      - name: Restore dashboard snapshot
+        if: ${{ !inputs.modalita_test }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=dashboard-state&per_page=50" --jq '[.artifacts[] | select(.expired == false and .workflow_run.head_branch == "main" and .workflow_run.head_repository_id == .workflow_run.repository_id)][0].workflow_run.id // empty')
+          if [ -n "$id" ]; then
+            gh run download "$id" -n dashboard-state -D data
+          fi
 
       - name: Esegui il controllo del segnale
         env:
@@ -67,7 +83,17 @@ jobs:
           MODALITA_TEST: ${{ inputs.modalita_test && '1' || '0' }}
         run: python run_signal_guard.py
 
+      - name: Save dashboard snapshot
+        if: ${{ !inputs.modalita_test }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: dashboard-state
+          path: data/dashboard.json
+          retention-days: 14
+          if-no-files-found: error
+
       - name: Conserva journal completo dei segnali live
+        if: ${{ !inputs.modalita_test }}
         uses: actions/upload-artifact@v4
         with:
           name: live-signal-journal-${{ github.run_id }}
