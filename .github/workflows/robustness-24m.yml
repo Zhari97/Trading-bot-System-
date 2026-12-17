@@ -1,0 +1,37 @@
+name: 24-month hourly research
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'validation/**'
+      - '.github/workflows/robustness-24m.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  robustness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Verify the replay and simulator
+        run: |
+          python -m compileall -q .
+          python -m unittest discover -s tests
+          python -m unittest discover -s paper
+          python -m unittest discover -s validation -v
+      - name: Run one 24-month comparison
+        run: python -m validation.robustness
+      - uses: actions/upload-artifact@v4
+        with:
+          name: robustness-24m-${{ github.run_id }}
+          path: robustness_24m.json
+          if-no-files-found: error
+          retention-days: 30
