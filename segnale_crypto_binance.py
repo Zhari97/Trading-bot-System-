@@ -15,11 +15,9 @@ from api_budget import guard_requests
 
 guard_requests()
 
-from dashboard_state import save_analysis
 from signal_engine import (
     COPPIE_MONITORATE,
     INTERVAL_MIN,
-    MODALITA_TEST,
     TELEGRAM_BOT_TOKEN,
     TELEGRAM_CHAT_ID,
     analizza_coppia,
@@ -32,14 +30,6 @@ log = logging.getLogger("segnale_crypto")
 
 DASHBOARD_URL = os.environ.get("DASHBOARD_URL", "").strip().rstrip("/")
 DASHBOARD_INGEST_TOKEN = os.environ.get("DASHBOARD_INGEST_TOKEN", "")
-
-
-def salva_stato_dashboard(analisi: dict, *args, **kwargs) -> dict:
-    try:
-        return save_analysis(analisi, *args, **kwargs)
-    except Exception as e:
-        log.error("Errore persistenza dashboard locale: %s", e)
-        return None
 
 
 def registra_segnale_live(pair: str, analisi: dict, trade_plan: dict | None = None) -> dict | None:
