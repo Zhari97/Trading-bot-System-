@@ -235,7 +235,15 @@ def api_ingest():
     provided = request.headers.get("X-Dashboard-Token", "")
     if not expected or not hmac.compare_digest(provided, expected): return jsonify({"status": "unauthorized"}), 401
     try:
-        clean = _valida_ingest_payload(request.get_json(silent=True)); save_ingested_record(clean)
+        data = request.get_json(silent=True)
+        if isinstance(data, dict) and "restore" in data:
+            from dashboard_state import restore_history
+            batch = data["restore"]
+            if not isinstance(batch, list) or not 1 <= len(batch) <= 200:
+                raise ValueError("Invalid history")
+            restore_history([_valida_ingest_payload(row) for row in batch])
+            return jsonify(status="ok"), 200
+        clean = _valida_ingest_payload(data); save_ingested_record(clean)
         return jsonify({"status": "ok", "pair": clean["pair"], "classification": clean["classification"]}), 200
     except ValueError as exc: return jsonify({"status": "invalid", "error": str(exc)}), 400
     except Exception:
