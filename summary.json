@@ -1,0 +1,74 @@
+{
+  "signals": 0,
+  "outcome_errors": 0,
+  "latest_signal_timestamp_utc": null,
+  "ready_by_horizon": {
+    "1h": {
+      "count": 0,
+      "pending_count": 0,
+      "incomplete_count": 0,
+      "coverage_pct": null,
+      "mean_return_pct": null,
+      "positive_count": 0,
+      "negative_count": 0,
+      "mean_mfe_pct": null,
+      "mean_mae_pct": null
+    },
+    "4h": {
+      "count": 0,
+      "pending_count": 0,
+      "incomplete_count": 0,
+      "coverage_pct": null,
+      "mean_return_pct": null,
+      "positive_count": 0,
+      "negative_count": 0,
+      "mean_mfe_pct": null,
+      "mean_mae_pct": null
+    },
+    "12h": {
+      "count": 0,
+      "pending_count": 0,
+      "incomplete_count": 0,
+      "coverage_pct": null,
+      "mean_return_pct": null,
+      "positive_count": 0,
+      "negative_count": 0,
+      "mean_mfe_pct": null,
+      "mean_mae_pct": null
+    },
+    "24h": {
+      "count": 0,
+      "pending_count": 0,
+      "incomplete_count": 0,
+      "coverage_pct": null,
+      "mean_return_pct": null,
+      "positive_count": 0,
+      "negative_count": 0,
+      "mean_mfe_pct": null,
+      "mean_mae_pct": null
+    }
+  },
+  "by_direction": {},
+  "by_level": {},
+  "by_pair": {},
+  "by_score_bucket": {},
+  "paper": {
+    "started_at": "2026-12-18T09:46:47.778631+00:00",
+    "initial_eur": 1000.0,
+    "balance_eur": 1000.0,
+    "net_eur": 0.0,
+    "costs_eur": 0.0,
+    "cost_pct": 0.9000000000000001,
+    "allocation_pct": 5.0,
+    "plans": 0,
+    "closed": 0,
+    "target": 100,
+    "wins": 0,
+    "win_rate_pct": null,
+    "profit_factor": null,
+    "max_drawdown_pct": null,
+    "counts": {},
+    "recent": []
+  },
+  "evaluated_at_utc": "2026-12-18T09:46:47.778631+00:00"
+}
