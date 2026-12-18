@@ -16,11 +16,13 @@ from pathlib import Path
 
 import requests
 
+from paper_trading import closed_window, reconcile, resolve_plan
+
 REPO = os.environ.get("GITHUB_REPOSITORY", "").strip()
 TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 INTERVAL_MIN = int(os.environ.get("INTERVAL_MIN", "15"))
 HORIZONS_H = (1, 4, 12, 24)
-MAX_ARTIFACTS = int(os.environ.get("OUTCOME_MAX_ARTIFACTS", "100"))
+PAPER_BRANCH = os.environ.get("PAPER_BRANCH")
 OUT_DIR = Path("data/outcomes")
 OUT_JSONL = OUT_DIR / "signal_outcomes.jsonl"
 OUT_SUMMARY = OUT_DIR / "summary.json"
@@ -39,22 +41,35 @@ def _github_get(url: str, **params):
     return r.json()
 
 
-def collect_signal_records() -> list[dict]:
+def journal_artifacts(since):
+    # Other workflows share the listing. Never confuse 100 artifacts with 100 scans.
+    page = 1
+    seen = set()
+    while True:
+        batch = _github_get(
+            f"https://api.github.com/repos/{REPO}/actions/artifacts", per_page=100, page=page,
+        ).get("artifacts", [])
+        for item in batch:
+            if _parse_ts(item["created_at"]) < since:
+                return
+            run = item.get("workflow_run") or {}
+            if (not item["name"].startswith("live-signal-journal-") or item["expired"]
+                    or run.get("head_branch") != "main" or not run.get("repository_id")
+                    or run.get("head_repository_id") != run["repository_id"] or item["id"] in seen):
+                continue
+            seen.add(item["id"])
+            yield item
+        if len(batch) < 100:
+            return
+        page += 1
+
+
+def collect_signal_records(since) -> list[dict]:
     if not REPO or not TOKEN:
         raise RuntimeError("GITHUB_REPOSITORY/GITHUB_TOKEN required")
 
-    artifacts = _github_get(
-        f"https://api.github.com/repos/{REPO}/actions/artifacts",
-        per_page=100,
-    ).get("artifacts", [])
-
     records = {}
-    for artifact in artifacts:
-        name = str(artifact.get("name", ""))
-        if not name.startswith("live-signal-journal-") or artifact.get("expired"):
-            continue
-        if len(records) >= MAX_ARTIFACTS * 10:
-            break
+    for artifact in journal_artifacts(since):
         archive = SESSION.get(artifact["archive_download_url"], timeout=30)
         archive.raise_for_status()
         with zipfile.ZipFile(io.BytesIO(archive.content)) as zf:
@@ -72,7 +87,7 @@ def collect_signal_records() -> list[dict]:
 
 
 def fetch_ohlc(pair: str, interval_min: int) -> list[dict]:
-    r = SESSION.get(
+    r = requests.get(
         "https://api.kraken.com/0/public/OHLC",
         params={"pair": pair, "interval": interval_min},
         timeout=20,
@@ -86,6 +101,7 @@ def fetch_ohlc(pair: str, interval_min: int) -> list[dict]:
     return [
         {
             "ts": int(c[0]),
+            "open": float(c[1]),
             "high": float(c[2]),
             "low": float(c[3]),
             "close": float(c[4]),
@@ -106,11 +122,8 @@ def evaluate_signal(signal: dict, candles: list[dict], now: datetime) -> dict:
     entry = float(signal.get("price", 0) or 0)
     direction = str(signal.get("direction", "NEUTRO")).upper()
     interval = timedelta(minutes=INTERVAL_MIN)
-    future = [
-        c for c in candles
-        if datetime.fromtimestamp(c["ts"], tz=timezone.utc) >= ts
-        and datetime.fromtimestamp(c["ts"], tz=timezone.utc) + interval <= now
-    ]
+    step = INTERVAL_MIN * 60
+    start, future, gap = closed_window(signal["timestamp_utc"], candles, now, step)
     result = dict(signal)
     result["evaluated_at_utc"] = now.isoformat()
     result["outcomes"] = {}
@@ -126,7 +139,10 @@ def evaluate_signal(signal: dict, candles: list[dict], now: datetime) -> dict:
         )
         key = f"{hours}h"
         if horizon_candle is None:
-            result["outcomes"][key] = {"status": "PENDING"}
+            # A late final bar is still pending. Mark holes once later data is available.
+            missing = gap and any(start + hours * 3600 <= c["ts"] + step <= now.timestamp()
+                                  for c in candles)
+            result["outcomes"][key] = {"status": "INCOMPLETE" if missing else "PENDING"}
             continue
 
         window = [c for c in future if c["ts"] <= horizon_candle["ts"]]
@@ -153,12 +169,7 @@ def evaluate_signal(signal: dict, candles: list[dict], now: datetime) -> dict:
 
     plan = signal.get("trade_plan") or {}
     if plan and direction in ("LONG", "SHORT"):
-        tp = float(plan.get("take_profit", 0) or 0)
-        sl = float(plan.get("stop_loss", 0) or 0)
-        if tp and sl:
-            tp_hit = any((c["high"] >= tp if direction == "LONG" else c["low"] <= tp) for c in future)
-            sl_hit = any((c["low"] <= sl if direction == "LONG" else c["high"] >= sl) for c in future)
-            result["trade_plan_outcome"] = {"tp_hit": tp_hit, "sl_hit": sl_hit}
+        result["trade_plan_outcome"] = resolve_plan(signal, start, future, gap, step)
     return result
 
 
@@ -255,6 +266,7 @@ def build_summary(rows: list[dict]) -> dict:
         summary["ready_by_horizon"][f"{h}h"] = {
             "count": len(values),
             "pending_count": pending_count,
+            "incomplete_count": sum(o.get("status") == "INCOMPLETE" for o in horizon_outcomes),
             "coverage_pct": 100 * len(values) / len(rows) if rows else None,
             "mean_return_pct": sum(values) / len(values) if values else None,
             "positive_count": sum(v > 0 for v in values),
@@ -276,31 +288,68 @@ def build_summary(rows: list[dict]) -> dict:
     return summary
 
 
+def archive_file(name):
+    response = SESSION.get(
+        f"https://api.github.com/repos/{REPO}/contents/{name}",
+        params={"ref": PAPER_BRANCH}, headers={"Accept": "application/vnd.github.raw+json"},
+        timeout=30,
+    )
+    response.raise_for_status()
+    return response.content
+
+
 def main() -> None:
     now = datetime.now(timezone.utc)
-    records = collect_signal_records()
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    since = now - timedelta(hours=36)
+    ledger = OUT_DIR / "events.jsonl"
+    if PAPER_BRANCH:
+        if INTERVAL_MIN != 15:
+            raise ValueError("Paper tracking requires 15m candles")
+        ledger.write_bytes(archive_file("events.jsonl"))
+        previous = json.loads(archive_file("summary.json"))
+        last = _parse_ts(previous["evaluated_at_utc"])
+        since = min(since, last - timedelta(hours=1))
+        if now - last > timedelta(days=7):
+            print("::warning::Paper archive needs review: over 7 days without updates")
+            since = now - timedelta(days=7)
+    records = collect_signal_records(since)
     cache = {}
+
+    def prices(pair):
+        if pair not in cache:
+            try:
+                cache[pair] = fetch_ohlc(pair, INTERVAL_MIN)
+            except (requests.RequestException, ValueError, RuntimeError, KeyError, StopIteration, IndexError):
+                print(f"::warning::Market data unavailable for {pair}")
+                cache[pair] = []
+            time.sleep(1)
+        return cache[pair]
+
     rows = []
     for signal in records:
         pair = str(signal.get("pair", "")).upper()
         if not pair:
             continue
         try:
-            if pair not in cache:
-                cache[pair] = fetch_ohlc(pair, INTERVAL_MIN)
-            rows.append(evaluate_signal(signal, cache[pair], now))
-        except Exception as exc:
-            row = dict(signal)
-            row["outcomes"] = {"error": str(exc)}
-            rows.append(row)
-        time.sleep(0.05)
+            candles = prices(pair)
+            if not candles:
+                raise ValueError("Market data unavailable")
+            rows.append(evaluate_signal(signal, candles, now))
+        except (ValueError, KeyError, TypeError, ArithmeticError) as exc:
+            rows.append(dict(signal, outcomes={"error": str(exc)}))
 
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    summary = build_summary(rows)
+    summary["evaluated_at_utc"] = now.isoformat()
+    if PAPER_BRANCH:
+        paper = reconcile(ledger, records, prices, now)
+        summary["paper"] = paper
+        print(f"Paper simulation: {paper['closed']}/{paper['target']} closed, {paper['plans']} plans")
     with OUT_JSONL.open("w", encoding="utf-8") as fh:
         for row in rows:
-            fh.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n")
-    OUT_SUMMARY.write_text(json.dumps(build_summary(rows), ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Outcome tracker: {len(rows)} unique signals; artifacts scanned from recent retention window.")
+            fh.write(json.dumps(row, ensure_ascii=False, separators=(",", ":"), allow_nan=False) + "\n")
+    OUT_SUMMARY.write_text(json.dumps(summary, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf-8")
+    print(f"Outcome tracker: {len(rows)} unique signals; since {since.isoformat()}")
 
 
 if __name__ == "__main__":

@@ -6,6 +6,7 @@ import io
 import json
 import logging
 import os
+import time
 import zipfile
 from pathlib import Path
 
@@ -176,6 +177,33 @@ OUTCOME_FILE = Path(os.environ.get("OUTCOME_SUMMARY_FILE", "data/outcomes/summar
 GITHUB_REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "").strip()
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 
+
+# This public project publishes a credential-free summary on a data-only branch.
+# A local summary still takes precedence, e.g. for offline research.
+_summary_cache = (0, None)
+
+
+def _paper_summary():
+    global _summary_cache
+    until, summary = _summary_cache
+    if time.monotonic() < until:
+        return summary
+    repo = GITHUB_REPOSITORY or "Zhari97/Trading-bot-System-"
+    try:
+        response = requests.get(
+            f"https://raw.githubusercontent.com/{repo}/paper-history/summary.json",
+            timeout=5,
+        )
+        response.raise_for_status()
+        data = response.json()
+        if isinstance(data, dict) and isinstance(data.get("paper"), dict):
+            _summary_cache = (time.monotonic() + 120, data)
+            return data
+    except (requests.RequestException, ValueError):
+        log.warning("Riepilogo simulazione non disponibile")
+    return None
+
+
 def _read_latest_outcome_artifact():
     if not GITHUB_REPOSITORY or not GITHUB_TOKEN:
         return None
@@ -210,11 +238,12 @@ def api_outcomes():
         if OUTCOME_FILE.exists():
             data = json.loads(OUTCOME_FILE.read_text(encoding="utf-8"))
         if not isinstance(data, dict):
+            data = _paper_summary()
+        if not isinstance(data, dict):
             data = _read_latest_outcome_artifact()
         if not isinstance(data, dict):
             return jsonify({"status": "not_ready", "signals": 0, "ready_by_horizon": {}}), 200
-        data["status"] = "ready"
-        return jsonify(data), 200
+        return jsonify(dict(data, status="ready")), 200
     except (OSError, json.JSONDecodeError, requests.RequestException, zipfile.BadZipFile):
         log.exception("Impossibile leggere gli outcome")
         return jsonify({"status": "error", "signals": 0, "ready_by_horizon": {}}), 500

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trading Bot — Quant Control Room</title><link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}?v=20260827-1"></head>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trading Bot — Quant Control Room</title><link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}?v=20261218-2"></head>
 <body>
 <main>
 <header class="hero"><div><p class="eyebrow">QUANT RESEARCH · LIVE CONTROL ROOM</p><h1>Trading Bot</h1><div class="subtitle">Dal mercato alla decisione — visualizzazione dei dati reali del motore.</div></div><div class="online"><i></i><span id="status">● ONLINE</span></div></header>
@@ -18,6 +18,33 @@
  <article class="card live-card"><div class="section-kicker">LIVE ENGINE</div><div id="live-summary">Caricamento…</div><div class="live-bars"><span></span><span></span><span></span><span></span><span></span><span></span></div></article>
 </section>
 
+<section class="card paper" aria-labelledby="paper-title">
+ <div class="card-head">
+  <div><div class="section-kicker">SIMULAZIONE · NESSUN ORDINE REALE</div>
+   <h2 id="paper-title">Portafoglio virtuale</h2></div>
+  <span id="paper-asof">In attesa del registro</span>
+ </div>
+ <div id="paper-panel" hidden>
+  <dl class="paper-stats">
+   <div><dt>Saldo realizzato</dt><dd id="paper-balance">—</dd></div>
+   <div><dt>Risultato netto</dt><dd id="paper-net">—</dd></div>
+   <div><dt>Win rate netto</dt><dd id="paper-win">—</dd></div>
+   <div><dt>Profit factor</dt><dd id="paper-pf">—</dd></div>
+   <div><dt>Drawdown max</dt><dd id="paper-dd">—</dd></div>
+  </dl>
+  <label for="paper-progress" id="paper-count"></label>
+  <progress id="paper-progress" value="0" max="100"></progress>
+  <p id="paper-states"></p>
+  <div class="table" id="paper-log" hidden><table>
+   <thead><tr><th>Segnale</th><th>Coppia</th><th>Direzione</th><th>Esito</th><th>Netto</th></tr></thead>
+   <tbody id="paper-rows"></tbody>
+  </table></div>
+  <details><summary>Regole e costi della simulazione</summary>
+   <p id="paper-model"></p>
+   <p>Un piano FORTE per coppia alla volta. Ingresso all’apertura della prima candela intera di 15 minuti solo nella zona prevista. Uscita al primo target o stop, oppure dopo 24 ore. Gli esiti incerti e i dati incompleti non entrano nelle statistiche. Le misure usano le sole chiusure, senza cambio valutario né finanziamento degli short. Il profit factor resta vuoto se mancano perdite nette.</p>
+  </details>
+ </div>
+</section>
 <section class="grid">
  <article class="card stat"><div class="section-kicker">ENGINE</div><strong id="engine-state">—</strong><small id="engine-detail">waiting for telemetry</small></article>
  <article class="card stat"><div class="section-kicker">RESEARCH STATE</div><strong id="research-state" class="warn">—</strong><small>evidence classification</small></article>
@@ -49,4 +76,4 @@
 
  <article class="card span-12 research-note"><div class="section-kicker">RESEARCH DISCIPLINE</div><h2>Stato della ricerca</h2><p id="research-meta">In attesa dell'ultimo risultato pubblicato.</p><div class="research-rules"><span class="r robust">ROBUST</span><span class="r promising">PROMISING · UNSTABLE</span><span class="r none">NO STABLE EDGE</span></div></article>
 </section>
-</main><script src="{{ url_for('static', filename='dashboard.js') }}?v=20261016-1"></script></body></html>
+</main><script src="{{ url_for('static', filename='dashboard.js') }}?v=20261218-2"></script></body></html>

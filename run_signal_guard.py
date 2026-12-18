@@ -86,9 +86,6 @@ def controlla_coppia_con_timing_guard(pair: str) -> None:
         return
     c = analysis["classificazione"]
     trade_plan = costruisci_trade_plan(analysis)
-    # Research journal records every computed live analysis before alert gating.
-    # This does not change whether an alert is emitted or sent.
-    record = segnale_crypto_binance.registra_segnale_live(pair, analysis, trade_plan)
     last = segnale_crypto_binance.recupera_ultimo_alert_inviato(pair)
     last_key = None
     if last:
@@ -101,6 +98,14 @@ def controlla_coppia_con_timing_guard(pair: str) -> None:
         float(analysis["confluenza"]),
         last_key,
     )
+    duplicate = bool(signal_decision.accepted and c.get("alert_automatico") and last
+                     and segnale_crypto_binance.alert_duplicato(analysis, last))
+    # Keep every analysis, including blocked signals. Attach eligibility to the
+    # journal copy only, independent of dashboard delivery or Telegram settings.
+    journal = dict(analysis, signal_candle_utc=candle_open.astimezone(dt.timezone.utc).isoformat(),
+                   paper_eligible=bool(signal_decision.accepted and c.get("alert_automatico")
+                                       and not duplicate and trade_plan))
+    record = segnale_crypto_binance.registra_segnale_live(pair, journal, trade_plan)
     if not signal_decision.accepted:
         _ingest_dashboard(
             record,
@@ -120,7 +125,7 @@ def controlla_coppia_con_timing_guard(pair: str) -> None:
         )
         return
 
-    if last and segnale_crypto_binance.alert_duplicato(analysis, last):
+    if duplicate:
         _ingest_dashboard(
             record,
             analysis,

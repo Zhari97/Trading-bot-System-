@@ -32,6 +32,8 @@ def build_signal_record(pair: str, analysis: dict, trade_plan: dict | None = Non
     return {
         "timestamp_utc": datetime.now(timezone.utc).isoformat(),
         "pair": pair,
+        "signal_candle_utc": analysis.get("signal_candle_utc"),
+        "paper_eligible": analysis.get("paper_eligible") is True,
         "price": float(analysis.get("prezzo", 0)),
         "level": c.get("livello", "WATCH"),
         "direction": c.get("direzione", "NEUTRO"),

@@ -17,8 +17,49 @@ function compactRows(groups){
  return Object.entries(groups||{}).sort((a,b)=>(b[1].ready_1h||0)-(a[1].ready_1h||0)).slice(0,12).map(([name,v])=>`<tr><td><b>${esc(name)}</b></td><td>${esc(v.ready_1h)}</td><td>${pct(v.positive_rate_1h_pct)}</td><td>${pct(v.mean_return_1h_pct)}</td></tr>`).join('')||'<tr><td colspan="4">Nessun outcome pronto.</td></tr>';
 }
 
+const euro = new Intl.NumberFormat('it-IT', {style:'currency',currency:'EUR',useGrouping:'always'});
+function showPaper(summary) {
+ const el = key => document.getElementById('paper-' + key);
+ const p = summary?.paper;
+ el('panel').hidden = !p;
+ if (!p) {
+  el('asof').textContent = 'Registro non disponibile';
+  return;
+ }
+ const age = Date.now() - Date.parse(summary.evaluated_at_utc);
+ el('asof').textContent = (age > 6 * 3600000 ? 'Dati da aggiornare · ' : 'Aggiornato il ') + date(summary.evaluated_at_utc);
+ el('balance').textContent = euro.format(p.balance_eur);
+ el('net').textContent = euro.format(p.net_eur);
+ el('win').textContent = pct(p.win_rate_pct);
+ el('pf').textContent = num(p.profit_factor);
+ el('dd').textContent = pct(p.max_drawdown_pct);
+ el('progress').max = p.target;
+ el('progress').value = Math.min(p.closed, p.target);
+ el('count').textContent = p.closed + ' / ' + p.target + ' chiusure · ' +
+   (p.closed < p.target ? 'Campione in raccolta' : 'Campione da valutare');
+ const names = {TP:'Target',SL:'Stop',TIMEOUT:'Scadenza 24 h',PENDING:'In attesa',
+   OPEN:'Aperte',NO_FILL:'Fuori zona',DATA_GAP:'Dati incompleti',INVALID:'Piano errato',
+   AMBIGUOUS:'Ordine incerto',SKIPPED:'Escluse per esposizione'};
+ el('states').textContent = p.plans ?
+   Object.entries(p.counts).map(([k,n]) => (names[k] || k) + ' ' + n).join(' · ') :
+   'Nessun segnale FORTE idoneo dall’avvio della simulazione.';
+ el('log').hidden = !p.recent.length;
+ el('rows').replaceChildren();
+ for (const t of p.recent) {
+  const tr = el('rows').insertRow();
+  for (const value of [date(t.timestamp_utc), t.pair, t.direction, names[t.status] || t.status,
+                       t.pnl_eur == null ? '—' : euro.format(t.pnl_eur)]) {
+   tr.insertCell().textContent = value;
+  }
+ }
+ el('model').textContent = 'Avvio ' + date(p.started_at) + ' con ' + euro.format(p.initial_eur) +
+   '. Fino al ' + pct(p.allocation_pct) + ' del saldo per posizione. Costi ipotizzati per andata e ritorno ' +
+   pct(p.cost_pct) + ' (commissioni, spread e slittamento). Costi sulle chiusure ' + euro.format(p.costs_eur) + '.';
+}
+
 async function refresh(){
- const [s,m,h,x,r,o]=await Promise.all([getJson('/api/status'),getJson('/api/markets'),getJson('/api/history'),getJson('/api/signals'),getJson('/api/research'),getJson('/api/outcomes')]);
+ const [s,m,h,x,r,o]=await Promise.all([getJson('/api/status'),getJson('/api/markets'),getJson('/api/history'),getJson('/api/signals'),getJson('/api/research'),getJson('/api/outcomes').catch(()=>null)]);
+ showPaper(o);
  const markets=Array.isArray(m)?m:(m?.markets&&typeof m.markets==='object'?m.markets:m);const history=Array.isArray(h)?h:(Array.isArray(h?.history)?h.history:[]);const signals=Array.isArray(x)?x:(Array.isArray(x?.signals)?x.signals:[]);const a=Object.values(markets||{});const last=history.at(-1);const q=a[0]||signals[0];
  document.querySelector('#timeframe').textContent=s?.timeframe_minutes!=null?`${s.timeframe_minutes}m`:'15m';const updatedAt=s?.updated_at||last?.timestamp;const ageMs=updatedAt?Date.now()-new Date(updatedAt).getTime():Infinity;const fresh=a.length>0&&Number.isFinite(ageMs)&&ageMs<=30*60*1000;document.querySelector('#updated').textContent=date(updatedAt);document.querySelector('#status').textContent='● '+(fresh?'ONLINE':a.length?'STALE DATA':'NO DATA');document.querySelector('#engine-state').textContent=fresh?'ACTIVE':a.length?'STALE':'WAITING';document.querySelector('#engine-detail').textContent=updatedAt?`${date(updatedAt)} · ${ageMs<=30*60*1000?'fresh':'check scheduled run'}`:'waiting for telemetry';
  document.querySelector('#markets').innerHTML=a.map(card).join('')||'<div class="muted">Nessuna analisi persistita.</div>';
