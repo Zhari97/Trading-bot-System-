@@ -1,0 +1,317 @@
+{
+  "archives": {
+    "2026Q1": "9e0e2d35fcacb0281951ebd5863ec118fd1c30f551b22470021ffcd8c5e49ff4",
+    "2026Q2": "13f1c914f04c047761ea83ef4574abfc4d9e13f03297e625f3efa40e958179f8",
+    "2026Q3": "96daae63c7b3acb522892e1f602f9c564d1a3fb659089d9b0699282f30d41226",
+    "full": "bc273e9027470b07d790a7fa4df9bb43f0dfc527c20c6ecae48402e123e7b1c7"
+  },
+  "ever_selected": [
+    "AAVEUSD",
+    "ADAUSD",
+    "ALGOUSD",
+    "ATOMUSD",
+    "AVAXUSD",
+    "BCHUSD",
+    "BONKUSD",
+    "CRVUSD",
+    "DASHUSD",
+    "DOTUSD",
+    "ENAUSD",
+    "EOSUSD",
+    "ETCUSD",
+    "ETHUSD",
+    "FARTCOINUSD",
+    "FETUSD",
+    "FLOWUSD",
+    "FTMUSD",
+    "ICPUSD",
+    "INJUSD",
+    "KSMUSD",
+    "LINKUSD",
+    "LTCUSD",
+    "MANAUSD",
+    "MATICUSD",
+    "MINAUSD",
+    "NEARUSD",
+    "PEPEUSD",
+    "PUMPUSD",
+    "RNDRUSD",
+    "SCUSD",
+    "SEIUSD",
+    "SHIBUSD",
+    "SOLUSD",
+    "SUIUSD",
+    "SYNUSD",
+    "TAOUSD",
+    "TIAUSD",
+    "TRXUSD",
+    "UNIUSD",
+    "WIFUSD",
+    "XBTUSD",
+    "XCNUSD",
+    "XDGUSD",
+    "XLMUSD",
+    "XMRUSD",
+    "XRPUSD",
+    "XTZUSD",
+    "ZECUSD"
+  ],
+  "no_observed_rule": [
+    "EOSUSD",
+    "FTMUSD",
+    "MATICUSD",
+    "RNDRUSD"
+  ],
+  "pairs": 760,
+  "rules": {
+    "AAVEUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.03"
+    },
+    "ADAUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "20"
+    },
+    "ALGOUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "41"
+    },
+    "ATOMUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "4"
+    },
+    "AVAXUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.5"
+    },
+    "BCHUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.018"
+    },
+    "BONKUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 5,
+      "ordermin": "2500000"
+    },
+    "CRVUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "15"
+    },
+    "DASHUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.15"
+    },
+    "DOTUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "3.9"
+    },
+    "ENAUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 5,
+      "ordermin": "50"
+    },
+    "ETCUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.9"
+    },
+    "ETHUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.002"
+    },
+    "FARTCOINUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 5,
+      "ordermin": "60"
+    },
+    "FETUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "18"
+    },
+    "FLOWUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "350"
+    },
+    "ICPUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "2.5"
+    },
+    "INJUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.8"
+    },
+    "KSMUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "2"
+    },
+    "LINKUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.35"
+    },
+    "LTCUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.08"
+    },
+    "MANAUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "90"
+    },
+    "MINAUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "120"
+    },
+    "NEARUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "1"
+    },
+    "PEPEUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 5,
+      "ordermin": "1100000"
+    },
+    "PUMPUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 5,
+      "ordermin": "1700"
+    },
+    "SCUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "8000"
+    },
+    "SEIUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 5,
+      "ordermin": "130"
+    },
+    "SHIBUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 5,
+      "ordermin": "770000"
+    },
+    "SOLUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.05"
+    },
+    "SUIUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 5,
+      "ordermin": "5"
+    },
+    "SYNUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "50"
+    },
+    "TAOUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 5,
+      "ordermin": "0.025"
+    },
+    "TIAUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 5,
+      "ordermin": "15"
+    },
+    "TRXUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "16"
+    },
+    "UNIUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.7"
+    },
+    "WIFUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 5,
+      "ordermin": "35"
+    },
+    "XBTUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.00006"
+    },
+    "XCNUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "1500"
+    },
+    "XDGUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "50"
+    },
+    "XLMUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "25"
+    },
+    "XMRUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.013"
+    },
+    "XRPUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "4"
+    },
+    "XTZUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "20"
+    },
+    "ZECUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.004"
+    }
+  },
+  "rules_observed": "2026-12-19T22:08:08.662193+00:00",
+  "rules_sha256": "3181e7851c30f267968d7be8633fe13643713709e91f94a022fb9003a7cdd60a",
+  "segments": {
+    "2026Q1": {
+      "absent_15m_member": 4,
+      "daily_usd_members": 580,
+      "fills_available": 559
+    },
+    "2026Q2": {
+      "absent_15m_member": 4,
+      "daily_usd_members": 642,
+      "fills_available": 558
+    },
+    "2026Q3": {
+      "absent_15m_member": 4,
+      "daily_usd_members": 675,
+      "fills_available": 585
+    },
+    "full": {
+      "daily_usd_members": 760,
+      "fills_available": 11557
+    }
+  },
+  "sha256": "4a0bec400272da25bb317ad574aa0ac6eeb54f1f88657df575e06e3d54f5d175"
+}
