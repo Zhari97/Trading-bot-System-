@@ -1,0 +1,284 @@
+{
+  "archives": {
+    "2026Q1": "9e0e2d35fcacb0281951ebd5863ec118fd1c30f551b22470021ffcd8c5e49ff4",
+    "2026Q2": "13f1c914f04c047761ea83ef4574abfc4d9e13f03297e625f3efa40e958179f8",
+    "2026Q3": "96daae63c7b3acb522892e1f602f9c564d1a3fb659089d9b0699282f30d41226",
+    "full": "bc273e9027470b07d790a7fa4df9bb43f0dfc527c20c6ecae48402e123e7b1c7"
+  },
+  "ever_selected": [
+    "ADAEUR",
+    "ALGOEUR",
+    "ATOMEUR",
+    "AVAXEUR",
+    "BCHEUR",
+    "BCHUSD",
+    "DOTEUR",
+    "EOSEUR",
+    "ETCEUR",
+    "ETCUSD",
+    "ETHEUR",
+    "ETHUSD",
+    "FETEUR",
+    "INJEUR",
+    "KAVAEUR",
+    "LINKEUR",
+    "LTCEUR",
+    "LTCUSD",
+    "MANAEUR",
+    "MATICEUR",
+    "NEAREUR",
+    "PEPEEUR",
+    "RNDREUR",
+    "SCEUR",
+    "SHIBEUR",
+    "SOLEUR",
+    "SUIEUR",
+    "SUSHIEUR",
+    "TAOEUR",
+    "TRXEUR",
+    "UNIEUR",
+    "WAVESEUR",
+    "XBTEUR",
+    "XBTUSD",
+    "XDGEUR",
+    "XLMEUR",
+    "XMREUR",
+    "XMRUSD",
+    "XRPEUR",
+    "XTZEUR",
+    "ZECEUR",
+    "ZECUSD"
+  ],
+  "no_rule": [
+    "EOSEUR",
+    "MATICEUR",
+    "RNDREUR",
+    "WAVESEUR"
+  ],
+  "observed": "2026-12-19T22:37:52.278303+00:00",
+  "pairs": 666,
+  "rules": {
+    "ADAEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "20"
+    },
+    "ALGOEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "41"
+    },
+    "ATOMEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "4"
+    },
+    "AVAXEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "0.5"
+    },
+    "BCHEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "0.018"
+    },
+    "BCHUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.018"
+    },
+    "DOTEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "3.9"
+    },
+    "ETCEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "0.9"
+    },
+    "ETCUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.9"
+    },
+    "ETHEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "0.002"
+    },
+    "ETHUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.002"
+    },
+    "FETEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "18"
+    },
+    "INJEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "0.8"
+    },
+    "KAVAEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "200"
+    },
+    "LINKEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "0.35"
+    },
+    "LTCEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "0.08"
+    },
+    "LTCUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.08"
+    },
+    "MANAEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "90"
+    },
+    "NEAREUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "1"
+    },
+    "PEPEEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 5,
+      "ordermin": "1100000"
+    },
+    "SCEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "8000"
+    },
+    "SHIBEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 5,
+      "ordermin": "770000"
+    },
+    "SOLEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "0.05"
+    },
+    "SUIEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 5,
+      "ordermin": "5"
+    },
+    "SUSHIEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "30"
+    },
+    "TAOEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 5,
+      "ordermin": "0.025"
+    },
+    "TRXEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "16"
+    },
+    "UNIEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "0.7"
+    },
+    "XBTEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "0.00006"
+    },
+    "XBTUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.00006"
+    },
+    "XDGEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "50"
+    },
+    "XLMEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "25"
+    },
+    "XMREUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "0.013"
+    },
+    "XMRUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.013"
+    },
+    "XRPEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "4"
+    },
+    "XTZEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "20"
+    },
+    "ZECEUR": {
+      "costmin": "0.45",
+      "lot_decimals": 8,
+      "ordermin": "0.004"
+    },
+    "ZECUSD": {
+      "costmin": "0.5",
+      "lot_decimals": 8,
+      "ordermin": "0.004"
+    }
+  },
+  "rules_sha256": "075a5345a250f331bd1857868b3c722fa93734ab0d24b90565870399112a922e",
+  "segments": {
+    "eur_2026Q1": {
+      "available_openings": 359,
+      "dates": 13,
+      "missing_15m": 4,
+      "pairs": 500
+    },
+    "eur_2026Q2": {
+      "available_openings": 355,
+      "dates": 13,
+      "missing_15m": 4,
+      "pairs": 537
+    },
+    "eur_2026Q3": {
+      "available_openings": 370,
+      "dates": 13,
+      "missing_15m": 4,
+      "pairs": 535
+    },
+    "eur_full": {
+      "available_openings": 8869,
+      "dates": 365,
+      "pairs": 649
+    },
+    "usd_early": {
+      "available_openings": 680,
+      "dates": 105,
+      "pairs": 760
+    }
+  },
+  "sha256": "95fe87079a7007a0adda8eae50d7c48c131657537dee62b93823278734c5eb6a"
+}
