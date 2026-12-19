@@ -1,0 +1,46 @@
+name: V3.4 EUR forward
+on:
+  push:
+    branches: [study/kraken-v34-forward]
+    paths: [quant_lab/sizing/forward_date.txt]
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: v34-eur-observe
+  cancel-in-progress: false
+
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Dipendenze e verifiche
+        run: |
+          python -m pip install -q -r requirements.txt
+          python -m unittest quant_lab.sizing.test_sizing
+      - name: Recupera l'ultima osservazione valida
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          prior=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?branch=study%2Fkraken-v34-forward&status=success&per_page=30" --jq '[.workflow_runs[] | select(.name=="V3.4 EUR forward")][0].id // empty')
+          if [ -n "$prior" ]; then
+            gh run download "$prior" -n sizing-forward -D previous
+          fi
+      - name: Ricalcola le settimane concluse e verifica i saldi
+        run: python -u -m quant_lab.sizing.forward
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sizing-forward
+          path: sizing-forward/
+          retention-days: 90
+          if-no-files-found: error

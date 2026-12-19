@@ -1,0 +1,58 @@
+name: V3.4 executable sizing comparison
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [study/kraken-portfolio]
+    paths:
+      - quant_lab/sizing/*.py
+      - quant_lab/sizing/seed.json
+      - .github/workflows/sizing-study.yml
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Dipendenze
+        run: python -m pip install -q -r requirements.txt pytest
+      - name: Verifica le regole e il simulatore
+        run: python -m pytest -q tests entry_study direction_study shadow_v2 quant_lab
+      - name: Cerca la raccolta pubblica originale
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh run download 50545735279 -n regime-inputs -D regime-inputs; then
+            echo "Archivio temporaneo non disponibile"
+          fi
+          if ! gh run download 50547218360 -n brake-inputs -D brake-inputs; then
+            echo "Archivio intragiornaliero non disponibile"
+          fi
+          if ! gh run download 50548756917 -n selection-inputs -D selection-inputs; then
+            echo "Archivio USD precedente e coppie EUR non disponibili"
+          fi
+      - name: Rigenera i dati scaduti e verifica le impronte
+        run: |
+          python -m quant_lab.regimes.restore_inputs
+          python -m quant_lab.brake.restore
+          python -m quant_lab.selection.restore
+      - name: Confronta i modelli su calendari uguali
+        run: python -m quant_lab.sizing.study
+      - name: Ricostruisci i pesi di rischio e tutti i saldi
+        run: python -m quant_lab.sizing.audit
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sizing-results
+          path: sizing-results/
+          retention-days: 30
+          if-no-files-found: error
