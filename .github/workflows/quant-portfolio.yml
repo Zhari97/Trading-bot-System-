@@ -1,0 +1,49 @@
+name: Quant portfolio study
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [study/kraken-portfolio]
+    paths:
+      - quant_lab/*.py
+      - quant_lab/PROTOCOL.md
+      - .github/workflows/quant-portfolio.yml
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Dipendenze
+        run: python -m pip install -q -r requirements.txt pytest
+      - name: Verifica le strategie e i controlli
+        run: python -m pytest -q tests entry_study direction_study shadow_v2 quant_lab
+      - name: Recupera i dati verificati o rigenerali dalle fonti pubbliche
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if ! gh run download 50544346181 -n weekly-kraken-inputs -D quant-inputs; then
+            python -m quant_lab.capture
+          fi
+      - name: Confronta le tre strategie e ricostruisci i saldi
+        run: |
+          python -m quant_lab.evaluate
+          python -m quant_lab.verify
+          cp quant-inputs/manifest.json quant-results/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: weekly-kraken-results
+          path: quant-results/
+          retention-days: 30
+          if-no-files-found: error
