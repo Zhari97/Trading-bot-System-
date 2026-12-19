@@ -64,9 +64,13 @@ The [January–March 2026 Kraken timing study](entry_study/README.md) is complet
 
 The [July–December 2025 direction study](direction_study/README.md) is complete. There were 427 plans on nine markets with data. HYPE was absent. Four-hour direction accuracy was 199/427 (46.60%) versus a matched expectation of 50.45%. The prespecified one-sided tail share was 0.9664 and the weekly block interval for the difference was −8.30 to +0.69 percentage points. The bot returned −10.67% net and reversing every direction returned −9.37% with 0.90% assumed costs. The original account lost 0.26% even at zero modeled costs. The study is retrospective and does not establish a reliable directional edge. See the [frozen protocol](direction_study/PROTOCOL.md) and [evidence](direction_study/summary.json). No production or control settings changed.
 
+## V2 paired forward experiment, 2026-12-19
+
+The [V2 study](shadow_v2/README.md) runs alongside the original V1. The [prespecified protocol](shadow_v2/PROTOCOL.md) and engine were fixed at 5295390f6112b3e807459afbdfcc0a34a3730f65 before the Q1 diagnostic. Of 65,203 historic evaluations, 320 reached the liquidity check. Historical order books were unavailable, so no return or fill rate was inferred. The [development run](https://github.com/Zhari97/Trading-bot-System-/actions/runs/50538578024) reproduced ten decisions on a recent V1 journal. It is excluded from the paired accounts.
+
 ## Next step
 
-Keep the present strategy as a paper benchmark. If a replacement is developed, prespecify its directional hypothesis and evaluate it alongside the baseline on future data with a separate paper record, measuring both directional skill and net performance. Keep July 2025 through September 2026 out of any new confirmation sample. Do not invert the production signals or promote a model based on the historical comparison.
+Inspect [the paired ledger](https://github.com/Zhari97/Trading-bot-System-/tree/v2-paper), [comparison runs](https://github.com/Zhari97/Trading-bot-System-/actions/workflows/paper-v2.yml) and coverage before interpreting results. The ledger contains two separate paper portfolios with a common start. Review after at least 30 days and 100 closed trades in each portfolio. Assess realized net returns after costs, drawdown, exposure, skipped or ambiguous entries, four-hour direction accuracy and stability over time. Changes to the pinned rules require a separate series. Preserve the existing V1 paper-history ledger. Keep July 2025 through September 2026 outside confirmation and leave real trading and Telegram off.
 
 ## Prior 1h research ideas
 

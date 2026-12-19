@@ -86,11 +86,18 @@ jobs:
           if [[ "$GITHUB_REF" == "refs/heads/main" ]]; then
             cp store/{experiment.json,summary.json,v1.jsonl,v2.jsonl,directions.jsonl} state/
             if [[ -d store/scans ]]; then cp -r store/scans state/; fi
+            source_time=$(python -m shadow_v2.audit state --check-source journal/signal_history.jsonl)
+            if [[ "$source_time" == "before" ]]; then
+              echo "Scansione precedente all'avvio, in attesa di dati nuovi." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            [[ "$source_time" == "new" ]]
           else
             opts+=(--initialize)
           fi
           python -m shadow_v2.collector --root state --journal journal/signal_history.jsonl \
             --run-id "$SOURCE_ID" --source-commit "$SOURCE_SHA" --build "$GITHUB_SHA" "${opts[@]}"
+          python -m shadow_v2.audit state
           cat state/README.md >> "$GITHUB_STEP_SUMMARY"
           if ! jq -e --arg id "$SOURCE_ID" '(.last_run|tostring) == $id' state/summary.json; then
             echo "Scansione già superata o senza candele nuove."

@@ -1,4 +1,5 @@
 """Offline regression scenarios. Never contact an exchange."""
+import json
 import tempfile
 import unittest
 from datetime import datetime, timezone
@@ -7,7 +8,7 @@ from unittest.mock import patch
 
 from kraken_backtest import Timeline
 from paper_trading import STEP, epoch, iso
-from shadow_v2 import collector, forward
+from shadow_v2 import audit, collector, forward
 from shadow_v2.engine import Unavailable, aggregate, decide
 
 PAIR = "ETHUSD"
@@ -177,6 +178,22 @@ class Books(unittest.TestCase):
         extra = dict(self.row, signal_candle_utc=iso(rows[-1]["ts"]), pair="XBTUSD")
         return forward.update(self.root, 2, "a"*40, "b"*40, [extra], {PAIR: rows},
                               {}, clock(start+16*STEP+2))
+
+    def test_scan_time_must_follow_launch(self):
+        journal = self.root/"example.jsonl"
+        journal.write_text(json.dumps(self.row))
+        self.assertTrue(audit.follows_launch(self.root, journal))
+        journal.write_text(json.dumps(dict(self.row, timestamp_utc=iso(1))))
+        self.assertFalse(audit.follows_launch(self.root, journal))
+
+    def test_daily_link_and_totals(self):
+        self.assertEqual(audit.verify_all(self.root), (0, 0))
+        state = self.later(0)
+        self.assertEqual(audit.verify_all(self.root), (2, 2))
+        state["matched"] += 1
+        forward.write(self.root/"summary.json", state)
+        with self.assertRaisesRegex(ValueError, "matched observations"):
+            audit.verify_all(self.root)
 
     def test_settlement_outside_universe(self):
         result = self.later(0)
