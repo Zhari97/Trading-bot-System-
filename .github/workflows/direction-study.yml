@@ -1,0 +1,35 @@
+name: Kraken Direction Study
+on:
+  workflow_dispatch:
+  push:
+    branches: [study/kraken-direction]
+    paths:
+      - direction_study/*.py
+      - direction_study/PROTOCOL.md
+      - .github/workflows/direction-study.yml
+permissions:
+  contents: read
+
+jobs:
+  direction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt pytest
+      - name: Verify the engine
+        run: python -m pytest -q tests entry_study
+      - name: Collect public 15-minute prices
+        run: python -m direction_study.capture
+      - uses: actions/upload-artifact@v4
+        with:
+          name: direction-study-inputs
+          path: direction-inputs/
+          retention-days: 30
+          if-no-files-found: error
