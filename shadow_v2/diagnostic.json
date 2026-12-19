@@ -1,0 +1,112 @@
+{
+  "period_end_exclusive": "2026-04-01T00:00:00+00:00",
+  "mode": "diagnostic_before_book_only",
+  "evaluations": 65203,
+  "first_reasons": {
+    "RANGE": 35788,
+    "EXTREME": 2771,
+    "NO_BREAKOUT": 13613,
+    "LOW_VOLUME": 477,
+    "HOUR_DISAGREES": 11904,
+    "LOW_TURNOVER": 330,
+    "CHECK_BID": 185,
+    "CHECK_ASK": 135
+  },
+  "require_l2": 320,
+  "by_pair": {
+    "BNBUSD": {
+      "RANGE": 2754,
+      "EXTREME": 237,
+      "NO_BREAKOUT": 1071,
+      "LOW_VOLUME": 44,
+      "HOUR_DISAGREES": 1034,
+      "LOW_TURNOVER": 44
+    },
+    "ETHUSD": {
+      "RANGE": 3643,
+      "EXTREME": 382,
+      "NO_BREAKOUT": 1682,
+      "HOUR_DISAGREES": 1425,
+      "CHECK_BID": 23,
+      "LOW_VOLUME": 28,
+      "CHECK_ASK": 17
+    },
+    "HYPEUSD": {
+      "NO_BREAKOUT": 400,
+      "EXTREME": 58,
+      "HOUR_DISAGREES": 321,
+      "RANGE": 1600,
+      "LOW_VOLUME": 12,
+      "LOW_TURNOVER": 22,
+      "CHECK_ASK": 5,
+      "CHECK_BID": 1
+    },
+    "SOLUSD": {
+      "RANGE": 3823,
+      "EXTREME": 288,
+      "NO_BREAKOUT": 1616,
+      "CHECK_ASK": 31,
+      "HOUR_DISAGREES": 1365,
+      "LOW_VOLUME": 34,
+      "CHECK_BID": 40,
+      "LOW_TURNOVER": 3
+    },
+    "TRXUSD": {
+      "NO_BREAKOUT": 1433,
+      "EXTREME": 291,
+      "HOUR_DISAGREES": 1363,
+      "LOW_VOLUME": 112,
+      "RANGE": 3896,
+      "LOW_TURNOVER": 105
+    },
+    "XBTUSD": {
+      "RANGE": 3820,
+      "NO_BREAKOUT": 1480,
+      "EXTREME": 406,
+      "HOUR_DISAGREES": 1397,
+      "CHECK_ASK": 24,
+      "LOW_VOLUME": 32,
+      "CHECK_BID": 41
+    },
+    "XDGUSD": {
+      "RANGE": 4006,
+      "EXTREME": 344,
+      "HOUR_DISAGREES": 1238,
+      "NO_BREAKOUT": 1511,
+      "LOW_VOLUME": 41,
+      "LOW_TURNOVER": 48,
+      "CHECK_ASK": 12
+    },
+    "XMRUSD": {
+      "RANGE": 4414,
+      "EXTREME": 194,
+      "LOW_VOLUME": 68,
+      "NO_BREAKOUT": 1345,
+      "LOW_TURNOVER": 49,
+      "HOUR_DISAGREES": 1090,
+      "CHECK_ASK": 21,
+      "CHECK_BID": 19
+    },
+    "XRPUSD": {
+      "RANGE": 4103,
+      "HOUR_DISAGREES": 1233,
+      "EXTREME": 262,
+      "LOW_VOLUME": 54,
+      "NO_BREAKOUT": 1478,
+      "CHECK_BID": 47,
+      "CHECK_ASK": 18,
+      "LOW_TURNOVER": 5
+    },
+    "ZECUSD": {
+      "NO_BREAKOUT": 1597,
+      "EXTREME": 309,
+      "HOUR_DISAGREES": 1438,
+      "CHECK_BID": 14,
+      "LOW_TURNOVER": 54,
+      "RANGE": 3729,
+      "LOW_VOLUME": 52,
+      "CHECK_ASK": 7
+    }
+  },
+  "input_sha256": "e582ce3543f6e144b34fbdc649f775a042e4a550d5d1768b3ee4b44f9f6d73a5"
+}

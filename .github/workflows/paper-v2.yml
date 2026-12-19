@@ -1,0 +1,158 @@
+name: V2 Paper Comparison
+
+on:
+  workflow_run:
+    workflows: ["Controllo Segnale Crypto"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+  push:
+    branches: [main, study/kraken-v2]
+    paths:
+      - shadow_v2/**
+      - .github/workflows/paper-v2.yml
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: paper-v2-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  compare:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.head_branch == 'main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      source: ${{ steps.scan.outputs.id }}
+      publish: ${{ steps.compare.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Verifica le due strategie e il simulatore
+        run: |
+          python -m pip install -q -r requirements.txt pytest
+          python -m pytest -q tests entry_study direction_study shadow_v2
+      - name: Recupera solo il registro di una scansione riuscita su main
+        id: scan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_ID: ${{ github.event.workflow_run.id }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/actions"
+          id="$SOURCE_ID"
+          if [[ -z "$id" ]]; then
+            id=$(gh api "$api/workflows/segnale-crypto.yml/runs?branch=main&status=success&per_page=5" --jq '.workflow_runs[0].id')
+          fi
+          [[ "$id" =~ ^[0-9]+$ ]]
+          info=$(gh api "$api/runs/$id")
+          jq -e --arg repo "$GITHUB_REPOSITORY" '
+             .path == ".github/workflows/segnale-crypto.yml" and .head_branch == "main" and
+             .head_repository.full_name == $repo and .repository.full_name == $repo and
+             .conclusion == "success" and (.head_sha|test("^[0-9a-f]{40}$"))' <<< "$info"
+          artifact="live-signal-journal-$id"
+          if ! gh api "$api/runs/$id/artifacts" | jq -e --arg name "$artifact" 'any(.artifacts[]; .name == $name and (.expired|not))'; then
+            echo "::warning::Scansione senza registro utilizzabile. Nessun aggiornamento."
+            exit 0
+          fi
+          gh run download "$id" -n "$artifact" -D journal
+          test -s journal/signal_history.jsonl
+          echo "id=$id" >> "$GITHUB_OUTPUT"
+          echo "sha=$(jq -r '.head_sha' <<< "$info")" >> "$GITHUB_OUTPUT"
+      - name: Leggi i due conti di confronto
+        if: github.ref == 'refs/heads/main' && steps.scan.outputs.id != ''
+        uses: actions/checkout@v6
+        with:
+          ref: v2-paper
+          path: store
+          persist-credentials: false
+      - name: Confronta le decisioni e riconcilia gli esiti virtuali
+        if: steps.scan.outputs.id != ''
+        id: compare
+        env:
+          SOURCE_ID: ${{ steps.scan.outputs.id }}
+          SOURCE_SHA: ${{ steps.scan.outputs.sha }}
+        run: |
+          set -euo pipefail
+          opts=()
+          mkdir state
+          if [[ "$GITHUB_REF" == "refs/heads/main" ]]; then
+            cp store/{experiment.json,summary.json,v1.jsonl,v2.jsonl,directions.jsonl} state/
+            if [[ -d store/scans ]]; then cp -r store/scans state/; fi
+          else
+            opts+=(--initialize)
+          fi
+          python -m shadow_v2.collector --root state --journal journal/signal_history.jsonl \
+            --run-id "$SOURCE_ID" --source-commit "$SOURCE_SHA" --build "$GITHUB_SHA" "${opts[@]}"
+          cat state/README.md >> "$GITHUB_STEP_SUMMARY"
+          if ! jq -e --arg id "$SOURCE_ID" '(.last_run|tostring) == $id' state/summary.json; then
+            echo "Scansione già superata o senza candele nuove."
+            exit 0
+          fi
+          if jq -e 'all(.latest[]; has("excluded"))' state/summary.json; then
+            echo "::warning::Nessuna coppia confrontabile. Controllare le cause nel riepilogo."
+          fi
+          day=$(jq -r '.history.day' state/summary.json)
+          [[ "$day" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]
+          mkdir -p outgoing/scans
+          cp state/{experiment.json,summary.json,README.md,v1.jsonl,v2.jsonl,directions.jsonl} outgoing/
+          cp "state/scans/$day.jsonl" outgoing/scans/
+          echo "publish=yes" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: steps.compare.outputs.publish == 'yes'
+        with:
+          name: paired-paper-${{ github.run_id }}-${{ github.run_attempt }}
+          path: outgoing/
+          compression-level: 9
+          retention-days: 1
+          if-no-files-found: error
+
+  archive:
+    needs: compare
+    if: github.ref == 'refs/heads/main' && needs.compare.outputs.publish == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: v2-paper
+      - uses: actions/download-artifact@v4
+        with:
+          name: paired-paper-${{ github.run_id }}-${{ github.run_attempt }}
+          path: incoming
+      - name: Aggiungi solo nuovi eventi al registro separato
+        env:
+          SOURCE_ID: ${{ needs.compare.outputs.source }}
+        run: |
+          set -euo pipefail
+          [[ "$SOURCE_ID" =~ ^[0-9]+$ ]]
+          cmp experiment.json incoming/experiment.json
+          day=$(jq -r '.history.day' incoming/summary.json)
+          [[ "$day" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]
+          jq -e --arg id "$SOURCE_ID" '(.last_run|tostring) == $id and .real_orders == false' incoming/summary.json
+          if [[ "$(jq -r '.last_run' summary.json)" == "$SOURCE_ID" ]]; then exit 0; fi
+          jq -e --slurpfile prev summary.json '.batches == $prev[0].batches + 1' incoming/summary.json
+          jq -e --slurpfile prev summary.json '.payload.previous == $prev[0].history' < <(tail -1 "incoming/scans/$day.jsonl")
+          mkdir -p scans
+          for f in v1.jsonl v2.jsonl directions.jsonl "scans/$day.jsonl"; do
+            if [[ -f "$f" ]]; then cmp -n "$(wc -c < "$f")" "$f" "incoming/$f"; fi
+            cp "incoming/$f" "$f"
+          done
+          cp incoming/{summary.json,README.md} .
+          git add -- v1.jsonl v2.jsonl directions.jsonl "scans/$day.jsonl" summary.json README.md
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Track paired paper observations from scan $SOURCE_ID"
+            git push origin HEAD:refs/heads/v2-paper
+          fi
