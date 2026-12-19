@@ -1,0 +1,49 @@
+{
+  "intervals": {
+    "usd_earlier": {
+      "accounts": 45,
+      "orders": 27796,
+      "fills": 5289
+    },
+    "usd_development": {
+      "accounts": 45,
+      "orders": 39241,
+      "fills": 5894
+    },
+    "usd_recent": {
+      "accounts": 45,
+      "orders": 8966,
+      "fills": 1273
+    },
+    "usd_early": {
+      "accounts": 45,
+      "orders": 3005,
+      "fills": 1049
+    },
+    "eur_earlier": {
+      "accounts": 45,
+      "orders": 25878,
+      "fills": 5271
+    },
+    "eur_development": {
+      "accounts": 45,
+      "orders": 30403,
+      "fills": 6122
+    },
+    "eur_recent": {
+      "accounts": 45,
+      "orders": 8802,
+      "fills": 1485
+    },
+    "usd_extension": {
+      "accounts": 45,
+      "orders": 2697,
+      "fills": 384
+    }
+  },
+  "totals": {
+    "accounts": 360,
+    "orders": 146788,
+    "fills": 26767
+  }
+}

@@ -1,0 +1,1997 @@
+{
+  "research_only": true,
+  "sources": {
+    "original": "4a0bec400272da25bb317ad574aa0ac6eeb54f1f88657df575e06e3d54f5d175",
+    "extension": "f5b4022d5c364821e4a9ad73a95aec7a4ee45790915126b8d780c7cb136bc5f7",
+    "new": "95fe87079a7007a0adda8eae50d7c48c131657537dee62b93823278734c5eb6a",
+    "new_rules": "075a5345a250f331bd1857868b3c722fa93734ab0d24b90565870399112a922e"
+  },
+  "intervals": {
+    "usd_earlier": {
+      "currency": "USD",
+      "weeks": 156,
+      "start": "2019-01-07",
+      "end": "2022-01-03",
+      "accounts": {
+        "100": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 97,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 97,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 97,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 97,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 97,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 97,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": 0.0,
+              "interval95_bp_per_week": [
+                0.0,
+                0.0
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": 0.0,
+              "interval95_bp_per_week": [
+                0.0,
+                0.0
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {}
+        },
+        "250": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 97,
+                "missing": 0,
+                "both": 97,
+                "unlike_baskets": 4,
+                "mean_pp": 0.8029415613617764,
+                "max_pp": 3.324024042466891
+              },
+              "raw": {
+                "observed": 97,
+                "missing": 0,
+                "both": 92,
+                "unlike_baskets": 0,
+                "mean_pp": 1.426267808795501,
+                "max_pp": 5.7696308475367015
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 97,
+                "missing": 0,
+                "both": 97,
+                "unlike_baskets": 4,
+                "mean_pp": 0.803581070809098,
+                "max_pp": 3.3301007718837026
+              },
+              "raw": {
+                "observed": 97,
+                "missing": 0,
+                "both": 92,
+                "unlike_baskets": 0,
+                "mean_pp": 1.4473871951546249,
+                "max_pp": 5.772666587077502
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 97,
+                "missing": 0,
+                "both": 97,
+                "unlike_baskets": 2,
+                "mean_pp": 0.4440071165389417,
+                "max_pp": 3.0001619793766947
+              },
+              "raw": {
+                "observed": 97,
+                "missing": 0,
+                "both": 92,
+                "unlike_baskets": 0,
+                "mean_pp": 1.7712336481211668,
+                "max_pp": 5.9608500482354945
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": 2.411760017754975,
+              "interval95_bp_per_week": [
+                -0.10570084044919525,
+                5.1520653667911045
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": -2.3398101492069565,
+              "interval95_bp_per_week": [
+                -9.367670394280132,
+                4.482031352694237
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {
+            "depth": true,
+            "comparable": false,
+            "drawdown": true,
+            "standard": false,
+            "double": false,
+            "lower_bound_equal": false,
+            "lower_bound_raw_vol": false
+          }
+        },
+        "1000": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 97,
+                "missing": 0,
+                "both": 97,
+                "unlike_baskets": 4,
+                "mean_pp": 0.2889798004753694,
+                "max_pp": 1.4239039060364667
+              },
+              "raw": {
+                "observed": 97,
+                "missing": 0,
+                "both": 95,
+                "unlike_baskets": 0,
+                "mean_pp": 0.38387048471955565,
+                "max_pp": 1.435723631499576
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 97,
+                "missing": 0,
+                "both": 97,
+                "unlike_baskets": 4,
+                "mean_pp": 0.28249927256305696,
+                "max_pp": 1.4241627658939604
+              },
+              "raw": {
+                "observed": 97,
+                "missing": 0,
+                "both": 95,
+                "unlike_baskets": 0,
+                "mean_pp": 0.36801626870033516,
+                "max_pp": 1.4688438438364217
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 97,
+                "missing": 0,
+                "both": 97,
+                "unlike_baskets": 5,
+                "mean_pp": 0.3051667921811212,
+                "max_pp": 1.9857575664013674
+              },
+              "raw": {
+                "observed": 97,
+                "missing": 0,
+                "both": 97,
+                "unlike_baskets": 0,
+                "mean_pp": 0.673857831945665,
+                "max_pp": 3.2255516266516433
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": 2.430210749916503,
+              "interval95_bp_per_week": [
+                0.026294927574059095,
+                5.170580015056219
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": 1.0279530808185302,
+              "interval95_bp_per_week": [
+                -0.7789733476055506,
+                3.0027364450456666
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {
+            "depth": true,
+            "comparable": true,
+            "drawdown": false,
+            "standard": true,
+            "double": true,
+            "lower_bound_equal": true,
+            "lower_bound_raw_vol": false
+          }
+        }
+      }
+    },
+    "usd_development": {
+      "currency": "USD",
+      "weeks": 182,
+      "start": "2022-01-03",
+      "end": "2025-06-30",
+      "accounts": {
+        "100": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": 0.0,
+              "interval95_bp_per_week": [
+                0.0,
+                0.0
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": 0.0,
+              "interval95_bp_per_week": [
+                0.0,
+                0.0
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {}
+        },
+        "250": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 10,
+                "mean_pp": 0.9241718767352197,
+                "max_pp": 4.726503745970368
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 85,
+                "unlike_baskets": 0,
+                "mean_pp": 1.6468939117226429,
+                "max_pp": 5.9541050652835805
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 11,
+                "mean_pp": 0.8532489320755945,
+                "max_pp": 4.728056708127528
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 85,
+                "unlike_baskets": 0,
+                "mean_pp": 1.6475723711419135,
+                "max_pp": 5.963455449057681
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 4,
+                "mean_pp": 0.8742730118786834,
+                "max_pp": 5.210833067944888
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 85,
+                "unlike_baskets": 0,
+                "mean_pp": 1.2576335717695661,
+                "max_pp": 6.734856447495309
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": -1.5166866918772886,
+              "interval95_bp_per_week": [
+                -5.087562505489155,
+                1.5324292023288086
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": -2.387878964113582,
+              "interval95_bp_per_week": [
+                -9.011055780419849,
+                3.638557286015101
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {}
+        },
+        "1000": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 1,
+                "mean_pp": 0.30291830038330314,
+                "max_pp": 1.0763034951248696
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 0,
+                "mean_pp": 0.43501987133951386,
+                "max_pp": 1.9517514575718424
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 1,
+                "mean_pp": 0.311195791509713,
+                "max_pp": 1.1812641038064953
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 0,
+                "mean_pp": 0.44084509927140353,
+                "max_pp": 1.9501665283577947
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 2,
+                "mean_pp": 0.3600360358803195,
+                "max_pp": 1.9157000398818922
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 0,
+                "mean_pp": 0.8460193254862214,
+                "max_pp": 3.9231017179919427
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": 0.8720902782253871,
+              "interval95_bp_per_week": [
+                -0.8367369606484699,
+                2.523912232119339
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": -1.1031310390562388,
+              "interval95_bp_per_week": [
+                -2.9645426735309637,
+                0.5070526636880425
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {}
+        }
+      }
+    },
+    "usd_recent": {
+      "currency": "USD",
+      "weeks": 64,
+      "start": "2025-07-07",
+      "end": "2026-09-28",
+      "accounts": {
+        "100": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": 0.0,
+              "interval95_bp_per_week": [
+                0.0,
+                0.0
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": 0.0,
+              "interval95_bp_per_week": [
+                0.0,
+                0.0
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {}
+        },
+        "250": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 23,
+                "unlike_baskets": 1,
+                "mean_pp": 1.4295301341890279,
+                "max_pp": 4.7577370044733875
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.9276145618262636,
+                "max_pp": 1.8498158834635452
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 23,
+                "unlike_baskets": 1,
+                "mean_pp": 1.430088536329806,
+                "max_pp": 4.757492594328837
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.9277423218354764,
+                "max_pp": 1.850199430777181
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 23,
+                "unlike_baskets": 0,
+                "mean_pp": 0.07737562980874778,
+                "max_pp": 0.6166299154457405
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.8412629892151715,
+                "max_pp": 1.1122955272678965
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": -2.1522417050215235,
+              "interval95_bp_per_week": [
+                -9.331857622258067,
+                3.13554626648697
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": 2.69270878992851,
+              "interval95_bp_per_week": [
+                -3.714044364590002,
+                11.092211901637679
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {
+            "depth": true,
+            "comparable": false,
+            "drawdown": true,
+            "standard": false,
+            "double": false,
+            "lower_bound_equal": false,
+            "lower_bound_raw_vol": false
+          }
+        },
+        "1000": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 23,
+                "unlike_baskets": 0,
+                "mean_pp": 0.38135234370170307,
+                "max_pp": 1.2981800819310114
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 22,
+                "unlike_baskets": 0,
+                "mean_pp": 0.409182696919574,
+                "max_pp": 2.038955942720137
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 23,
+                "unlike_baskets": 0,
+                "mean_pp": 0.38167141754685596,
+                "max_pp": 1.2990916322917434
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 22,
+                "unlike_baskets": 0,
+                "mean_pp": 0.44108270916766196,
+                "max_pp": 2.038955942720137
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 23,
+                "unlike_baskets": 0,
+                "mean_pp": 0.3418544696302184,
+                "max_pp": 0.9122180214585357
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 22,
+                "unlike_baskets": 0,
+                "mean_pp": 0.47641508325652415,
+                "max_pp": 1.5213154624484742
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": -0.2754003163625389,
+              "interval95_bp_per_week": [
+                -3.087203607473811,
+                2.2386700454227997
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": 0.47896767231809745,
+              "interval95_bp_per_week": [
+                -1.196257366609324,
+                2.3049166401570265
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {
+            "depth": true,
+            "comparable": true,
+            "drawdown": false,
+            "standard": false,
+            "double": false,
+            "lower_bound_equal": false,
+            "lower_bound_raw_vol": false
+          }
+        }
+      }
+    },
+    "usd_early": {
+      "currency": "USD",
+      "weeks": 104,
+      "start": "2017-01-02",
+      "end": "2018-12-31",
+      "accounts": {
+        "100": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 34,
+                "missing": 0,
+                "both": 3,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 34,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 34,
+                "missing": 0,
+                "both": 3,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 34,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 34,
+                "missing": 0,
+                "both": 3,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 34,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": 0.0,
+              "interval95_bp_per_week": [
+                0.0,
+                0.0
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": 4.190504506985532,
+              "interval95_bp_per_week": [
+                0.0,
+                12.571513520956595
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {}
+        },
+        "250": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 34,
+                "missing": 0,
+                "both": 34,
+                "unlike_baskets": 0,
+                "mean_pp": 0.009931317114895548,
+                "max_pp": 0.11100821278245965
+              },
+              "raw": {
+                "observed": 34,
+                "missing": 0,
+                "both": 27,
+                "unlike_baskets": 0,
+                "mean_pp": 1.3168810789062855,
+                "max_pp": 2.8895710780871235
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 34,
+                "missing": 0,
+                "both": 34,
+                "unlike_baskets": 0,
+                "mean_pp": 0.009934256299263047,
+                "max_pp": 0.1110728979011974
+              },
+              "raw": {
+                "observed": 34,
+                "missing": 0,
+                "both": 27,
+                "unlike_baskets": 0,
+                "mean_pp": 1.3171446849471549,
+                "max_pp": 2.8899951469684546
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 34,
+                "missing": 0,
+                "both": 34,
+                "unlike_baskets": 0,
+                "mean_pp": 0.009931317114895548,
+                "max_pp": 0.11100821278245965
+              },
+              "raw": {
+                "observed": 34,
+                "missing": 0,
+                "both": 27,
+                "unlike_baskets": 0,
+                "mean_pp": 1.349613265126834,
+                "max_pp": 2.8895710780871235
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": -0.05200467423532648,
+              "interval95_bp_per_week": [
+                -0.618575904963802,
+                0.4200745074908617
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": 1.883877838263375,
+              "interval95_bp_per_week": [
+                -0.0892507913050665,
+                4.041491176282342
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {}
+        },
+        "1000": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 34,
+                "missing": 0,
+                "both": 34,
+                "unlike_baskets": 0,
+                "mean_pp": 0.15354806177284502,
+                "max_pp": 1.5005328591063432
+              },
+              "raw": {
+                "observed": 34,
+                "missing": 0,
+                "both": 34,
+                "unlike_baskets": 0,
+                "mean_pp": 0.11048006428847428,
+                "max_pp": 0.6697939610324021
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 34,
+                "missing": 0,
+                "both": 34,
+                "unlike_baskets": 0,
+                "mean_pp": 0.15360977352155783,
+                "max_pp": 1.5004517147851357
+              },
+              "raw": {
+                "observed": 34,
+                "missing": 0,
+                "both": 34,
+                "unlike_baskets": 0,
+                "mean_pp": 0.1105466761885602,
+                "max_pp": 0.6692401674886508
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 34,
+                "missing": 0,
+                "both": 34,
+                "unlike_baskets": 0,
+                "mean_pp": 0.1158829467150877,
+                "max_pp": 0.6697939610324021
+              },
+              "raw": {
+                "observed": 34,
+                "missing": 0,
+                "both": 34,
+                "unlike_baskets": 0,
+                "mean_pp": 0.1455395498458138,
+                "max_pp": 1.2282434535872813
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": 0.7053132868031669,
+              "interval95_bp_per_week": [
+                -0.5644761445869244,
+                2.42065120767526
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": 0.23345755773652466,
+              "interval95_bp_per_week": [
+                -0.01220831190691556,
+                0.7125809851164895
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {}
+        }
+      }
+    },
+    "eur_earlier": {
+      "currency": "EUR",
+      "weeks": 156,
+      "start": "2019-01-07",
+      "end": "2022-01-03",
+      "accounts": {
+        "100": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 100,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 100,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 100,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 100,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 100,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 100,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": 0.0,
+              "interval95_bp_per_week": [
+                0.0,
+                0.0
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": 0.0,
+              "interval95_bp_per_week": [
+                0.0,
+                0.0
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {}
+        },
+        "250": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 100,
+                "missing": 0,
+                "both": 100,
+                "unlike_baskets": 5,
+                "mean_pp": 0.8528069598498348,
+                "max_pp": 5.623073436645773
+              },
+              "raw": {
+                "observed": 100,
+                "missing": 0,
+                "both": 100,
+                "unlike_baskets": 0,
+                "mean_pp": 1.7202570353195856,
+                "max_pp": 6.2004762115728305
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 100,
+                "missing": 0,
+                "both": 100,
+                "unlike_baskets": 4,
+                "mean_pp": 0.8524553156607468,
+                "max_pp": 5.621165930875355
+              },
+              "raw": {
+                "observed": 100,
+                "missing": 0,
+                "both": 100,
+                "unlike_baskets": 0,
+                "mean_pp": 1.77989328132853,
+                "max_pp": 6.2022575160589
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 100,
+                "missing": 0,
+                "both": 100,
+                "unlike_baskets": 2,
+                "mean_pp": 0.6116896952709967,
+                "max_pp": 3.6639192962814744
+              },
+              "raw": {
+                "observed": 100,
+                "missing": 0,
+                "both": 100,
+                "unlike_baskets": 0,
+                "mean_pp": 1.4835724746202659,
+                "max_pp": 6.2004762115728305
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": 3.008684362098557,
+              "interval95_bp_per_week": [
+                0.3288521290350521,
+                6.0758043032033555
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": 0.2835921394382977,
+              "interval95_bp_per_week": [
+                -9.28936865457091,
+                9.097782086521352
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {
+            "confirmation": true
+          }
+        },
+        "1000": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 100,
+                "missing": 0,
+                "both": 100,
+                "unlike_baskets": 2,
+                "mean_pp": 0.25207719622735053,
+                "max_pp": 1.5421586605025281
+              },
+              "raw": {
+                "observed": 100,
+                "missing": 0,
+                "both": 99,
+                "unlike_baskets": 0,
+                "mean_pp": 0.28490879077848147,
+                "max_pp": 1.4386952972480063
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 100,
+                "missing": 0,
+                "both": 100,
+                "unlike_baskets": 6,
+                "mean_pp": 0.27655055081676577,
+                "max_pp": 1.54193410868477
+              },
+              "raw": {
+                "observed": 100,
+                "missing": 0,
+                "both": 99,
+                "unlike_baskets": 0,
+                "mean_pp": 0.2785287211276709,
+                "max_pp": 1.3692454764561406
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 100,
+                "missing": 0,
+                "both": 100,
+                "unlike_baskets": 1,
+                "mean_pp": 0.23794295039929186,
+                "max_pp": 1.5421586605025281
+              },
+              "raw": {
+                "observed": 100,
+                "missing": 0,
+                "both": 100,
+                "unlike_baskets": 0,
+                "mean_pp": 0.5255971466074227,
+                "max_pp": 2.7376078419627365
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": 1.4115544345638735,
+              "interval95_bp_per_week": [
+                -2.3981164558879597,
+                5.066891129749413
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": -0.8512612265760862,
+              "interval95_bp_per_week": [
+                -5.503629577987993,
+                2.589246262383204
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {
+            "confirmation": false
+          }
+        }
+      }
+    },
+    "eur_development": {
+      "currency": "EUR",
+      "weeks": 182,
+      "start": "2022-01-03",
+      "end": "2025-06-30",
+      "accounts": {
+        "100": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": 0.0,
+              "interval95_bp_per_week": [
+                0.0,
+                0.0
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": 0.0,
+              "interval95_bp_per_week": [
+                0.0,
+                0.0
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {}
+        },
+        "250": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 23,
+                "mean_pp": 0.8615177529596209,
+                "max_pp": 4.914057899850968
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 90,
+                "unlike_baskets": 0,
+                "mean_pp": 1.4813133989186802,
+                "max_pp": 4.358178724371906
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 26,
+                "mean_pp": 0.8752351877249811,
+                "max_pp": 4.916531345230293
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 90,
+                "unlike_baskets": 0,
+                "mean_pp": 1.4773989324658754,
+                "max_pp": 4.359885051343595
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 9,
+                "mean_pp": 0.747689367650919,
+                "max_pp": 3.4387714704061607
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 90,
+                "unlike_baskets": 0,
+                "mean_pp": 1.6781061548207115,
+                "max_pp": 7.89664664707934
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": -5.799845675237073,
+              "interval95_bp_per_week": [
+                -13.139156852738633,
+                -0.6189685007048663
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": -4.209725339546795,
+              "interval95_bp_per_week": [
+                -15.001676554274013,
+                3.841564030058861
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {}
+        },
+        "1000": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 0,
+                "mean_pp": 0.32438310435189127,
+                "max_pp": 1.6558543494514244
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 0,
+                "mean_pp": 0.30484275872494326,
+                "max_pp": 1.764686425375133
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 0,
+                "mean_pp": 0.32429396457679593,
+                "max_pp": 1.6555057581165031
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 0,
+                "mean_pp": 0.30266585423536085,
+                "max_pp": 1.764686425375133
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 0,
+                "mean_pp": 0.35357390767369234,
+                "max_pp": 1.6558505776888208
+              },
+              "raw": {
+                "observed": 105,
+                "missing": 0,
+                "both": 105,
+                "unlike_baskets": 0,
+                "mean_pp": 0.8268626135074262,
+                "max_pp": 3.7233368793994552
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": 0.06836808351901583,
+              "interval95_bp_per_week": [
+                -1.5876822382146407,
+                1.682030000003118
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": -1.4446077668567132,
+              "interval95_bp_per_week": [
+                -3.638203416393016,
+                0.431345198741693
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {}
+        }
+      }
+    },
+    "eur_recent": {
+      "currency": "EUR",
+      "weeks": 64,
+      "start": "2025-07-07",
+      "end": "2026-09-28",
+      "accounts": {
+        "100": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": 0.0,
+              "interval95_bp_per_week": [
+                0.0,
+                0.0
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": 0.0,
+              "interval95_bp_per_week": [
+                0.0,
+                0.0
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {}
+        },
+        "250": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 23,
+                "unlike_baskets": 0,
+                "mean_pp": 1.1147688661903847,
+                "max_pp": 4.472432986825195
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 21,
+                "unlike_baskets": 0,
+                "mean_pp": 2.097109986080864,
+                "max_pp": 3.0723409110936952
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 23,
+                "unlike_baskets": 0,
+                "mean_pp": 1.1150721257203609,
+                "max_pp": 4.474908095355028
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 21,
+                "unlike_baskets": 0,
+                "mean_pp": 2.0991799950316024,
+                "max_pp": 3.0756717212846194
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 23,
+                "unlike_baskets": 0,
+                "mean_pp": 0.17757997006392034,
+                "max_pp": 1.238132241426169
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 5,
+                "unlike_baskets": 0,
+                "mean_pp": 0.8754849878465234,
+                "max_pp": 3.8243726391863215
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": 0.47381665239740883,
+              "interval95_bp_per_week": [
+                -2.1773148747694293,
+                2.752551248550245
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": 7.164364645469677,
+              "interval95_bp_per_week": [
+                -1.7663221191048737,
+                16.520943177713953
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {
+            "confirmation": true
+          }
+        },
+        "1000": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 23,
+                "unlike_baskets": 0,
+                "mean_pp": 0.2340392193680251,
+                "max_pp": 1.1822588644028547
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 23,
+                "unlike_baskets": 0,
+                "mean_pp": 0.2814695824342969,
+                "max_pp": 1.1638439666708842
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 23,
+                "unlike_baskets": 0,
+                "mean_pp": 0.23400006339104817,
+                "max_pp": 1.1825668859734657
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 23,
+                "unlike_baskets": 0,
+                "mean_pp": 0.28165708954001034,
+                "max_pp": 1.1664224970842116
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 23,
+                "missing": 0,
+                "both": 23,
+                "unlike_baskets": 1,
+                "mean_pp": 0.25150486352663753,
+                "max_pp": 1.1892132729928742
+              },
+              "raw": {
+                "observed": 23,
+                "missing": 0,
+                "both": 23,
+                "unlike_baskets": 0,
+                "mean_pp": 0.5343282698729371,
+                "max_pp": 1.2648880147611896
+              }
+            }
+          },
+          "comparisons": {
+            "equal": {
+              "mean_excess_bp_per_week": -0.8071124917999676,
+              "interval95_bp_per_week": [
+                -2.7020400169556047,
+                0.6513346736814032
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            },
+            "raw_vol": {
+              "mean_excess_bp_per_week": -1.3182958271660066,
+              "interval95_bp_per_week": [
+                -5.76971878276845,
+                1.6107878950753167
+              ],
+              "draws": 4999,
+              "block_weeks": 4,
+              "seed": 20261223
+            }
+          },
+          "criteria": {
+            "confirmation": false
+          }
+        }
+      }
+    },
+    "usd_extension": {
+      "currency": "USD",
+      "weeks": 11,
+      "start": "2026-09-28",
+      "end": "2026-12-14",
+      "accounts": {
+        "100": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 7,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 7,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 7,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 7,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 7,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              },
+              "raw": {
+                "observed": 7,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 0.0,
+                "max_pp": 0.0
+              }
+            }
+          },
+          "comparisons": {},
+          "criteria": {}
+        },
+        "250": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 7,
+                "missing": 0,
+                "both": 7,
+                "unlike_baskets": 0,
+                "mean_pp": 0.265595465958059,
+                "max_pp": 1.6449240035472508
+              },
+              "raw": {
+                "observed": 7,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 1.327557601157307,
+                "max_pp": 1.792628766372482
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 7,
+                "missing": 0,
+                "both": 7,
+                "unlike_baskets": 0,
+                "mean_pp": 0.26591999236626607,
+                "max_pp": 1.6460935101305436
+              },
+              "raw": {
+                "observed": 7,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 1.327687913277052,
+                "max_pp": 1.7927134288535749
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 7,
+                "missing": 0,
+                "both": 7,
+                "unlike_baskets": 0,
+                "mean_pp": 0.265595465958059,
+                "max_pp": 1.6449240035472508
+              },
+              "raw": {
+                "observed": 7,
+                "missing": 0,
+                "both": 0,
+                "unlike_baskets": 0,
+                "mean_pp": 1.327557601157307,
+                "max_pp": 1.792628766372482
+              }
+            }
+          },
+          "comparisons": {},
+          "criteria": {}
+        },
+        "1000": {
+          "risks": {
+            "standard": {
+              "managed": {
+                "observed": 7,
+                "missing": 0,
+                "both": 7,
+                "unlike_baskets": 0,
+                "mean_pp": 0.21564482889960349,
+                "max_pp": 0.4933059314685892
+              },
+              "raw": {
+                "observed": 7,
+                "missing": 0,
+                "both": 7,
+                "unlike_baskets": 0,
+                "mean_pp": 0.22108361472931387,
+                "max_pp": 0.531377432276562
+              }
+            },
+            "double": {
+              "managed": {
+                "observed": 7,
+                "missing": 0,
+                "both": 7,
+                "unlike_baskets": 0,
+                "mean_pp": 0.21554280376594726,
+                "max_pp": 0.4930292498252095
+              },
+              "raw": {
+                "observed": 7,
+                "missing": 0,
+                "both": 7,
+                "unlike_baskets": 0,
+                "mean_pp": 0.2211036669579677,
+                "max_pp": 0.5319552921693526
+              }
+            },
+            "venue": {
+              "managed": {
+                "observed": 7,
+                "missing": 0,
+                "both": 7,
+                "unlike_baskets": 0,
+                "mean_pp": 0.17785452979127186,
+                "max_pp": 0.5034122934304066
+              },
+              "raw": {
+                "observed": 7,
+                "missing": 0,
+                "both": 7,
+                "unlike_baskets": 0,
+                "mean_pp": 0.1818626950562883,
+                "max_pp": 0.5314694502855217
+              }
+            }
+          },
+          "comparisons": {},
+          "criteria": {}
+        }
+      }
+    }
+  },
+  "qualifies": false
+}
