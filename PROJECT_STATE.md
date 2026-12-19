@@ -60,9 +60,13 @@ The continuous research-scoring batch is validated by Code Quality + Historical 
 
 The [January–March 2026 Kraken timing study](entry_study/README.md) is complete. Net paper return was −3.44% versus a median of −3.37% across 4,999 same-day four-hour controls. The prespecified one-sided tail share was 0.5362. The secondary test that held clock time fixed and varied dates gave −5.57% for the median control and a tail share of 0.0128. Both tests used the same fixed December basket. See the [frozen protocol](entry_study/PROTOCOL.md) and [evidence](entry_study/summary.json). No production strategy or trading changes.
 
+## Fixed-time direction study, 2026-12-19
+
+The [July–December 2025 direction study](direction_study/README.md) is complete. There were 427 plans on nine markets with data. HYPE was absent. Four-hour direction accuracy was 199/427 (46.60%) versus a matched expectation of 50.45%. The prespecified one-sided tail share was 0.9664 and the weekly block interval for the difference was −8.30 to +0.69 percentage points. The bot returned −10.67% net and reversing every direction returned −9.37% with 0.90% assumed costs. The original account lost 0.26% even at zero modeled costs. The study is retrospective and does not establish a reliable directional edge. See the [frozen protocol](direction_study/PROTOCOL.md) and [evidence](direction_study/summary.json). No production or control settings changed.
+
 ## Next step
 
-Evaluate directional information independently of entry timing on fresh data. Hold timestamps and pairs fixed and prespecify how directions are reassigned. Avoid fitting new rules to January–September 2026. Preserve the observed pair list for each scan and keep real-money trading disabled.
+Keep the present strategy as a paper benchmark. If a replacement is developed, prespecify its directional hypothesis and evaluate it alongside the baseline on future data with a separate paper record, measuring both directional skill and net performance. Keep July 2025 through September 2026 out of any new confirmation sample. Do not invert the production signals or promote a model based on the historical comparison.
 
 ## Prior 1h research ideas
 
