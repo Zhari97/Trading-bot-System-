@@ -76,9 +76,11 @@ The [V2 study](shadow_v2/README.md) runs alongside the original V1. The [prespec
 
 [V3.3](quant_lab/selection/README.md) ranked the strongest half of each weekly basket against equal weights and the V3.1 allocation, all scaled to the same decision-time volatility forecast. The [verified run](https://github.com/Zhari97/Trading-bot-System-/actions/runs/50549230592) passed 160 tests and reconciled 120 simulated accounts. The new ranking beat equal weights in just one of seven longer windows. In recent USD its advantage fell from 1.52 percentage points to 0.18 without the assumed 5 USD minimum and reversed with the observed pair limits. Both EUR checks failed. The [exploratory V3.1 comparison](quant_lab/selection/evidence/incumbent.json) favors the scaled incumbent in six longer windows but only the overlapping early 2019–2022 samples exclude zero. V3.3 stays offline. The new EUR and early USD samples are retrospective.
 
+[V3.4](quant_lab/sizing/README.md) measured inverse volatility and equal weights with and without a size check, alongside V3.1. The [verified run](https://github.com/Zhari97/Trading-bot-System-/actions/runs/50550556718) passed 172 tests and reconciled 360 paper accounts. V3.4 failed the historical criteria. The EUR 100 account was inactive, EUR 250 had an excessive risk gap, and EUR 1000 trailed the incumbent in all three windows. The [isolated EUR study](https://github.com/Zhari97/Trading-bot-System-/tree/study/kraken-v34-forward/quant_lab/sizing) is frozen at 5183250398d027564cdf42888bf1a515abe3c7b1 except for its observation date. Its preflight verified ten pairs. A weekly task advances the date for 14 Mondays from 2026-12-21 to 2027-03-22. No real orders.
+
 ## Next step
 
-Focus on V3. Test volatility-based weighting against equal weights with comparable executable risk after order minima. Use V3.1 as the research reference. Freeze the next protocol and preserve earlier evidence. Evaluate fresh forward data separately when available. Keep V1 and V2 separate. No real orders or Telegram changes.
+Preserve the isolated EUR experiment and read its completed weeks separately. Keep V3.1 as a research reference. A separate hypothesis could compare waiting for an executable adjustment with reducing the basket, measuring residual positions and risk differences before interpreting returns. Do not mix prior evidence or modify the observation rules. Keep V1, V2, main and Telegram unchanged.
 
 ## Prior 1h research ideas
 

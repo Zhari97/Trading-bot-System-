@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="605" viewBox="0 0 1030 605" role="img" aria-labelledby="tit desc">
+<title id="tit">Rischio stimato dopo gli ordini</title>
+<desc id="desc">Scarto assoluto medio tra V3.4 e paniere uniforme nelle settimane attive. I quattro conti da 250 superano la soglia e i quattro da 1.000 rimangono sotto.</desc>
+<rect width="1030" height="605" fill="#ffffff"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="34.00" y="44.00" font-size="29" font-weight="700" text-anchor="start" fill="#122E48">Quanto cambia il rischio con la dimensione del conto?</text>
+<text x="34.00" y="78.00" font-size="18" font-weight="400" text-anchor="start" fill="#475C70">Scarto medio assoluto tra V3.4 e pesi uguali dopo gli ordini, in punti di volatilità annualizzata</text>
+<rect x="34.00" y="106.00" width="24.00" height="14.00" fill="#254CB0"/>
+<text x="69.00" y="119.00" font-size="17" font-weight="700" text-anchor="start" fill="#254CB0">250</text>
+<rect x="145.00" y="106.00" width="24.00" height="14.00" fill="#007068"/>
+<text x="180.00" y="119.00" font-size="17" font-weight="700" text-anchor="start" fill="#007068">1.000</text>
+<text x="454.00" y="119.00" font-size="17" font-weight="700" text-anchor="middle" fill="#B43B12">Soglia di confronto 0,50</text>
+<rect x="32.00" y="135.00" width="966.00" height="1.00" fill="#C7D5DB"/>
+<text x="34.00" y="177.00" font-size="18" font-weight="700" text-anchor="start" fill="#122E48">Dollari</text>
+<text x="34.00" y="200.00" font-size="16" font-weight="400" text-anchor="start" fill="#475C70">Gen 2019 – gen 2022</text>
+<rect x="230.00" y="157.50" width="359.72" height="18.00" fill="#254CB0"/>
+<text x="598.72" y="172.50" font-size="17" font-weight="700" text-anchor="start" fill="#254CB0">0,80</text>
+<rect x="230.00" y="186.50" width="129.46" height="18.00" fill="#007068"/>
+<text x="368.46" y="201.50" font-size="17" font-weight="700" text-anchor="start" fill="#007068">0,29</text>
+<rect x="32.00" y="228.00" width="966.00" height="1.00" fill="#C7D5DB"/>
+<text x="34.00" y="270.00" font-size="18" font-weight="700" text-anchor="start" fill="#122E48">Dollari</text>
+<text x="34.00" y="293.00" font-size="16" font-weight="400" text-anchor="start" fill="#475C70">Lug 2025 – set 2026</text>
+<rect x="230.00" y="250.50" width="640.43" height="18.00" fill="#254CB0"/>
+<text x="879.43" y="265.50" font-size="17" font-weight="700" text-anchor="start" fill="#254CB0">1,43</text>
+<rect x="230.00" y="279.50" width="170.85" height="18.00" fill="#007068"/>
+<text x="409.85" y="294.50" font-size="17" font-weight="700" text-anchor="start" fill="#007068">0,38</text>
+<rect x="32.00" y="321.00" width="966.00" height="1.00" fill="#C7D5DB"/>
+<text x="34.00" y="363.00" font-size="18" font-weight="700" text-anchor="start" fill="#122E48">Euro</text>
+<text x="34.00" y="386.00" font-size="16" font-weight="400" text-anchor="start" fill="#475C70">Gen 2019 – gen 2022</text>
+<rect x="230.00" y="343.50" width="382.06" height="18.00" fill="#254CB0"/>
+<text x="621.06" y="358.50" font-size="17" font-weight="700" text-anchor="start" fill="#254CB0">0,85</text>
+<rect x="230.00" y="372.50" width="112.93" height="18.00" fill="#007068"/>
+<text x="351.93" y="387.50" font-size="17" font-weight="700" text-anchor="start" fill="#007068">0,25</text>
+<rect x="32.00" y="414.00" width="966.00" height="1.00" fill="#C7D5DB"/>
+<text x="34.00" y="456.00" font-size="18" font-weight="700" text-anchor="start" fill="#122E48">Euro</text>
+<text x="34.00" y="479.00" font-size="16" font-weight="400" text-anchor="start" fill="#475C70">Lug 2025 – set 2026</text>
+<rect x="230.00" y="436.50" width="499.42" height="18.00" fill="#254CB0"/>
+<text x="738.42" y="451.50" font-size="17" font-weight="700" text-anchor="start" fill="#254CB0">1,11</text>
+<rect x="230.00" y="465.50" width="104.85" height="18.00" fill="#007068"/>
+<text x="343.85" y="480.50" font-size="17" font-weight="700" text-anchor="start" fill="#007068">0,23</text>
+<path d="M454 133 V505" fill="none" stroke="#B43B12" stroke-dasharray="5 4" stroke-width="2.2"/>
+<rect x="32.00" y="507.00" width="966.00" height="1.00" fill="#C7D5DB"/>
+<text x="34.00" y="543.00" font-size="18" font-weight="700" text-anchor="start" fill="#122E48">Con 250 unità lo scarto supera la soglia in tutte e quattro le finestre. Con 1.000 resta sotto.</text>
+<text x="34.00" y="575.00" font-size="16" font-weight="400" text-anchor="start" fill="#475C70">Settimane con budget di rischio positivo. Costi dello 0,45% per lato e minimo ipotetico di 5 USD o EUR.</text>
+</g></svg>
