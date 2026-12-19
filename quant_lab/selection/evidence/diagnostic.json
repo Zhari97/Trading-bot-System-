@@ -1,0 +1,733 @@
+{
+  "exploratory": true,
+  "intervals": {
+    "usd_earlier": {
+      "v33": {
+        "standard": {
+          "net_pct": 19.799640874881508,
+          "fees": 21.89476544336727,
+          "fills": 292,
+          "blocked": 186,
+          "residual": 0
+        },
+        "no_floor": {
+          "net_pct": 19.161602536170008,
+          "fees": 23.041938694008948,
+          "fills": 464,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "equal": {
+        "standard": {
+          "net_pct": 20.960539277753742,
+          "fees": 15.51419284181001,
+          "fills": 335,
+          "blocked": 490,
+          "residual": 4.947001468182
+        },
+        "no_floor": {
+          "net_pct": 21.477626203544343,
+          "fees": 18.973710460007286,
+          "fills": 836,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "incumbent": {
+        "standard": {
+          "net_pct": 26.25695950777378,
+          "fees": 17.28846213175977,
+          "fills": 335,
+          "blocked": 506,
+          "residual": 0
+        },
+        "no_floor": {
+          "net_pct": 25.970174006295643,
+          "fees": 20.81111531638201,
+          "fills": 836,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "standard_delta_pp": -1.1608984028722347,
+      "no_floor_delta_pp": -2.316023667374335,
+      "best_week": {
+        "date": "2021-04-12",
+        "differential_pp": 3.992951036600201,
+        "without_week_pp": -5.407116672934343,
+        "orders": {
+          "v33": {
+            "counts": {
+              "MIN_VALUE": 3,
+              "BUY": 1,
+              "SELL": 2
+            },
+            "min_buy": 20.109052605,
+            "max_buy": 20.109052605
+          },
+          "equal": {
+            "counts": {
+              "MIN_VALUE": 9,
+              "SELL": 1
+            },
+            "min_buy": 1.9887220298728951,
+            "max_buy": 3.8985042488999997
+          }
+        }
+      },
+      "best_entry": {
+        "date": "2021-04-12",
+        "additions": [
+          "SCUSD"
+        ],
+        "excluded": [
+          "BCHUSD",
+          "LTCUSD",
+          "XBTUSD",
+          "XLMUSD",
+          "XRPUSD"
+        ],
+        "new_return": 0.6553720445952103,
+        "excluded_return": 0.050050906997410924,
+        "spread": 0.6053211375977994,
+        "other_mean_pp": -0.3999036309904452
+      }
+    },
+    "usd_development": {
+      "v33": {
+        "standard": {
+          "net_pct": 0.9640546715796505,
+          "fees": 20.81252070627344,
+          "fills": 331,
+          "blocked": 298,
+          "residual": 0
+        },
+        "no_floor": {
+          "net_pct": 0.6991693256710896,
+          "fees": 22.66752687445667,
+          "fills": 629,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "equal": {
+        "standard": {
+          "net_pct": 6.95972989017748,
+          "fees": 14.548336919622695,
+          "fills": 385,
+          "blocked": 868,
+          "residual": 22.65073533525184
+        },
+        "no_floor": {
+          "net_pct": 4.34473212124542,
+          "fees": 18.411288704740038,
+          "fills": 1189,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "incumbent": {
+        "standard": {
+          "net_pct": 8.316426304654033,
+          "fees": 15.903416190050939,
+          "fills": 385,
+          "blocked": 843,
+          "residual": 9.60689099714464
+        },
+        "no_floor": {
+          "net_pct": 5.87253540520396,
+          "fees": 19.937790568867086,
+          "fills": 1190,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "standard_delta_pp": -5.995675218597829,
+      "no_floor_delta_pp": -3.645562795574331,
+      "best_week": {
+        "date": "2023-06-05",
+        "differential_pp": 0.7586655518979746,
+        "without_week_pp": -6.996967738363247,
+        "orders": {
+          "v33": {
+            "counts": {
+              "MIN_VALUE": 5
+            },
+            "min_buy": 1.474400844,
+            "max_buy": 3.450007262043
+          },
+          "equal": {
+            "counts": {
+              "MIN_VALUE": 9
+            },
+            "min_buy": 0.8894481939,
+            "max_buy": 1.741288014481356
+          }
+        }
+      },
+      "best_entry": {
+        "date": "2024-05-20",
+        "additions": [
+          "PEPEUSD",
+          "RNDRUSD"
+        ],
+        "excluded": [
+          "ADAUSD",
+          "ETHUSD",
+          "XBTUSD",
+          "XDGUSD",
+          "XRPUSD"
+        ],
+        "new_return": 0.3889668520931922,
+        "excluded_return": 0.07532877006214292,
+        "spread": 0.31363808203104926,
+        "other_mean_pp": -1.6581910418221946
+      }
+    },
+    "usd_recent": {
+      "v33": {
+        "standard": {
+          "net_pct": 3.6195000794049026,
+          "fees": 5.3179329607576005,
+          "fills": 71,
+          "blocked": 66,
+          "residual": 0
+        },
+        "no_floor": {
+          "net_pct": 3.5136027637366674,
+          "fees": 5.604164824506773,
+          "fills": 137,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "equal": {
+        "standard": {
+          "net_pct": 2.096915968140367,
+          "fees": 4.345038911079381,
+          "fills": 85,
+          "blocked": 220,
+          "residual": 0
+        },
+        "no_floor": {
+          "net_pct": 3.3376095083407664,
+          "fees": 4.99217798195011,
+          "fills": 265,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "incumbent": {
+        "standard": {
+          "net_pct": 2.7195892484895623,
+          "fees": 4.323805811587148,
+          "fills": 91,
+          "blocked": 217,
+          "residual": 0
+        },
+        "no_floor": {
+          "net_pct": 3.2990807540367983,
+          "fees": 5.159398971635143,
+          "fills": 265,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "standard_delta_pp": 1.5225841112645355,
+      "no_floor_delta_pp": 0.17599325539590094,
+      "best_week": {
+        "date": "2025-07-07",
+        "differential_pp": 1.1036099426528168,
+        "without_week_pp": 0.3915116341767444,
+        "orders": {
+          "v33": {
+            "counts": {
+              "BUY": 5
+            },
+            "min_buy": 11.898775407999999,
+            "max_buy": 11.898839855474222
+          },
+          "equal": {
+            "counts": {
+              "MIN_VALUE": 10
+            },
+            "min_buy": 4.791621784,
+            "max_buy": 4.791798151213592
+          }
+        }
+      },
+      "best_entry": {
+        "date": "2025-11-03",
+        "additions": [
+          "ZECUSD"
+        ],
+        "excluded": [
+          "ETHUSD",
+          "SOLUSD",
+          "TAOUSD",
+          "XBTUSD",
+          "XDGUSD"
+        ],
+        "new_return": 0.4913951134674259,
+        "excluded_return": -0.1132704187343131,
+        "spread": 0.604665532201739,
+        "other_mean_pp": 0.9828534335226279
+      }
+    },
+    "usd_early": {
+      "v33": {
+        "standard": {
+          "net_pct": 6.535788486988792,
+          "fees": 4.055921478434241,
+          "fills": 35,
+          "blocked": 18,
+          "residual": 0
+        },
+        "no_floor": {
+          "net_pct": 6.437338521330194,
+          "fees": 4.232332682255407,
+          "fills": 53,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "equal": {
+        "standard": {
+          "net_pct": 11.563349460780392,
+          "fees": 4.2190076286237925,
+          "fills": 45,
+          "blocked": 39,
+          "residual": 0
+        },
+        "no_floor": {
+          "net_pct": 10.76483801602517,
+          "fees": 4.384747618069622,
+          "fills": 84,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "incumbent": {
+        "standard": {
+          "net_pct": 12.103956850546304,
+          "fees": 4.328987884724368,
+          "fills": 46,
+          "blocked": 38,
+          "residual": 0
+        },
+        "no_floor": {
+          "net_pct": 11.560821608130212,
+          "fees": 4.5686029966642785,
+          "fills": 84,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "standard_delta_pp": -5.0275609737916005,
+      "no_floor_delta_pp": -4.327499494694976,
+      "best_week": {
+        "date": "2017-11-06",
+        "differential_pp": 0.6485418686173028,
+        "without_week_pp": -5.735400567231187,
+        "orders": {
+          "v33": {
+            "counts": {
+              "BUY": 1,
+              "MIN_VALUE": 1
+            },
+            "min_buy": 4.9997689308,
+            "max_buy": 6.3319612551999995
+          },
+          "equal": {
+            "counts": {
+              "MIN_VALUE": 2,
+              "BUY": 1
+            },
+            "min_buy": 3.9216779814,
+            "max_buy": 6.9948779652
+          }
+        }
+      },
+      "best_entry": {
+        "date": "2017-11-20",
+        "additions": [
+          "ETHUSD",
+          "LTCUSD"
+        ],
+        "excluded": [
+          "XBTUSD"
+        ],
+        "new_return": 0.24062699642729746,
+        "excluded_return": 0.1395724863115979,
+        "spread": 0.10105451011569955,
+        "other_mean_pp": -12.336973656025526
+      }
+    },
+    "eur_earlier": {
+      "v33": {
+        "standard": {
+          "net_pct": 21.99294425509093,
+          "fees": 20.1203818652337,
+          "fills": 252,
+          "blocked": 174,
+          "residual": 0
+        },
+        "no_floor": {
+          "net_pct": 20.032142068253766,
+          "fees": 20.99264293667629,
+          "fills": 424,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "equal": {
+        "standard": {
+          "net_pct": 22.549683022705235,
+          "fees": 15.114211690713992,
+          "fills": 297,
+          "blocked": 461,
+          "residual": 0
+        },
+        "no_floor": {
+          "net_pct": 23.123120491733083,
+          "fees": 18.021664059838386,
+          "fills": 768,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "incumbent": {
+        "standard": {
+          "net_pct": 28.424100121568685,
+          "fees": 17.24066676613302,
+          "fills": 319,
+          "blocked": 449,
+          "residual": 0
+        },
+        "no_floor": {
+          "net_pct": 29.341507517565525,
+          "fees": 20.16796401842577,
+          "fills": 768,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "standard_delta_pp": -0.5567387676143056,
+      "no_floor_delta_pp": -3.090978423479317,
+      "best_week": {
+        "date": "2021-04-12",
+        "differential_pp": 4.110958942965337,
+        "without_week_pp": -5.0239147113009714,
+        "orders": {
+          "v33": {
+            "counts": {
+              "MIN_VALUE": 3,
+              "BUY": 1,
+              "SELL": 2
+            },
+            "min_buy": 20.037095209566598,
+            "max_buy": 20.037095209566598
+          },
+          "equal": {
+            "counts": {
+              "MIN_VALUE": 10
+            },
+            "min_buy": 2.06116227469296,
+            "max_buy": 3.8766381759149997
+          }
+        }
+      },
+      "best_entry": {
+        "date": "2021-04-12",
+        "additions": [
+          "SCEUR"
+        ],
+        "excluded": [
+          "BCHEUR",
+          "LTCEUR",
+          "XBTEUR",
+          "XLMEUR",
+          "XRPEUR"
+        ],
+        "new_return": 0.6622645692636411,
+        "excluded_return": 0.051140178618317676,
+        "spread": 0.6111243906453234,
+        "other_mean_pp": -0.3759331446911786
+      }
+    },
+    "eur_development": {
+      "v33": {
+        "standard": {
+          "net_pct": 4.718091668229163,
+          "fees": 23.044389264906027,
+          "fills": 266,
+          "blocked": 202,
+          "residual": 0
+        },
+        "no_floor": {
+          "net_pct": 4.557649004210229,
+          "fees": 24.43764010557864,
+          "fills": 468,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "equal": {
+        "standard": {
+          "net_pct": 10.230827141999765,
+          "fees": 18.897598167528887,
+          "fills": 341,
+          "blocked": 653,
+          "residual": 4.7763866720614265
+        },
+        "no_floor": {
+          "net_pct": 9.62575643172312,
+          "fees": 22.478042462267137,
+          "fills": 863,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "incumbent": {
+        "standard": {
+          "net_pct": 10.840747578609466,
+          "fees": 20.26883019055912,
+          "fills": 359,
+          "blocked": 566,
+          "residual": 7.711142956723602
+        },
+        "no_floor": {
+          "net_pct": 9.107856445126238,
+          "fees": 23.117886219963186,
+          "fills": 863,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "standard_delta_pp": -5.512735473770602,
+      "no_floor_delta_pp": -5.068107427512891,
+      "best_week": {
+        "date": "2023-12-18",
+        "differential_pp": 0.6000385413891696,
+        "without_week_pp": -6.02934716551904,
+        "orders": {
+          "v33": {
+            "counts": {
+              "BUY": 1,
+              "SELL": 2,
+              "MIN_VALUE": 3
+            },
+            "min_buy": 24.4181982942,
+            "max_buy": 24.4181982942
+          },
+          "equal": {
+            "counts": {
+              "MIN_VALUE": 9,
+              "SELL": 1
+            },
+            "min_buy": 0.024245375289480002,
+            "max_buy": 1.11618283568
+          }
+        }
+      },
+      "best_entry": {
+        "date": "2024-05-20",
+        "additions": [
+          "PEPEEUR"
+        ],
+        "excluded": [
+          "ADAEUR",
+          "ETHEUR",
+          "LTCEUR",
+          "XRPEUR"
+        ],
+        "new_return": 0.8026783875527346,
+        "excluded_return": 0.06503984443714617,
+        "spread": 0.7376385431155884,
+        "other_mean_pp": -0.6054565223970603
+      }
+    },
+    "eur_recent": {
+      "v33": {
+        "standard": {
+          "net_pct": 1.322583134105737,
+          "fees": 6.577936597902886,
+          "fills": 78,
+          "blocked": 45,
+          "residual": 0
+        },
+        "no_floor": {
+          "net_pct": 1.1934036158714134,
+          "fees": 6.8646299297121605,
+          "fills": 123,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "equal": {
+        "standard": {
+          "net_pct": 3.0265983088372694,
+          "fees": 4.811922067221224,
+          "fills": 105,
+          "blocked": 193,
+          "residual": 0
+        },
+        "no_floor": {
+          "net_pct": 3.210845204092183,
+          "fees": 5.514471704950662,
+          "fills": 215,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "incumbent": {
+        "standard": {
+          "net_pct": 2.843537510263694,
+          "fees": 4.742214454331978,
+          "fills": 96,
+          "blocked": 164,
+          "residual": 2.2964540378100002
+        },
+        "no_floor": {
+          "net_pct": 2.948704490059284,
+          "fees": 5.34663693827338,
+          "fills": 215,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "standard_delta_pp": -1.7040151747315324,
+      "no_floor_delta_pp": -2.0174415882207697,
+      "best_week": {
+        "date": "2025-07-07",
+        "differential_pp": 0.4813131755276867,
+        "without_week_pp": -2.162275695705751,
+        "orders": {
+          "v33": {
+            "counts": {
+              "BUY": 3
+            },
+            "min_buy": 24.826733976000003,
+            "max_buy": 24.82704835849
+          },
+          "equal": {
+            "counts": {
+              "BUY": 6
+            },
+            "min_buy": 11.255292939,
+            "max_buy": 11.25595957018312
+          }
+        }
+      },
+      "best_entry": {
+        "date": "2025-11-03",
+        "additions": [
+          "ETHEUR",
+          "ZECEUR"
+        ],
+        "excluded": [
+          "LTCEUR",
+          "SOLEUR",
+          "TAOEUR",
+          "XBTEUR",
+          "XDGEUR"
+        ],
+        "new_return": 0.20493968526275064,
+        "excluded_return": -0.07733522096398422,
+        "spread": 0.28227490622673485,
+        "other_mean_pp": -1.8390878697943542
+      }
+    },
+    "usd_extension": {
+      "v33": {
+        "standard": {
+          "net_pct": -3.5216492586018777,
+          "fees": 1.1885355467227978,
+          "fills": 18,
+          "blocked": 24,
+          "residual": 0
+        },
+        "no_floor": {
+          "net_pct": -3.5345864290646345,
+          "fees": 1.3905881532995266,
+          "fills": 42,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "equal": {
+        "standard": {
+          "net_pct": -4.24669482616431,
+          "fees": 0.8447494439984266,
+          "fills": 20,
+          "blocked": 60,
+          "residual": 0
+        },
+        "no_floor": {
+          "net_pct": -4.086645835504843,
+          "fees": 1.1334649943445154,
+          "fills": 80,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "incumbent": {
+        "standard": {
+          "net_pct": -4.408218336549363,
+          "fees": 1.0443784281568442,
+          "fills": 26,
+          "blocked": 58,
+          "residual": 3.2041504508
+        },
+        "no_floor": {
+          "net_pct": -4.333294051722714,
+          "fees": 1.2458884034268458,
+          "fills": 80,
+          "blocked": 0,
+          "residual": 0
+        }
+      },
+      "standard_delta_pp": 0.7250455675624323,
+      "no_floor_delta_pp": 0.5520594064402085,
+      "best_week": {
+        "date": "2026-10-05",
+        "differential_pp": 0.4049749810402625,
+        "without_week_pp": 0.3356905507835406,
+        "orders": {
+          "v33": {
+            "counts": {
+              "MIN_VALUE": 5
+            },
+            "min_buy": 0.30780511255000004,
+            "max_buy": 2.5836631382000004
+          },
+          "equal": {
+            "counts": {
+              "MIN_VALUE": 10
+            },
+            "min_buy": 0.28429795726999996,
+            "max_buy": 1.5109237594
+          }
+        }
+      },
+      "best_entry": {
+        "date": "2026-11-09",
+        "additions": [
+          "TAOUSD"
+        ],
+        "excluded": [
+          "ADAUSD",
+          "SOLUSD",
+          "SUIUSD",
+          "XDGUSD",
+          "XRPUSD"
+        ],
+        "new_return": -0.12054935629619179,
+        "excluded_return": -0.14901753371557555,
+        "spread": 0.02846817741938376,
+        "other_mean_pp": -2.5885159482518083
+      }
+    }
+  }
+}

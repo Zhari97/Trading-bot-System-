@@ -1,0 +1,107 @@
+{
+  "intervals": {
+    "usd_earlier": {
+      "weeks": 156,
+      "accounts": 15,
+      "fills": 3852,
+      "orders": 12370,
+      "unmeasured_risk": {
+        "v33": 0,
+        "equal": 0,
+        "incumbent": 0
+      },
+      "entry_weeks": 52
+    },
+    "usd_development": {
+      "weeks": 182,
+      "accounts": 15,
+      "fills": 4458,
+      "orders": 20812,
+      "unmeasured_risk": {
+        "v33": 0,
+        "equal": 0,
+        "incumbent": 0
+      },
+      "entry_weeks": 59
+    },
+    "usd_recent": {
+      "weeks": 64,
+      "accounts": 15,
+      "fills": 1137,
+      "orders": 5649,
+      "unmeasured_risk": {
+        "v33": 0,
+        "equal": 0,
+        "incumbent": 0
+      },
+      "entry_weeks": 14
+    },
+    "usd_early": {
+      "weeks": 104,
+      "accounts": 15,
+      "fills": 724,
+      "orders": 1548,
+      "unmeasured_risk": {
+        "v33": 0,
+        "equal": 0,
+        "incumbent": 0
+      },
+      "entry_weeks": 7
+    },
+    "eur_earlier": {
+      "weeks": 156,
+      "accounts": 15,
+      "fills": 3717,
+      "orders": 11358,
+      "unmeasured_risk": {
+        "v33": 0,
+        "equal": 0,
+        "incumbent": 0
+      },
+      "entry_weeks": 46
+    },
+    "eur_development": {
+      "weeks": 182,
+      "accounts": 15,
+      "fills": 4474,
+      "orders": 14727,
+      "unmeasured_risk": {
+        "v33": 0,
+        "equal": 0,
+        "incumbent": 0
+      },
+      "entry_weeks": 46
+    },
+    "eur_recent": {
+      "weeks": 64,
+      "accounts": 15,
+      "fills": 1342,
+      "orders": 4837,
+      "unmeasured_risk": {
+        "v33": 0,
+        "equal": 0,
+        "incumbent": 0
+      },
+      "entry_weeks": 16
+    },
+    "usd_extension": {
+      "weeks": 11,
+      "accounts": 15,
+      "fills": 300,
+      "orders": 1230,
+      "unmeasured_risk": {
+        "v33": 0,
+        "equal": 0,
+        "incumbent": 0
+      },
+      "entry_weeks": 3
+    }
+  },
+  "totals": {
+    "weeks": 919,
+    "accounts": 120,
+    "orders": 72531,
+    "fills": 20004,
+    "entry_weeks": 243
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "exploratory": true,
+  "intervals": {
+    "usd_earlier": {
+      "net_difference_pp": 5.296420230019905,
+      "mean_excess_bp_per_week": 2.7975670938717574,
+      "interval95_bp_per_week": [
+        0.34730339333955285,
+        5.330136410324338
+      ],
+      "draws": 4999,
+      "block_weeks": 4,
+      "seed": 20261223
+    },
+    "usd_development": {
+      "net_difference_pp": 1.3566964144762217,
+      "mean_excess_bp_per_week": 0.7090110303425745,
+      "interval95_bp_per_week": [
+        -1.0727732269590415,
+        2.5079368524473296
+      ],
+      "draws": 4999,
+      "block_weeks": 4,
+      "seed": 20261223
+    },
+    "usd_recent": {
+      "net_difference_pp": 0.6226732803492174,
+      "mean_excess_bp_per_week": 0.9490474920841735,
+      "interval95_bp_per_week": [
+        -1.7836959790777347,
+        4.227352304863708
+      ],
+      "draws": 4999,
+      "block_weeks": 4,
+      "seed": 20261223
+    },
+    "usd_early": {
+      "net_difference_pp": 0.5406073897658903,
+      "mean_excess_bp_per_week": 0.47185572906664225,
+      "interval95_bp_per_week": [
+        -0.5693393725973197,
+        1.7187689777678714
+      ],
+      "draws": 4999,
+      "block_weeks": 4,
+      "seed": 20261223
+    },
+    "eur_earlier": {
+      "net_difference_pp": 5.874417098863316,
+      "mean_excess_bp_per_week": 3.043700756629884,
+      "interval95_bp_per_week": [
+        0.5992085866464361,
+        5.467761453342748
+      ],
+      "draws": 4999,
+      "block_weeks": 4,
+      "seed": 20261223
+    },
+    "eur_development": {
+      "net_difference_pp": 0.6099204366098121,
+      "mean_excess_bp_per_week": 0.3357013843725053,
+      "interval95_bp_per_week": [
+        -1.0190616787137214,
+        1.6865383506538012
+      ],
+      "draws": 4999,
+      "block_weeks": 4,
+      "seed": 20261223
+    },
+    "eur_recent": {
+      "net_difference_pp": -0.1830607985736643,
+      "mean_excess_bp_per_week": -0.282129072525679,
+      "interval95_bp_per_week": [
+        -2.530322388130911,
+        1.5165921068953803
+      ],
+      "draws": 4999,
+      "block_weeks": 4,
+      "seed": 20261223
+    }
+  }
+}

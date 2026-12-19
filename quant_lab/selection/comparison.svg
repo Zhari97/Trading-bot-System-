@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="586" viewBox="0 0 1030 586" role="img" aria-labelledby="tit desc">
+<title id="tit">Come cambia il confronto modificando i minimi d’ordine</title>
+<desc id="desc">Nelle 64 settimane in dollari la V3.3 è avanti di 1,52 punti con il minimo di 5, di 0,18 senza minimo e indietro di 1,51 con i vincoli specifici delle coppie.</desc>
+<rect width="1030" height="586" fill="#ffffff"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="34.00" y="46.00" font-size="32" font-weight="700" text-anchor="start" fill="#122E48">Il minimo d’ordine cambia il risultato</text>
+<text x="34.00" y="82.00" font-size="18" font-weight="400" text-anchor="start" fill="#475C70">Rendimento netto cumulato su 1.000 USD simulati dal 7 luglio 2025 al 28 settembre 2026</text>
+<rect x="34.00" y="107.00" width="24.00" height="14.00" fill="#254CB0"/>
+<text x="69.00" y="120.00" font-size="17" font-weight="700" text-anchor="start" fill="#254CB0">V3.3</text>
+<rect x="157.00" y="107.00" width="24.00" height="14.00" fill="#007068"/>
+<text x="192.00" y="120.00" font-size="17" font-weight="700" text-anchor="start" fill="#007068">Paniere semplice</text>
+<text x="987.00" y="120.00" font-size="17" font-weight="700" text-anchor="end" fill="#475C70">Scarto V3.3</text>
+<rect x="32.00" y="146.00" width="966.00" height="1.00" fill="#C7D5DB"/>
+<text x="34.00" y="198.00" font-size="19" font-weight="700" text-anchor="start" fill="#122E48">Minimo di 5 USD</text>
+<text x="34.00" y="225.00" font-size="16" font-weight="400" text-anchor="start" fill="#475C70">Scenario principale</text>
+<text x="987.00" y="204.00" font-size="23" font-weight="700" text-anchor="end" fill="#007068">+1,52</text>
+<text x="987.00" y="226.00" font-size="16" font-weight="400" text-anchor="end" fill="#475C70">punti</text>
+<rect x="260.00" y="176.00" width="405.38" height="20.00" fill="#254CB0"/>
+<text x="674.38" y="192.00" font-size="17" font-weight="700" text-anchor="start" fill="#254CB0">3,62%</text>
+<rect x="260.00" y="208.00" width="234.85" height="20.00" fill="#007068"/>
+<text x="503.85" y="224.00" font-size="17" font-weight="700" text-anchor="start" fill="#007068">2,10%</text>
+<rect x="32.00" y="257.00" width="966.00" height="1.00" fill="#C7D5DB"/>
+<text x="34.00" y="309.00" font-size="19" font-weight="700" text-anchor="start" fill="#122E48">Senza minimo</text>
+<text x="34.00" y="336.00" font-size="16" font-weight="400" text-anchor="start" fill="#475C70">Verifica aggiuntiva</text>
+<text x="987.00" y="315.00" font-size="23" font-weight="700" text-anchor="end" fill="#007068">+0,18</text>
+<text x="987.00" y="337.00" font-size="16" font-weight="400" text-anchor="end" fill="#475C70">punti</text>
+<rect x="260.00" y="287.00" width="393.52" height="20.00" fill="#254CB0"/>
+<text x="662.52" y="303.00" font-size="17" font-weight="700" text-anchor="start" fill="#254CB0">3,51%</text>
+<rect x="260.00" y="319.00" width="373.81" height="20.00" fill="#007068"/>
+<text x="642.81" y="335.00" font-size="17" font-weight="700" text-anchor="start" fill="#007068">3,34%</text>
+<rect x="32.00" y="368.00" width="966.00" height="1.00" fill="#C7D5DB"/>
+<text x="34.00" y="420.00" font-size="19" font-weight="700" text-anchor="start" fill="#122E48">Minimi per coppia</text>
+<text x="34.00" y="447.00" font-size="16" font-weight="400" text-anchor="start" fill="#475C70">Oltre ai 5 USD</text>
+<text x="987.00" y="426.00" font-size="23" font-weight="700" text-anchor="end" fill="#B43B12">−1,51</text>
+<text x="987.00" y="448.00" font-size="16" font-weight="400" text-anchor="end" fill="#475C70">punti</text>
+<rect x="260.00" y="398.00" width="324.45" height="20.00" fill="#254CB0"/>
+<text x="593.45" y="414.00" font-size="17" font-weight="700" text-anchor="start" fill="#254CB0">2,90%</text>
+<rect x="260.00" y="430.00" width="493.88" height="20.00" fill="#007068"/>
+<text x="762.88" y="446.00" font-size="17" font-weight="700" text-anchor="start" fill="#007068">4,41%</text>
+<rect x="32.00" y="479.00" width="966.00" height="1.00" fill="#C7D5DB"/>
+<text x="34.00" y="515.00" font-size="17" font-weight="400" text-anchor="start" fill="#475C70">I prezzi, i segnali e il costo ipotizzato dello 0,45% per lato restano uguali nei tre scenari.</text>
+<text x="34.00" y="544.00" font-size="16" font-weight="400" text-anchor="start" fill="#475C70">Il terzo applica i limiti osservati il 19 dicembre 2026 dove disponibili. I limiti storici potevano variare.</text>
+</g></svg>

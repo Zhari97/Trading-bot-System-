@@ -74,9 +74,11 @@ The [V2 study](shadow_v2/README.md) runs alongside the original V1. The [prespec
 
 [V3.2](quant_lab/brake/README.md) measured the daily risk warning and 1% minimum purchase separately and together. On the same 402 historical weeks the warning preceded a 5% BTC decline within seven days in 31 of 124 resolved cases against a 29.94% matched reference rate. The combined rules reduced fees and drawdown but failed both evaluation windows at comparable volatility. The separate 11-week retrospective extension used a narrower universe and a different clock. The [verified run](https://github.com/Zhari97/Trading-bot-System-/actions/runs/50547910097) reconciled 48 simulated accounts. V3.2 remains offline. See [results](quant_lab/brake/evidence/summary.json) and [audit](quant_lab/brake/evidence/audit.json).
 
+[V3.3](quant_lab/selection/README.md) ranked the strongest half of each weekly basket against equal weights and the V3.1 allocation, all scaled to the same decision-time volatility forecast. The [verified run](https://github.com/Zhari97/Trading-bot-System-/actions/runs/50549230592) passed 160 tests and reconciled 120 simulated accounts. The new ranking beat equal weights in just one of seven longer windows. In recent USD its advantage fell from 1.52 percentage points to 0.18 without the assumed 5 USD minimum and reversed with the observed pair limits. Both EUR checks failed. The [exploratory V3.1 comparison](quant_lab/selection/evidence/incumbent.json) favors the scaled incumbent in six longer windows but only the overlapping early 2019–2022 samples exclude zero. V3.3 stays offline. The new EUR and early USD samples are retrospective.
+
 ## Next step
 
-Focus on V3. Compare the weekly allocation with a simple baseline on the same universe using risk estimates available at decision time. Track order minimums and residual holdings. The V3.2 equal-volatility comparison is ex post only. Freeze the next protocol before evaluation and preserve earlier evidence. Keep V1 and V2 separate. No real orders or Telegram changes.
+Focus on V3. Test volatility-based weighting against equal weights with comparable executable risk after order minima. Use V3.1 as the research reference. Freeze the next protocol and preserve earlier evidence. Evaluate fresh forward data separately when available. Keep V1 and V2 separate. No real orders or Telegram changes.
 
 ## Prior 1h research ideas
 

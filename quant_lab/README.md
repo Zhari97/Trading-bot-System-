@@ -1,5 +1,7 @@
 # V3 | Conviene scegliere le singole criptovalute?
 
+**Aggiornamento V3.3** · [Selezione delle monete a rischio comparabile](selection/README.md). La metà più forte batte il paniere semplice solo in una delle sette finestre lunghe. Il risultato cambia con i minimi di ordine. La V3.1 resta il riferimento di ricerca.
+
 **Aggiornamento V3.2** · [Avviso giornaliero e soglia sugli acquisti](brake/README.md). Il calo massimo si riduce, ma il rendimento a volatilità comparabile rimane inferiore alla V3.1 nelle due finestre storiche esterne allo sviluppo.
 
 **Aggiornamento V3.1** · [Prova su 402 settimane con paniere dinamico, fasi di mercato e minimi d'ordine](regimes/README.md). Il rapporto qui sotto conserva il primo esperimento della V3.0.
