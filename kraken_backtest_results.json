@@ -1,0 +1,1225 @@
+{
+  "generated_at": "2026-12-19T11:21:54.104317+00:00",
+  "commit": "31266f9d85e847557c8bcd0028e35aba359db5d9",
+  "workflow_run": "50481175220",
+  "lookback_closed_bars": 720,
+  "modeled_delay_seconds": 1,
+  "tracker_run": 50452488835,
+  "interval_min": 15,
+  "exchange": "Kraken",
+  "mode": "paper_replay",
+  "basket": "fixed_from_recorded_scans",
+  "inputs": {
+    "pairs": [
+      "BNBUSD",
+      "ETHUSD",
+      "HYPEUSD",
+      "SOLUSD",
+      "TRXUSD",
+      "XBTUSD",
+      "XDGUSD",
+      "XMRUSD",
+      "XRPUSD",
+      "ZECUSD"
+    ],
+    "cutoff": 1797678900,
+    "quarter_sha256": {
+      "2026Q2": "13f1c914f04c047761ea83ef4574abfc4d9e13f03297e625f3efa40e958179f8",
+      "2026Q3": "96daae63c7b3acb522892e1f602f9c564d1a3fb659089d9b0699282f30d41226"
+    },
+    "unavailable": []
+  },
+  "config": {
+    "allocation_pct": 5.0,
+    "costs": {
+      "entry_fee_pct": 0.4,
+      "exit_fee_pct": 0.4,
+      "funding_pct_per_period": 0.0,
+      "slippage_pct": 0.05,
+      "spread_pct": 0.05
+    },
+    "initial_eur": 1000.0,
+    "target": 100,
+    "version": 1
+  },
+  "comparison": {
+    "observations": 810,
+    "pairs": [
+      "BNBUSD",
+      "ETHUSD",
+      "HYPEUSD",
+      "SOLUSD",
+      "TRXUSD",
+      "XBTUSD",
+      "XDGUSD",
+      "XMRUSD",
+      "XRPUSD",
+      "ZECUSD"
+    ],
+    "from": "2026-12-18T10:01:29.191944+00:00",
+    "as_of": "2026-12-19T06:07:18.129907+00:00",
+    "fields": [
+      "direction",
+      "level",
+      "score",
+      "price",
+      "confluence",
+      "paper_eligible",
+      "trade_plan",
+      "trend",
+      "setup",
+      "momentum",
+      "counter_trend"
+    ],
+    "observed_plans": 2,
+    "recomputed_plans": 2,
+    "paper": {
+      "started_at": "2026-12-18T09:46:47.778631+00:00",
+      "initial_eur": 1000.0,
+      "balance_eur": 999.37826,
+      "net_eur": -0.62174,
+      "costs_eur": 0.45,
+      "cost_pct": 0.9000000000000001,
+      "allocation_pct": 5.0,
+      "plans": 2,
+      "closed": 1,
+      "target": 100,
+      "wins": 0,
+      "win_rate_pct": 0.0,
+      "profit_factor": 0.0,
+      "max_drawdown_pct": 0.062173981437786095,
+      "counts": {
+        "SL": 1,
+        "OPEN": 1
+      },
+      "recent": [
+        {
+          "entry_at": "2026-12-19T01:15:00+00:00",
+          "tp_hit": false,
+          "sl_hit": false,
+          "entry": 46279.2,
+          "status": "OPEN",
+          "key": "XBTUSD/2026-12-19T00:45:00+00:00",
+          "pair": "XBTUSD",
+          "timestamp_utc": "2026-12-19T01:01:37.368127+00:00",
+          "direction": "LONG",
+          "notional_eur": 49.9689130092811
+        },
+        {
+          "entry_at": "2026-12-18T11:30:00+00:00",
+          "tp_hit": false,
+          "sl_hit": true,
+          "entry": 63.57,
+          "status": "SL",
+          "exit_at": "2026-12-18T13:45:00+00:00",
+          "exit": 63.35165,
+          "gross_pct": -0.3434796287557038,
+          "key": "HYPEUSD/2026-12-18T11:00:00+00:00",
+          "pair": "HYPEUSD",
+          "timestamp_utc": "2026-12-18T11:15:58.699120+00:00",
+          "direction": "LONG",
+          "notional_eur": 50.0,
+          "net_pct": -1.243479628755704,
+          "pnl_eur": -0.62174
+        }
+      ]
+    },
+    "mismatches": 0,
+    "examples": [],
+    "passed": true
+  },
+  "historical": {
+    "coverage": {
+      "BNBUSD": {
+        "candles": 17564,
+        "missing": 4,
+        "scans": 13872,
+        "classes": {
+          "NO TRADE": 3303,
+          "SETUP": 1398,
+          "WATCH": 9138,
+          "FORTE": 33
+        }
+      },
+      "ETHUSD": {
+        "candles": 17568,
+        "missing": 0,
+        "scans": 16752,
+        "classes": {
+          "NO TRADE": 3999,
+          "WATCH": 10783,
+          "SETUP": 1903,
+          "FORTE": 67
+        }
+      },
+      "HYPEUSD": {
+        "candles": 17568,
+        "missing": 0,
+        "scans": 16752,
+        "classes": {
+          "WATCH": 10952,
+          "NO TRADE": 3849,
+          "SETUP": 1884,
+          "FORTE": 67
+        }
+      },
+      "SOLUSD": {
+        "candles": 17568,
+        "missing": 0,
+        "scans": 16752,
+        "classes": {
+          "NO TRADE": 3830,
+          "WATCH": 10813,
+          "SETUP": 2041,
+          "FORTE": 68
+        }
+      },
+      "TRXUSD": {
+        "candles": 17568,
+        "missing": 0,
+        "scans": 16752,
+        "classes": {
+          "WATCH": 10916,
+          "SETUP": 2028,
+          "NO TRADE": 3763,
+          "FORTE": 45
+        }
+      },
+      "XBTUSD": {
+        "candles": 17568,
+        "missing": 0,
+        "scans": 16752,
+        "classes": {
+          "WATCH": 10581,
+          "NO TRADE": 3854,
+          "SETUP": 2237,
+          "FORTE": 80
+        }
+      },
+      "XDGUSD": {
+        "candles": 17568,
+        "missing": 0,
+        "scans": 16752,
+        "classes": {
+          "NO TRADE": 4183,
+          "WATCH": 10691,
+          "SETUP": 1815,
+          "FORTE": 63
+        }
+      },
+      "XMRUSD": {
+        "candles": 17567,
+        "missing": 1,
+        "scans": 16032,
+        "classes": {
+          "NO TRADE": 3977,
+          "WATCH": 10165,
+          "SETUP": 1833,
+          "FORTE": 57
+        }
+      },
+      "XRPUSD": {
+        "candles": 17568,
+        "missing": 0,
+        "scans": 16752,
+        "classes": {
+          "WATCH": 10892,
+          "NO TRADE": 3900,
+          "SETUP": 1885,
+          "FORTE": 75
+        }
+      },
+      "ZECUSD": {
+        "candles": 17567,
+        "missing": 1,
+        "scans": 16032,
+        "classes": {
+          "SETUP": 1745,
+          "WATCH": 10338,
+          "NO TRADE": 3895,
+          "FORTE": 54
+        }
+      }
+    },
+    "full": {
+      "started_at": "2026-04-01T00:00:00+00:00",
+      "initial_eur": 1000.0,
+      "balance_eur": 872.394028,
+      "net_eur": -127.605972,
+      "costs_eur": 158.77899,
+      "cost_pct": 0.9000000000000001,
+      "allocation_pct": 5.0,
+      "plans": 609,
+      "closed": 382,
+      "target": 100,
+      "wins": 68,
+      "win_rate_pct": 17.801047120418847,
+      "profit_factor": 0.3486765940849048,
+      "max_drawdown_pct": 13.135146619764521,
+      "counts": {
+        "SL": 281,
+        "TP": 24,
+        "TIMEOUT": 77,
+        "NO_FILL": 184,
+        "SKIPPED": 43
+      },
+      "recent": [
+        {
+          "entry_at": "2026-09-28T10:15:00+00:00",
+          "tp_hit": false,
+          "sl_hit": true,
+          "entry": 82724.2,
+          "status": "SKIPPED",
+          "exit_at": "2026-09-28T11:45:00+00:00",
+          "exit": 83046.06449999998,
+          "gross_pct": -0.3890814296179129,
+          "key": "XBTUSD/2026-09-28T09:45:00+00:00",
+          "pair": "XBTUSD",
+          "direction": "SHORT",
+          "timestamp_utc": "2026-09-28T10:00:01+00:00",
+          "trade_plan": {
+            "direction": "SHORT",
+            "entry": 82632.9,
+            "entry_zone_low": 82426.31775,
+            "entry_zone_high": 82839.48224999999,
+            "take_profit": 78501.25499999999,
+            "stop_loss": 83046.06449999998,
+            "tp_pct": 5.0,
+            "sl_pct": 0.5,
+            "risk_reward": 10.0,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 0.4513488192266252,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.025,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          }
+        },
+        {
+          "entry_at": "2026-09-28T06:45:00+00:00",
+          "tp_hit": false,
+          "sl_hit": true,
+          "entry": 83158.0,
+          "status": "SL",
+          "exit_at": "2026-09-28T12:15:00+00:00",
+          "exit": 83449.37099999998,
+          "gross_pct": -0.3503824045792162,
+          "key": "XBTUSD/2026-09-28T06:15:00+00:00",
+          "pair": "XBTUSD",
+          "direction": "SHORT",
+          "timestamp_utc": "2026-09-28T06:30:01+00:00",
+          "trade_plan": {
+            "direction": "SHORT",
+            "entry": 83034.2,
+            "entry_zone_low": 82826.6145,
+            "entry_zone_high": 83241.7855,
+            "take_profit": 78882.48999999999,
+            "stop_loss": 83449.37099999998,
+            "tp_pct": 5.0,
+            "sl_pct": 0.5,
+            "risk_reward": 10.0,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 0.5176024500827416,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.025,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          },
+          "notional_eur": 43.52701256900777,
+          "net_pct": -1.2503824045792165,
+          "pnl_eur": -0.544254
+        },
+        {
+          "entry_at": "2026-09-28T01:45:00+00:00",
+          "tp_hit": false,
+          "sl_hit": false,
+          "status": "NO_FILL",
+          "observed_open": 548.19,
+          "key": "XMRUSD/2026-09-28T01:15:00+00:00",
+          "pair": "XMRUSD",
+          "direction": "LONG",
+          "timestamp_utc": "2026-09-28T01:30:01+00:00",
+          "trade_plan": {
+            "direction": "LONG",
+            "entry": 549.96,
+            "entry_zone_low": 548.5851,
+            "entry_zone_high": 551.3349000000001,
+            "take_profit": 577.4580000000001,
+            "stop_loss": 546.1689285714286,
+            "tp_pct": 5.0,
+            "sl_pct": 0.6893358478019149,
+            "risk_reward": 7.253358455016519,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 0.24526727033170773,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.03446679239009575,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          }
+        },
+        {
+          "entry_at": "2026-09-28T01:00:00+00:00",
+          "tp_hit": false,
+          "sl_hit": false,
+          "entry": 121.65,
+          "status": "TIMEOUT",
+          "exit_at": "2026-09-29T01:00:00+00:00",
+          "exit": 118.09,
+          "gross_pct": 2.926428277846282,
+          "key": "SOLUSD/2026-09-28T00:30:00+00:00",
+          "pair": "SOLUSD",
+          "direction": "SHORT",
+          "timestamp_utc": "2026-09-28T00:45:01+00:00",
+          "trade_plan": {
+            "direction": "SHORT",
+            "entry": 121.67,
+            "entry_zone_low": 121.36582500000002,
+            "entry_zone_high": 121.97417499999999,
+            "take_profit": 115.5865,
+            "stop_loss": 122.59321428571428,
+            "tp_pct": 5.0,
+            "sl_pct": 0.7587854735878091,
+            "risk_reward": 6.589477756286255,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 0.3905745147948942,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.03793927367939046,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          },
+          "notional_eur": 43.52701256900777,
+          "net_pct": 2.026428277846282,
+          "pnl_eur": 0.882044
+        },
+        {
+          "entry_at": "2026-09-28T01:00:00+00:00",
+          "tp_hit": false,
+          "sl_hit": false,
+          "entry": 90.58,
+          "status": "TIMEOUT",
+          "exit_at": "2026-09-29T01:00:00+00:00",
+          "exit": 86.61,
+          "gross_pct": 4.38286597482888,
+          "key": "HYPEUSD/2026-09-28T00:30:00+00:00",
+          "pair": "HYPEUSD",
+          "direction": "SHORT",
+          "timestamp_utc": "2026-09-28T00:45:01+00:00",
+          "trade_plan": {
+            "direction": "SHORT",
+            "entry": 90.6,
+            "entry_zone_low": 90.37349999999999,
+            "entry_zone_high": 90.8265,
+            "take_profit": 86.07,
+            "stop_loss": 91.15267857142857,
+            "tp_pct": 5.0,
+            "sl_pct": 0.6100204982655326,
+            "risk_reward": 8.196445880452325,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 1.0547981343145658,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.030501024913276636,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          },
+          "notional_eur": 43.52701256900777,
+          "net_pct": 3.4828659748288793,
+          "pnl_eur": 1.515988
+        },
+        {
+          "entry_at": "2026-09-27T22:30:00+00:00",
+          "tp_hit": false,
+          "sl_hit": true,
+          "entry": 774.25,
+          "status": "SL",
+          "exit_at": "2026-09-28T00:15:00+00:00",
+          "exit": 779.3473499999999,
+          "gross_pct": -0.6583597029383135,
+          "key": "BNBUSD/2026-09-27T22:00:00+00:00",
+          "pair": "BNBUSD",
+          "direction": "SHORT",
+          "timestamp_utc": "2026-09-27T22:15:01+00:00",
+          "trade_plan": {
+            "direction": "SHORT",
+            "entry": 775.47,
+            "entry_zone_low": 773.531325,
+            "entry_zone_high": 777.408675,
+            "take_profit": 736.6965,
+            "stop_loss": 779.3473499999999,
+            "tp_pct": 5.0,
+            "sl_pct": 0.5,
+            "risk_reward": 10.0,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 0.28860114605052845,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.025,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          },
+          "notional_eur": 43.59118450266988,
+          "net_pct": -1.5583597029383136,
+          "pnl_eur": -0.679307
+        },
+        {
+          "entry_at": "2026-09-27T13:00:00+00:00",
+          "tp_hit": false,
+          "sl_hit": false,
+          "status": "NO_FILL",
+          "observed_open": 92.88,
+          "key": "HYPEUSD/2026-09-27T12:30:00+00:00",
+          "pair": "HYPEUSD",
+          "direction": "LONG",
+          "timestamp_utc": "2026-09-27T12:45:01+00:00",
+          "trade_plan": {
+            "direction": "LONG",
+            "entry": 93.37,
+            "entry_zone_low": 93.13657500000001,
+            "entry_zone_high": 93.603425,
+            "take_profit": 98.03850000000001,
+            "stop_loss": 92.90315000000001,
+            "tp_pct": 5.0,
+            "sl_pct": 0.5,
+            "risk_reward": 10.0,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 0.236666949234644,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.025,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          }
+        },
+        {
+          "entry_at": "2026-09-27T06:30:00+00:00",
+          "tp_hit": false,
+          "sl_hit": true,
+          "entry": 84569.0,
+          "status": "SL",
+          "exit_at": "2026-09-27T23:00:00+00:00",
+          "exit": 84158.095,
+          "gross_pct": -0.48588135132258725,
+          "key": "XBTUSD/2026-09-27T06:00:00+00:00",
+          "pair": "XBTUSD",
+          "direction": "LONG",
+          "timestamp_utc": "2026-09-27T06:15:01+00:00",
+          "trade_plan": {
+            "direction": "LONG",
+            "entry": 84581.0,
+            "entry_zone_low": 84369.5475,
+            "entry_zone_high": 84792.4525,
+            "take_profit": 88810.05,
+            "stop_loss": 84158.095,
+            "tp_pct": 5.0,
+            "sl_pct": 0.5,
+            "risk_reward": 10.0,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 0.2104566162691481,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.025,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          },
+          "notional_eur": 43.5918427896105,
+          "net_pct": -1.3858813513225874,
+          "pnl_eur": -0.604131
+        },
+        {
+          "entry_at": "2026-09-26T20:45:00+00:00",
+          "tp_hit": false,
+          "sl_hit": false,
+          "status": "NO_FILL",
+          "observed_open": 1567.98,
+          "key": "ZECUSD/2026-09-26T20:15:00+00:00",
+          "pair": "ZECUSD",
+          "direction": "LONG",
+          "timestamp_utc": "2026-09-26T20:30:01+00:00",
+          "trade_plan": {
+            "direction": "LONG",
+            "entry": 1581.88,
+            "entry_zone_low": 1577.9253,
+            "entry_zone_high": 1585.8347,
+            "take_profit": 1660.9740000000002,
+            "stop_loss": 1568.9916071428572,
+            "tp_pct": 5.0,
+            "sl_pct": 0.8147516156183053,
+            "risk_reward": 6.136839625909253,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 1.2635776294927843,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.040737580780915265,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          }
+        },
+        {
+          "entry_at": "2026-09-26T13:15:00+00:00",
+          "tp_hit": false,
+          "sl_hit": false,
+          "entry": 0.33663,
+          "status": "TIMEOUT",
+          "exit_at": "2026-09-27T13:15:00+00:00",
+          "exit": 0.333702,
+          "gross_pct": 0.8697977007396804,
+          "key": "TRXUSD/2026-09-26T12:45:00+00:00",
+          "pair": "TRXUSD",
+          "direction": "SHORT",
+          "timestamp_utc": "2026-09-26T13:00:01+00:00",
+          "trade_plan": {
+            "direction": "SHORT",
+            "entry": 0.336617,
+            "entry_zone_low": 0.33577545750000004,
+            "entry_zone_high": 0.33745854249999996,
+            "take_profit": 0.31978615,
+            "stop_loss": 0.338300085,
+            "tp_pct": 5.0,
+            "sl_pct": 0.5,
+            "risk_reward": 10.0,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 0.07927523656342168,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.025,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          },
+          "notional_eur": 43.5918427896105,
+          "net_pct": -0.030202299260319698,
+          "pnl_eur": -0.013166
+        }
+      ],
+      "end_exclusive": "2026-10-01T00:00:00+00:00",
+      "return_pct": -12.7605972,
+      "attribution": {
+        "all": {
+          "closed": 382,
+          "gross_eur": 31.173019,
+          "net_eur": -127.605972,
+          "entry_notional_eur": 17642.110048,
+          "weighted_gross_pct": 0.17669665828271253
+        },
+        "pair": {
+          "BNBUSD": {
+            "closed": 22,
+            "gross_eur": 6.617812,
+            "net_eur": -2.601107,
+            "entry_notional_eur": 1024.324291,
+            "weighted_gross_pct": 0.6460660831345995
+          },
+          "ETHUSD": {
+            "closed": 45,
+            "gross_eur": 4.833411,
+            "net_eur": -13.878165,
+            "entry_notional_eur": 2079.064031,
+            "weighted_gross_pct": 0.23248013831526954
+          },
+          "HYPEUSD": {
+            "closed": 31,
+            "gross_eur": 4.023142,
+            "net_eur": -8.841811,
+            "entry_notional_eur": 1429.439316,
+            "weighted_gross_pct": 0.28144898129325857
+          },
+          "SOLUSD": {
+            "closed": 46,
+            "gross_eur": 7.939801,
+            "net_eur": -11.115176,
+            "entry_notional_eur": 2117.219593,
+            "weighted_gross_pct": 0.375010728122495
+          },
+          "TRXUSD": {
+            "closed": 40,
+            "gross_eur": 4.479693,
+            "net_eur": -12.099488,
+            "entry_notional_eur": 1842.131278,
+            "weighted_gross_pct": 0.24317991373396805
+          },
+          "XBTUSD": {
+            "closed": 56,
+            "gross_eur": 3.547303,
+            "net_eur": -19.676348,
+            "entry_notional_eur": 2580.405645,
+            "weighted_gross_pct": 0.13747074592112557
+          },
+          "XDGUSD": {
+            "closed": 41,
+            "gross_eur": 1.785895,
+            "net_eur": -15.212581,
+            "entry_notional_eur": 1888.719609,
+            "weighted_gross_pct": 0.09455585893756961
+          },
+          "XMRUSD": {
+            "closed": 26,
+            "gross_eur": -1.504109,
+            "net_eur": -12.152978,
+            "entry_notional_eur": 1183.20771,
+            "weighted_gross_pct": -0.12712126266993856
+          },
+          "XRPUSD": {
+            "closed": 48,
+            "gross_eur": -2.049608,
+            "net_eur": -22.204807,
+            "entry_notional_eur": 2239.466478,
+            "weighted_gross_pct": -0.0915221699338862
+          },
+          "ZECUSD": {
+            "closed": 27,
+            "gross_eur": 1.499679,
+            "net_eur": -9.82351,
+            "entry_notional_eur": 1258.132096,
+            "weighted_gross_pct": 0.11919883839500987
+          }
+        },
+        "direction": {
+          "LONG": {
+            "closed": 216,
+            "gross_eur": 22.71431,
+            "net_eur": -66.996671,
+            "entry_notional_eur": 9967.886724,
+            "weighted_gross_pct": 0.22787487913513435
+          },
+          "SHORT": {
+            "closed": 166,
+            "gross_eur": 8.458709,
+            "net_eur": -60.609301,
+            "entry_notional_eur": 7674.223324,
+            "weighted_gross_pct": 0.1102223472427866
+          }
+        },
+        "status": {
+          "SL": {
+            "closed": 281,
+            "gross_eur": -69.099759,
+            "net_eur": -186.250374,
+            "entry_notional_eur": 13016.734934,
+            "weighted_gross_pct": -0.530853242172004
+          },
+          "TIMEOUT": {
+            "closed": 77,
+            "gross_eur": 45.798717,
+            "net_eur": 13.989749,
+            "entry_notional_eur": 3534.329793,
+            "weighted_gross_pct": 1.2958246726405274
+          },
+          "TP": {
+            "closed": 24,
+            "gross_eur": 54.474061,
+            "net_eur": 44.654653,
+            "entry_notional_eur": 1091.045321,
+            "weighted_gross_pct": 4.992832086615222
+          }
+        }
+      },
+      "gross_eur": 31.173019,
+      "cost_scenarios": [
+        {
+          "cost_pct": 0.0,
+          "net_eur": 36.02627,
+          "balance_eur": 1036.02627,
+          "closed": 382,
+          "return_pct": 3.6026269999999996
+        },
+        {
+          "cost_pct": 0.45000000000000007,
+          "net_eur": -49.275872,
+          "balance_eur": 950.724128,
+          "closed": 382,
+          "return_pct": -4.9275872
+        },
+        {
+          "cost_pct": 0.9000000000000001,
+          "net_eur": -127.605972,
+          "balance_eur": 872.394028,
+          "closed": 382,
+          "return_pct": -12.7605972
+        }
+      ]
+    },
+    "last_61_days": {
+      "started_at": "2026-08-01T00:00:00+00:00",
+      "initial_eur": 1000.0,
+      "balance_eur": 969.708203,
+      "net_eur": -30.291797,
+      "costs_eur": 60.227041,
+      "cost_pct": 0.9000000000000001,
+      "allocation_pct": 5.0,
+      "plans": 220,
+      "closed": 137,
+      "target": 100,
+      "wins": 32,
+      "win_rate_pct": 23.357664233576642,
+      "profit_factor": 0.5653770277827489,
+      "max_drawdown_pct": 3.445509593928398,
+      "counts": {
+        "SL": 94,
+        "NO_FILL": 62,
+        "SKIPPED": 21,
+        "TIMEOUT": 30,
+        "TP": 13
+      },
+      "recent": [
+        {
+          "entry_at": "2026-09-28T10:15:00+00:00",
+          "tp_hit": false,
+          "sl_hit": true,
+          "entry": 82724.2,
+          "status": "SKIPPED",
+          "exit_at": "2026-09-28T11:45:00+00:00",
+          "exit": 83046.06449999998,
+          "gross_pct": -0.3890814296179129,
+          "key": "XBTUSD/2026-09-28T09:45:00+00:00",
+          "pair": "XBTUSD",
+          "direction": "SHORT",
+          "timestamp_utc": "2026-09-28T10:00:01+00:00",
+          "trade_plan": {
+            "direction": "SHORT",
+            "entry": 82632.9,
+            "entry_zone_low": 82426.31775,
+            "entry_zone_high": 82839.48224999999,
+            "take_profit": 78501.25499999999,
+            "stop_loss": 83046.06449999998,
+            "tp_pct": 5.0,
+            "sl_pct": 0.5,
+            "risk_reward": 10.0,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 0.4513488192266252,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.025,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          }
+        },
+        {
+          "entry_at": "2026-09-28T06:45:00+00:00",
+          "tp_hit": false,
+          "sl_hit": true,
+          "entry": 83158.0,
+          "status": "SL",
+          "exit_at": "2026-09-28T12:15:00+00:00",
+          "exit": 83449.37099999998,
+          "gross_pct": -0.3503824045792162,
+          "key": "XBTUSD/2026-09-28T06:15:00+00:00",
+          "pair": "XBTUSD",
+          "direction": "SHORT",
+          "timestamp_utc": "2026-09-28T06:30:01+00:00",
+          "trade_plan": {
+            "direction": "SHORT",
+            "entry": 83034.2,
+            "entry_zone_low": 82826.6145,
+            "entry_zone_high": 83241.7855,
+            "take_profit": 78882.48999999999,
+            "stop_loss": 83449.37099999998,
+            "tp_pct": 5.0,
+            "sl_pct": 0.5,
+            "risk_reward": 10.0,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 0.5176024500827416,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.025,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          },
+          "notional_eur": 48.382381987137194,
+          "net_pct": -1.2503824045792165,
+          "pnl_eur": -0.604965
+        },
+        {
+          "entry_at": "2026-09-28T01:45:00+00:00",
+          "tp_hit": false,
+          "sl_hit": false,
+          "status": "NO_FILL",
+          "observed_open": 548.19,
+          "key": "XMRUSD/2026-09-28T01:15:00+00:00",
+          "pair": "XMRUSD",
+          "direction": "LONG",
+          "timestamp_utc": "2026-09-28T01:30:01+00:00",
+          "trade_plan": {
+            "direction": "LONG",
+            "entry": 549.96,
+            "entry_zone_low": 548.5851,
+            "entry_zone_high": 551.3349000000001,
+            "take_profit": 577.4580000000001,
+            "stop_loss": 546.1689285714286,
+            "tp_pct": 5.0,
+            "sl_pct": 0.6893358478019149,
+            "risk_reward": 7.253358455016519,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 0.24526727033170773,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.03446679239009575,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          }
+        },
+        {
+          "entry_at": "2026-09-28T01:00:00+00:00",
+          "tp_hit": false,
+          "sl_hit": false,
+          "entry": 121.65,
+          "status": "TIMEOUT",
+          "exit_at": "2026-09-29T01:00:00+00:00",
+          "exit": 118.09,
+          "gross_pct": 2.926428277846282,
+          "key": "SOLUSD/2026-09-28T00:30:00+00:00",
+          "pair": "SOLUSD",
+          "direction": "SHORT",
+          "timestamp_utc": "2026-09-28T00:45:01+00:00",
+          "trade_plan": {
+            "direction": "SHORT",
+            "entry": 121.67,
+            "entry_zone_low": 121.36582500000002,
+            "entry_zone_high": 121.97417499999999,
+            "take_profit": 115.5865,
+            "stop_loss": 122.59321428571428,
+            "tp_pct": 5.0,
+            "sl_pct": 0.7587854735878091,
+            "risk_reward": 6.589477756286255,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 0.3905745147948942,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.03793927367939046,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          },
+          "notional_eur": 48.382381987137194,
+          "net_pct": 2.026428277846282,
+          "pnl_eur": 0.980434
+        },
+        {
+          "entry_at": "2026-09-28T01:00:00+00:00",
+          "tp_hit": false,
+          "sl_hit": false,
+          "entry": 90.58,
+          "status": "TIMEOUT",
+          "exit_at": "2026-09-29T01:00:00+00:00",
+          "exit": 86.61,
+          "gross_pct": 4.38286597482888,
+          "key": "HYPEUSD/2026-09-28T00:30:00+00:00",
+          "pair": "HYPEUSD",
+          "direction": "SHORT",
+          "timestamp_utc": "2026-09-28T00:45:01+00:00",
+          "trade_plan": {
+            "direction": "SHORT",
+            "entry": 90.6,
+            "entry_zone_low": 90.37349999999999,
+            "entry_zone_high": 90.8265,
+            "take_profit": 86.07,
+            "stop_loss": 91.15267857142857,
+            "tp_pct": 5.0,
+            "sl_pct": 0.6100204982655326,
+            "risk_reward": 8.196445880452325,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 1.0547981343145658,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.030501024913276636,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          },
+          "notional_eur": 48.382381987137194,
+          "net_pct": 3.4828659748288793,
+          "pnl_eur": 1.685094
+        },
+        {
+          "entry_at": "2026-09-27T22:30:00+00:00",
+          "tp_hit": false,
+          "sl_hit": true,
+          "entry": 774.25,
+          "status": "SL",
+          "exit_at": "2026-09-28T00:15:00+00:00",
+          "exit": 779.3473499999999,
+          "gross_pct": -0.6583597029383135,
+          "key": "BNBUSD/2026-09-27T22:00:00+00:00",
+          "pair": "BNBUSD",
+          "direction": "SHORT",
+          "timestamp_utc": "2026-09-27T22:15:01+00:00",
+          "trade_plan": {
+            "direction": "SHORT",
+            "entry": 775.47,
+            "entry_zone_low": 773.531325,
+            "entry_zone_high": 777.408675,
+            "take_profit": 736.6965,
+            "stop_loss": 779.3473499999999,
+            "tp_pct": 5.0,
+            "sl_pct": 0.5,
+            "risk_reward": 10.0,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 0.28860114605052845,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.025,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          },
+          "notional_eur": 48.45371219851733,
+          "net_pct": -1.5583597029383136,
+          "pnl_eur": -0.755083
+        },
+        {
+          "entry_at": "2026-09-27T13:00:00+00:00",
+          "tp_hit": false,
+          "sl_hit": false,
+          "status": "NO_FILL",
+          "observed_open": 92.88,
+          "key": "HYPEUSD/2026-09-27T12:30:00+00:00",
+          "pair": "HYPEUSD",
+          "direction": "LONG",
+          "timestamp_utc": "2026-09-27T12:45:01+00:00",
+          "trade_plan": {
+            "direction": "LONG",
+            "entry": 93.37,
+            "entry_zone_low": 93.13657500000001,
+            "entry_zone_high": 93.603425,
+            "take_profit": 98.03850000000001,
+            "stop_loss": 92.90315000000001,
+            "tp_pct": 5.0,
+            "sl_pct": 0.5,
+            "risk_reward": 10.0,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 0.236666949234644,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.025,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          }
+        },
+        {
+          "entry_at": "2026-09-27T06:30:00+00:00",
+          "tp_hit": false,
+          "sl_hit": true,
+          "entry": 84569.0,
+          "status": "SL",
+          "exit_at": "2026-09-27T23:00:00+00:00",
+          "exit": 84158.095,
+          "gross_pct": -0.48588135132258725,
+          "key": "XBTUSD/2026-09-27T06:00:00+00:00",
+          "pair": "XBTUSD",
+          "direction": "LONG",
+          "timestamp_utc": "2026-09-27T06:15:01+00:00",
+          "trade_plan": {
+            "direction": "LONG",
+            "entry": 84581.0,
+            "entry_zone_low": 84369.5475,
+            "entry_zone_high": 84792.4525,
+            "take_profit": 88810.05,
+            "stop_loss": 84158.095,
+            "tp_pct": 5.0,
+            "sl_pct": 0.5,
+            "risk_reward": 10.0,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 0.2104566162691481,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.025,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          },
+          "notional_eur": 48.45444391632516,
+          "net_pct": -1.3858813513225874,
+          "pnl_eur": -0.671521
+        },
+        {
+          "entry_at": "2026-09-26T20:45:00+00:00",
+          "tp_hit": false,
+          "sl_hit": false,
+          "status": "NO_FILL",
+          "observed_open": 1567.98,
+          "key": "ZECUSD/2026-09-26T20:15:00+00:00",
+          "pair": "ZECUSD",
+          "direction": "LONG",
+          "timestamp_utc": "2026-09-26T20:30:01+00:00",
+          "trade_plan": {
+            "direction": "LONG",
+            "entry": 1581.88,
+            "entry_zone_low": 1577.9253,
+            "entry_zone_high": 1585.8347,
+            "take_profit": 1660.9740000000002,
+            "stop_loss": 1568.9916071428572,
+            "tp_pct": 5.0,
+            "sl_pct": 0.8147516156183053,
+            "risk_reward": 6.136839625909253,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 1.2635776294927843,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.040737580780915265,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          }
+        },
+        {
+          "entry_at": "2026-09-26T13:15:00+00:00",
+          "tp_hit": false,
+          "sl_hit": false,
+          "entry": 0.33663,
+          "status": "TIMEOUT",
+          "exit_at": "2026-09-27T13:15:00+00:00",
+          "exit": 0.333702,
+          "gross_pct": 0.8697977007396804,
+          "key": "TRXUSD/2026-09-26T12:45:00+00:00",
+          "pair": "TRXUSD",
+          "direction": "SHORT",
+          "timestamp_utc": "2026-09-26T13:00:01+00:00",
+          "trade_plan": {
+            "direction": "SHORT",
+            "entry": 0.336617,
+            "entry_zone_low": 0.33577545750000004,
+            "entry_zone_high": 0.33745854249999996,
+            "take_profit": 0.31978615,
+            "stop_loss": 0.338300085,
+            "tp_pct": 5.0,
+            "sl_pct": 0.5,
+            "risk_reward": 10.0,
+            "entry_quality": "OTTIMA",
+            "ema21_distance_pct": 0.07927523656342168,
+            "max_account_allocation_pct": 5.0,
+            "max_drawdown_account_pct": 0.025,
+            "leverage": 1,
+            "mode": "MANUAL_REVIEW_ONLY"
+          },
+          "notional_eur": 48.45444391632516,
+          "net_pct": -0.030202299260319698,
+          "pnl_eur": -0.014634
+        }
+      ],
+      "end_exclusive": "2026-10-01T00:00:00+00:00",
+      "return_pct": -3.0291797,
+      "attribution": {
+        "all": {
+          "closed": 137,
+          "gross_eur": 29.935244,
+          "net_eur": -30.291797,
+          "entry_notional_eur": 6691.893464,
+          "weighted_gross_pct": 0.44733593081120976
+        },
+        "pair": {
+          "BNBUSD": {
+            "closed": 6,
+            "gross_eur": 6.033604,
+            "net_eur": 3.40972,
+            "entry_notional_eur": 291.542644,
+            "weighted_gross_pct": 2.069544277852441
+          },
+          "ETHUSD": {
+            "closed": 17,
+            "gross_eur": 6.655061,
+            "net_eur": -0.830493,
+            "entry_notional_eur": 831.728181,
+            "weighted_gross_pct": 0.800148496421899
+          },
+          "HYPEUSD": {
+            "closed": 10,
+            "gross_eur": -0.712711,
+            "net_eur": -5.090768,
+            "entry_notional_eur": 486.450824,
+            "weighted_gross_pct": -0.14651244655463852
+          },
+          "SOLUSD": {
+            "closed": 17,
+            "gross_eur": 7.639425,
+            "net_eur": 0.182461,
+            "entry_notional_eur": 828.551543,
+            "weighted_gross_pct": 0.922021727547047
+          },
+          "TRXUSD": {
+            "closed": 17,
+            "gross_eur": 0.664167,
+            "net_eur": -6.83154,
+            "entry_notional_eur": 832.856303,
+            "weighted_gross_pct": 0.0797456382829858
+          },
+          "XBTUSD": {
+            "closed": 23,
+            "gross_eur": 4.376947,
+            "net_eur": -5.717313,
+            "entry_notional_eur": 1121.584472,
+            "weighted_gross_pct": 0.3902467762057536
+          },
+          "XDGUSD": {
+            "closed": 15,
+            "gross_eur": 3.734358,
+            "net_eur": -2.880318,
+            "entry_notional_eur": 734.963935,
+            "weighted_gross_pct": 0.5081008005788651
+          },
+          "XMRUSD": {
+            "closed": 11,
+            "gross_eur": 2.295431,
+            "net_eur": -2.52757,
+            "entry_notional_eur": 535.888971,
+            "weighted_gross_pct": 0.4283407147446615
+          },
+          "XRPUSD": {
+            "closed": 13,
+            "gross_eur": -0.751994,
+            "net_eur": -6.482668,
+            "entry_notional_eur": 636.74158,
+            "weighted_gross_pct": -0.1181002755779403
+          },
+          "ZECUSD": {
+            "closed": 8,
+            "gross_eur": 0.000956,
+            "net_eur": -3.523309,
+            "entry_notional_eur": 391.58501,
+            "weighted_gross_pct": 0.0002442594229282721
+          }
+        },
+        "direction": {
+          "LONG": {
+            "closed": 79,
+            "gross_eur": 21.888086,
+            "net_eur": -12.80094,
+            "entry_notional_eur": 3854.336257,
+            "weighted_gross_pct": 0.5678821194043865
+          },
+          "SHORT": {
+            "closed": 58,
+            "gross_eur": 8.047157,
+            "net_eur": -17.490857,
+            "entry_notional_eur": 2837.557207,
+            "weighted_gross_pct": 0.28359454642221193
+          }
+        },
+        "status": {
+          "SL": {
+            "closed": 94,
+            "gross_eur": -24.745295,
+            "net_eur": -66.120195,
+            "entry_notional_eur": 4597.211186,
+            "weighted_gross_pct": -0.5382675196625765
+          },
+          "TIMEOUT": {
+            "closed": 30,
+            "gross_eur": 23.117732,
+            "net_eur": 9.94942,
+            "entry_notional_eur": 1463.145849,
+            "weighted_gross_pct": 1.5800019012015687
+          },
+          "TP": {
+            "closed": 13,
+            "gross_eur": 31.562806,
+            "net_eur": 25.878978,
+            "entry_notional_eur": 631.536429,
+            "weighted_gross_pct": 4.9977807846008035
+          }
+        }
+      },
+      "gross_eur": 29.935244,
+      "cost_scenarios": [
+        {
+          "cost_pct": 0.0,
+          "net_eur": 31.332201,
+          "balance_eur": 1031.332201,
+          "closed": 137,
+          "return_pct": 3.1332201
+        },
+        {
+          "cost_pct": 0.45000000000000007,
+          "net_eur": 0.056983,
+          "balance_eur": 1000.056983,
+          "closed": 137,
+          "return_pct": 0.0056983
+        },
+        {
+          "cost_pct": 0.9000000000000001,
+          "net_eur": -30.291797,
+          "balance_eur": 969.708203,
+          "closed": 137,
+          "return_pct": -3.0291797
+        }
+      ]
+    }
+  }
+}
