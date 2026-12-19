@@ -1,0 +1,24 @@
+{
+  "days_per_arm": 1275,
+  "weeks": 182,
+  "ledger_checks": {
+    "trend": {
+      "fills": 630,
+      "under_1_usd": 149,
+      "under_5_usd": 284,
+      "median_size_usd": 6.51909518919346
+    },
+    "risk": {
+      "fills": 1052,
+      "under_1_usd": 303,
+      "under_5_usd": 833,
+      "median_size_usd": 2.082048342578656
+    },
+    "matched": {
+      "fills": 984,
+      "under_1_usd": 213,
+      "under_5_usd": 643,
+      "median_size_usd": 3.0174373714108604
+    }
+  }
+}

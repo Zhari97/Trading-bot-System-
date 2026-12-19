@@ -1,0 +1,265 @@
+{
+  "mode": "offline_research",
+  "start": "2022-01-03T00:00:00+00:00",
+  "liquidation": "2025-06-30T00:00:00+00:00",
+  "weeks": 182,
+  "day_data_sha256": "45e80c96ef80a8efb8d3dee619cbc1c68e337416ae2b8b56bd0673a18c7692ea",
+  "by_market": {
+    "BNBUSD": {
+      "history": 182
+    },
+    "ETHUSD": {
+      "eligible": 182
+    },
+    "HYPEUSD": {
+      "history": 182
+    },
+    "SOLUSD": {
+      "history": 24,
+      "eligible": 158
+    },
+    "TRXUSD": {
+      "liquidity": 159,
+      "eligible": 23
+    },
+    "XBTUSD": {
+      "eligible": 182
+    },
+    "XDGUSD": {
+      "eligible": 172,
+      "liquidity": 10
+    },
+    "XMRUSD": {
+      "eligible": 107,
+      "liquidity": 75
+    },
+    "XRPUSD": {
+      "eligible": 180,
+      "liquidity": 2
+    },
+    "ZECUSD": {
+      "eligible": 20,
+      "liquidity": 162
+    }
+  },
+  "one_way_fee": 0.0045000000000000005,
+  "scenarios": {
+    "standard": {
+      "trend": {
+        "final": 1194.2093259126461,
+        "net_pct": 19.420932591264606,
+        "fees": 28.943209708775715,
+        "annual_pct": {
+          "2022": -2.3808019728793206,
+          "2023": 5.841934327325693,
+          "2024": 13.81517424202585,
+          "2025": 1.5517208273970295
+        },
+        "max_drawdown_pct": 5.701432934721307,
+        "average_exposure_pct": 6.477101140353846,
+        "peak_exposure_pct": 21.46178727205697,
+        "traded": 6431.8243797279365,
+        "executions": {
+          "BUY": 298,
+          "SELL": 332
+        },
+        "missing_marks": 0
+      },
+      "risk": {
+        "final": 1303.3324645329194,
+        "net_pct": 30.33324645329194,
+        "fees": 20.134709453941326,
+        "annual_pct": {
+          "2022": -11.303157748552106,
+          "2023": 19.57464450440163,
+          "2024": 21.436873355309704,
+          "2025": 1.194609624313947
+        },
+        "max_drawdown_pct": 11.824132990986215,
+        "average_exposure_pct": 14.307333257642378,
+        "peak_exposure_pct": 23.94740496376854,
+        "traded": 4474.379878653627,
+        "executions": {
+          "BUY": 578,
+          "SELL": 474
+        },
+        "missing_marks": 0
+      },
+      "matched": {
+        "final": 1222.3213738087825,
+        "net_pct": 22.232137380878257,
+        "fees": 22.91968018980398,
+        "annual_pct": {
+          "2022": -1.7566092653143794,
+          "2023": 7.60786497403434,
+          "2024": 14.342578239578142,
+          "2025": 1.118371684066588
+        },
+        "max_drawdown_pct": 5.500944381654893,
+        "average_exposure_pct": 6.483390203575207,
+        "peak_exposure_pct": 20.935473007729925,
+        "traded": 5093.262264400884,
+        "executions": {
+          "BUY": 502,
+          "SELL": 482
+        },
+        "missing_marks": 0
+      }
+    },
+    "zero": {
+      "trend": {
+        "final": 1226.770726507588,
+        "net_pct": 22.677072650758802,
+        "fees": 0.0,
+        "annual_pct": {
+          "2022": -2.1264871916339967,
+          "2023": 6.540697692851083,
+          "2024": 15.22180960070103,
+          "2025": 2.1052328398464715
+        },
+        "max_drawdown_pct": 5.105020201060939,
+        "average_exposure_pct": 6.475711557034217,
+        "peak_exposure_pct": 21.45243674888942,
+        "traded": 6520.656479800693,
+        "executions": {
+          "BUY": 298,
+          "SELL": 332
+        },
+        "missing_marks": 0
+      },
+      "risk": {
+        "final": 1327.9052978778425,
+        "net_pct": 32.79052978778425,
+        "fees": 0.0,
+        "annual_pct": {
+          "2022": -10.834028963523357,
+          "2023": 20.0937998363526,
+          "2024": 22.151724954677764,
+          "2025": 1.5191024741046277
+        },
+        "max_drawdown_pct": 11.549772057754948,
+        "average_exposure_pct": 14.30590583849163,
+        "peak_exposure_pct": 23.945512791486088,
+        "traded": 4518.5788056775145,
+        "executions": {
+          "BUY": 578,
+          "SELL": 474
+        },
+        "missing_marks": 0
+      },
+      "matched": {
+        "final": 1248.3427286472593,
+        "net_pct": 24.834272864725925,
+        "fees": 0.0,
+        "annual_pct": {
+          "2022": -1.5586914203875812,
+          "2023": 8.25561689170582,
+          "2024": 15.404593436283665,
+          "2025": 1.5039453804765568
+        },
+        "max_drawdown_pct": 5.025722794796383,
+        "average_exposure_pct": 6.482376665762701,
+        "peak_exposure_pct": 20.927115539418107,
+        "traded": 5148.505080694257,
+        "executions": {
+          "BUY": 502,
+          "SELL": 482
+        },
+        "missing_marks": 0
+      }
+    },
+    "double": {
+      "trend": {
+        "final": 1162.4938969188636,
+        "net_pct": 16.249389691886364,
+        "fees": 57.100815951439316,
+        "annual_pct": {
+          "2022": -2.634536716923741,
+          "2023": 5.147439198961679,
+          "2024": 12.424724648039698,
+          "2025": 1.0008931219690487
+        },
+        "max_drawdown_pct": 6.29815758490917,
+        "average_exposure_pct": 6.478492105730178,
+        "peak_exposure_pct": 21.471148374871387,
+        "traded": 6344.535105715479,
+        "executions": {
+          "BUY": 298,
+          "SELL": 332
+        },
+        "missing_marks": 0
+      },
+      "risk": {
+        "final": 1279.2061733077646,
+        "net_pct": 27.920617330776466,
+        "fees": 39.87665839450812,
+        "annual_pct": {
+          "2022": -11.769912396194371,
+          "2023": 19.057637961303932,
+          "2024": 20.72576957385852,
+          "2025": 0.8710615997999049
+        },
+        "max_drawdown_pct": 12.100745443500205,
+        "average_exposure_pct": 14.308761387159418,
+        "peak_exposure_pct": 23.949300888381075,
+        "traded": 4430.739821612013,
+        "executions": {
+          "BUY": 577,
+          "SELL": 475
+        },
+        "missing_marks": 0
+      },
+      "matched": {
+        "final": 1196.8315881402127,
+        "net_pct": 19.683158814021272,
+        "fees": 45.34898372394136,
+        "annual_pct": {
+          "2022": -1.9541544812658795,
+          "2023": 6.963686839139505,
+          "2024": 13.289743720494185,
+          "2025": 0.73418771223277
+        },
+        "max_drawdown_pct": 5.974075557248327,
+        "average_exposure_pct": 6.484404455654961,
+        "peak_exposure_pct": 20.943834900751433,
+        "traded": 5038.775969326817,
+        "executions": {
+          "BUY": 502,
+          "SELL": 482
+        },
+        "missing_marks": 0
+      }
+    }
+  },
+  "comparisons": {
+    "risk": {
+      "mean_excess_bp_per_week": -5.285024918293217,
+      "interval95_bp_per_week": [
+        -17.169624866641175,
+        6.429987773367768
+      ],
+      "draws": 4999,
+      "block_weeks": 4,
+      "seed": 20261223,
+      "net_difference_pp": -10.912313862027336
+    },
+    "matched": {
+      "mean_excess_bp_per_week": -1.270974355168018,
+      "interval95_bp_per_week": [
+        -4.677180569470935,
+        1.7501549780053345
+      ],
+      "draws": 4999,
+      "block_weeks": 4,
+      "seed": 20261223,
+      "net_difference_pp": -2.811204789613651
+    }
+  },
+  "criteria": {
+    "positive": true,
+    "above_both": false,
+    "drawdown": true,
+    "both_lower_bounds_positive": false
+  },
+  "eligible_for_further_study": false
+}

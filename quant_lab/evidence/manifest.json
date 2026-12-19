@@ -1,0 +1,38 @@
+{
+  "warmup": "2021-01-01T00:00:00+00:00",
+  "start": "2022-01-03T00:00:00+00:00",
+  "liquidation": "2025-06-30T00:00:00+00:00",
+  "sources": [
+    "https://assets.kraken.com/marketing/institutions/Kraken_OHLCVT_Full.zip.part00",
+    "https://assets.kraken.com/marketing/institutions/Kraken_OHLCVT_Full.zip.part01",
+    "https://assets.kraken.com/marketing/institutions/Kraken_OHLCVT_Full.zip.part02",
+    "https://assets.kraken.com/marketing/institutions/Kraken_OHLCVT_Full.zip.part03",
+    "https://assets.kraken.com/marketing/institutions/Kraken_OHLCVT_Full.zip.part04"
+  ],
+  "members": {
+    "BNBUSD": "7e29769f471204c7f43efc06f9963861e2e5c8312b3d22ae1faca18bb1ee3111",
+    "ETHUSD": "644dcd4b89ce17edaecd069cd4855e59afa4651b617a6c65a658c37eadf067cf",
+    "HYPEUSD": "adab16a9386215ee9df0a4220ac9452f7c02ce59df499f5f5b123d28035f2646",
+    "SOLUSD": "63bcb33406df3f1a849e78991eef4de4b5ed10b80472e58bb0e64552c7ad3487",
+    "TRXUSD": "948027d06bbecfa1200a9670f8eb48a44e159aac7bd3f346cff1900413918a9b",
+    "XBTUSD": "4cbb39ef577e383b13cbff81ee2973a38eed4b6d5d250c0388300bcf1e05a9f9",
+    "XDGUSD": "398d366a7ee20c18e71e7bbabadca0a7f04446848e025841483cbdcdcfe470eb",
+    "XMRUSD": "6cb43f1182efc5b760fa2cdceb78776e06c48348f30e9e086f345f7de5b9e301",
+    "XRPUSD": "810da66a2786d616ffd46e089359e7485c3f7bd1ad557c33da1f213b0e8b48f5",
+    "ZECUSD": "5e23152473a0d1273a2a06a1c5b979f4baee487a3c791d1214473e39a8524fff"
+  },
+  "mode": "ranges",
+  "days": {
+    "BNBUSD": 70,
+    "ETHUSD": 1642,
+    "HYPEUSD": 0,
+    "SOLUSD": 1475,
+    "TRXUSD": 1642,
+    "XBTUSD": 1642,
+    "XDGUSD": 1642,
+    "XMRUSD": 1642,
+    "XRPUSD": 1642,
+    "ZECUSD": 1642
+  },
+  "sha256": "45e80c96ef80a8efb8d3dee619cbc1c68e337416ae2b8b56bd0673a18c7692ea"
+}
