@@ -5,7 +5,8 @@ on:
   push:
     branches: [study/kraken-entries]
     paths:
-      - entry_study/**
+      - entry_study/*.py
+      - entry_study/PROTOCOL.md
       - .github/workflows/entry-benchmark.yml
 
 permissions:
@@ -25,12 +26,38 @@ jobs:
       - name: Install dependencies
         run: python -m pip install -r requirements.txt pytest
       - name: Verify the paper simulator
-        run: python -m pytest -q tests
+        run: python -m pytest -q tests entry_study
       - name: Download Q1 prices
         run: python -m entry_study.capture
       - uses: actions/upload-artifact@v4
         with:
           name: entry-study-inputs
           path: entry-inputs/
+          retention-days: 30
+          if-no-files-found: error
+      - name: Replay Q1 and draw both sets of controls
+        run: python -u -m entry_study.benchmark
+      - name: Check study completeness
+        run: |
+          python - <<'PY'
+          import csv, json
+          from pathlib import Path
+          folder = Path("entry-results")
+          report = json.loads((folder / "summary.json").read_text())
+          assert report["identity_check"] and report["bot"]["plans"] > 0
+          assert set(report["controls"]) == {"same_day_4h", "same_month_clock"}
+          assert len((folder / "bot_plans.jsonl").read_text().splitlines()) == report["bot"]["plans"]
+          for name, result in report["controls"].items():
+              with (folder / (name + ".csv")).open() as f:
+                  rows = list(csv.DictReader(f))
+              assert len(rows) == result["draws"] == 4999
+              count = sum(float(r["net_eur"]) >= report["bot"]["net_eur"] for r in rows)
+              assert result["at_least_as_good_as_bot"] == count
+              assert result["upper_tail_mc"] == (count + 1) / 5000
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: entry-study-results
+          path: entry-results/
           retention-days: 30
           if-no-files-found: error
