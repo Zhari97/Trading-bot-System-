@@ -1,0 +1,26 @@
+{
+  "earlier": {
+    "weeks": 156,
+    "days": 1093,
+    "accounts": 15,
+    "cash_target_weeks": 59,
+    "weeks_with_residual": 22,
+    "max_residual_on_cash_target_usd": 7.803353781567694
+  },
+  "development": {
+    "weeks": 182,
+    "days": 1275,
+    "accounts": 15,
+    "cash_target_weeks": 77,
+    "weeks_with_residual": 33,
+    "max_residual_on_cash_target_usd": 16.072361030099273
+  },
+  "recent": {
+    "weeks": 64,
+    "days": 449,
+    "accounts": 15,
+    "cash_target_weeks": 41,
+    "weeks_with_residual": 41,
+    "max_residual_on_cash_target_usd": 2.2603184214519842
+  }
+}

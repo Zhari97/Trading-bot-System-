@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="550" viewBox="0 0 1040 550" role="img" aria-labelledby="tit desc">
+<title id="tit">Il contributo del ritorno alla media</title>
+<desc id="desc">Rispetto alla stessa strategia senza il ritorno alla media, il beneficio stimato è piccolo. Applicando i vincoli osservati a dicembre 2026 diventa negativo in due finestre su tre.</desc>
+<rect width="1040" height="550" fill="#ffffff"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="34.00" y="45.00" font-size="29" font-weight="700" text-anchor="start" fill="#142D42">Quanto aggiunge il ritorno alla media?</text>
+<text x="34.00" y="80.00" font-size="18" font-weight="400" text-anchor="start" fill="#455F70">Scarto di rendimento netto rispetto agli stessi regimi senza la correzione, in punti percentuali</text>
+<rect x="36.00" y="105.00" width="24.00" height="14.00" fill="#08726F"/>
+<text x="71.00" y="118.00" font-size="17" font-weight="700" text-anchor="start" fill="#08726F">Minimo simulato di 5 USD</text>
+<rect x="400.00" y="105.00" width="24.00" height="14.00" fill="#BC420A"/>
+<text x="435.00" y="118.00" font-size="17" font-weight="700" text-anchor="start" fill="#BC420A">5 USD più i vincoli Kraken osservati a dicembre 2026</text>
+<rect x="34.00" y="242.00" width="966.00" height="1.00" fill="#C7D5DB"/>
+<rect x="34.00" y="339.00" width="966.00" height="1.00" fill="#C7D5DB"/>
+<rect x="34.00" y="436.00" width="966.00" height="1.00" fill="#C7D5DB"/>
+<rect x="376.80" y="146.00" width="0.70" height="288.00" fill="#C7D5DB"/>
+<text x="376.80" y="461.00" font-size="16" font-weight="400" text-anchor="middle" fill="#455F70">−0,6</text>
+<rect x="485.20" y="146.00" width="0.70" height="288.00" fill="#C7D5DB"/>
+<text x="485.20" y="461.00" font-size="16" font-weight="400" text-anchor="middle" fill="#455F70">−0,4</text>
+<rect x="593.60" y="146.00" width="0.70" height="288.00" fill="#C7D5DB"/>
+<text x="593.60" y="461.00" font-size="16" font-weight="400" text-anchor="middle" fill="#455F70">−0,2</text>
+<rect x="702.00" y="146.00" width="1.80" height="288.00" fill="#455F70"/>
+<text x="702.00" y="461.00" font-size="16" font-weight="400" text-anchor="middle" fill="#455F70">0</text>
+<rect x="810.40" y="146.00" width="0.70" height="288.00" fill="#C7D5DB"/>
+<text x="810.40" y="461.00" font-size="16" font-weight="400" text-anchor="middle" fill="#455F70">0,2</text>
+<rect x="918.80" y="146.00" width="0.70" height="288.00" fill="#C7D5DB"/>
+<text x="918.80" y="461.00" font-size="16" font-weight="400" text-anchor="middle" fill="#455F70">0,4</text>
+<text x="34.00" y="189.00" font-size="17" font-weight="700" text-anchor="start" fill="#142D42">2019 – inizio 2022</text>
+<text x="34.00" y="214.00" font-size="16" font-weight="400" text-anchor="start" fill="#455F70">156 settimane</text>
+<rect x="702.00" y="168.50" width="77.05" height="18.00" fill="#08726F"/>
+<text x="788.05" y="183.50" font-size="17" font-weight="700" text-anchor="start" fill="#08726F">+0,14</text>
+<rect x="702.00" y="199.50" width="37.41" height="18.00" fill="#BC420A"/>
+<text x="748.41" y="214.50" font-size="17" font-weight="700" text-anchor="start" fill="#BC420A">+0,07</text>
+<text x="34.00" y="286.00" font-size="17" font-weight="700" text-anchor="start" fill="#142D42">2022 – giugno 2025</text>
+<text x="34.00" y="311.00" font-size="16" font-weight="400" text-anchor="start" fill="#455F70">182 settimane</text>
+<rect x="702.00" y="265.50" width="202.83" height="18.00" fill="#08726F"/>
+<text x="913.83" y="280.50" font-size="17" font-weight="700" text-anchor="start" fill="#08726F">+0,37</text>
+<rect x="366.28" y="296.50" width="335.72" height="18.00" fill="#BC420A"/>
+<text x="357.28" y="311.50" font-size="17" font-weight="700" text-anchor="end" fill="#BC420A">−0,62</text>
+<text x="34.00" y="383.00" font-size="17" font-weight="700" text-anchor="start" fill="#142D42">lug 2025 – set 2026</text>
+<text x="34.00" y="408.00" font-size="16" font-weight="400" text-anchor="start" fill="#455F70">64 settimane</text>
+<rect x="702.00" y="362.50" width="76.27" height="18.00" fill="#08726F"/>
+<text x="787.27" y="377.50" font-size="17" font-weight="700" text-anchor="start" fill="#08726F">+0,14</text>
+<rect x="695.01" y="393.50" width="6.99" height="18.00" fill="#BC420A"/>
+<text x="686.01" y="408.50" font-size="17" font-weight="700" text-anchor="end" fill="#BC420A">−0,01</text>
+<text x="34.00" y="505.00" font-size="17" font-weight="400" text-anchor="start" fill="#142D42">A destra dello zero la correzione ha migliorato il risultato. A sinistra lo ha ridotto.</text>
+<text x="34.00" y="530.00" font-size="16" font-weight="400" text-anchor="start" fill="#455F70">Simulazione con costi dello 0,45% per lato. I vincoli attuali sono uno scenario di prova.</text>
+</g></svg>

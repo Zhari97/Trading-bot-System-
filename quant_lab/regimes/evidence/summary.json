@@ -1,0 +1,1961 @@
+{
+  "mode": "retrospective",
+  "observations": 402,
+  "daily_hash": "4a0bec400272da25bb317ad574aa0ac6eeb54f1f88657df575e06e3d54f5d175",
+  "rules_hash": "3181e7851c30f267968d7be8633fe13643713709e91f94a022fb9003a7cdd60a",
+  "periods": {
+    "earlier": {
+      "start": "2019-01-07T00:00:00+00:00",
+      "end": "2022-01-03T00:00:00+00:00",
+      "weeks": 156,
+      "markets": {
+        "XBTUSD": 156,
+        "BCHUSD": 113,
+        "ETHUSD": 155,
+        "XRPUSD": 155,
+        "LTCUSD": 108,
+        "EOSUSD": 14,
+        "XTZUSD": 53,
+        "ADAUSD": 72,
+        "ATOMUSD": 22,
+        "LINKUSD": 66,
+        "XLMUSD": 21,
+        "XMRUSD": 14,
+        "XDGUSD": 43,
+        "SCUSD": 21,
+        "TRXUSD": 5,
+        "ETCUSD": 3,
+        "DOTUSD": 19,
+        "ALGOUSD": 9,
+        "KSMUSD": 1,
+        "ZECUSD": 3,
+        "MANAUSD": 2
+      },
+      "states": {
+        "down": 38,
+        "up": 81,
+        "stress": 21,
+        "mixed": 16
+      },
+      "avg_weekly_bp": {
+        "up": {
+          "adaptive": 31.367533900364503,
+          "regime": 31.36570010023999,
+          "half": 17.19070527334258,
+          "v30": 29.809692185894264,
+          "full": 32.753778045324
+        },
+        "mixed": {
+          "adaptive": -14.80201929285635,
+          "regime": -15.769050833842059,
+          "half": -15.950757705216548,
+          "v30": -11.79388568768841,
+          "full": -36.01154569184258
+        },
+        "down": {
+          "adaptive": 0.16222498410933817,
+          "regime": 0.52218448158021,
+          "half": 9.466174435375464,
+          "v30": 12.280430612695746,
+          "full": 24.601382719562622
+        },
+        "stress": {
+          "adaptive": 0.11093145733014659,
+          "regime": -0.32968700100023873,
+          "half": 6.720184794056676,
+          "v30": -0.2664002600220409,
+          "full": 8.721446084486809
+        }
+      },
+      "cases": {
+        "standard": {
+          "adaptive": {
+            "final": 1251.3509057321703,
+            "cash": 1251.3509057321703,
+            "residual_usd": 0.0,
+            "residuals": {},
+            "net_pct": 25.135090573217035,
+            "cash_pct": 25.135090573217035,
+            "max_drawdown_pct": 5.906752973500873,
+            "mean_exposure_pct": 6.175496530429632,
+            "peak_exposure_pct": 18.61146470076121,
+            "fees": 17.479555999080635,
+            "traded": 3884.345777573475,
+            "fills": 339,
+            "smallest_fill": 5.056061362853,
+            "gaps": {},
+            "status": {
+              "BUY": 149,
+              "MIN_VALUE": 502,
+              "SELL": 190
+            },
+            "no_rule": [
+              "EOSUSD"
+            ]
+          },
+          "regime": {
+            "final": 1249.9292625671656,
+            "cash": 1249.9292625671656,
+            "residual_usd": 0.0,
+            "residuals": {},
+            "net_pct": 24.992926256716565,
+            "cash_pct": 24.992926256716565,
+            "max_drawdown_pct": 5.924762943948081,
+            "mean_exposure_pct": 6.165250525233728,
+            "peak_exposure_pct": 18.611448551319953,
+            "fees": 17.602649908206924,
+            "traded": 3911.6999796015393,
+            "fills": 343,
+            "smallest_fill": 5.10298855,
+            "gaps": {},
+            "status": {
+              "BUY": 151,
+              "MIN_VALUE": 491,
+              "SELL": 192
+            },
+            "no_rule": [
+              "EOSUSD"
+            ]
+          },
+          "half": {
+            "final": 1174.6633021159544,
+            "cash": 1156.6658467446673,
+            "residual_usd": 17.99745537128706,
+            "residuals": {
+              "LINKUSD": {
+                "value": 3.9499819832861998,
+                "lots": 18059851,
+                "age": 0
+              },
+              "LTCUSD": {
+                "value": 2.4451950426,
+                "lots": 1616551,
+                "age": 0
+              },
+              "DOTUSD": {
+                "value": 2.666140197462,
+                "lots": 8976359,
+                "age": 0
+              },
+              "XDGUSD": {
+                "value": 4.55627031298137,
+                "lots": 2612525337,
+                "age": 0
+              },
+              "ALGOUSD": {
+                "value": 4.3798678349574,
+                "lots": 261419097,
+                "age": 0
+              }
+            },
+            "net_pct": 17.466330211595427,
+            "cash_pct": 15.666584674466733,
+            "max_drawdown_pct": 5.396135605336305,
+            "mean_exposure_pct": 5.024705066695218,
+            "peak_exposure_pct": 10.424182743567394,
+            "fees": 5.478668409745214,
+            "traded": 1217.4818688322696,
+            "fills": 157,
+            "smallest_fill": 5.039019713000001,
+            "gaps": {},
+            "status": {
+              "BUY": 70,
+              "MIN_VALUE": 1010,
+              "SELL": 87,
+              "MIN_AT_FILL": 1
+            },
+            "no_rule": [
+              "EOSUSD"
+            ]
+          },
+          "v30": {
+            "final": 1298.3194636105477,
+            "cash": 1290.4876143104364,
+            "residual_usd": 7.831849300111344,
+            "residuals": {
+              "XDGUSD": {
+                "value": 3.56052221567333,
+                "lots": 2041572133,
+                "age": 0
+              },
+              "ETCUSD": {
+                "value": 2.10786310361,
+                "lots": 5956603,
+                "age": 0
+              },
+              "XTZUSD": {
+                "value": 2.1634639808280003,
+                "lots": 46323876,
+                "age": 0
+              }
+            },
+            "net_pct": 29.831946361054772,
+            "cash_pct": 29.048761431043644,
+            "max_drawdown_pct": 5.985271268960246,
+            "mean_exposure_pct": 5.87398647498804,
+            "peak_exposure_pct": 17.372848999941795,
+            "fees": 19.21028771005848,
+            "traded": 4268.95282445744,
+            "fills": 367,
+            "smallest_fill": 5.018179525164,
+            "gaps": {},
+            "status": {
+              "BUY": 161,
+              "MIN_VALUE": 551,
+              "SELL": 206,
+              "NO_FILL": 3,
+              "MIN_AT_FILL": 1
+            },
+            "no_rule": [
+              "EOSUSD"
+            ]
+          },
+          "full": {
+            "final": 1361.0419270526781,
+            "cash": 1361.0419270526781,
+            "residual_usd": 0.0,
+            "residuals": {},
+            "net_pct": 36.10419270526781,
+            "cash_pct": 36.10419270526781,
+            "max_drawdown_pct": 10.374528799800986,
+            "mean_exposure_pct": 10.066736297493415,
+            "peak_exposure_pct": 18.841617463214646,
+            "fees": 15.023516809357833,
+            "traded": 3338.5592909684074,
+            "fills": 303,
+            "smallest_fill": 5.052339669,
+            "gaps": {},
+            "status": {
+              "BUY": 140,
+              "MIN_VALUE": 818,
+              "SELL": 163,
+              "NO_FILL": 2,
+              "MIN_AT_FILL": 1
+            },
+            "no_rule": [
+              "EOSUSD"
+            ]
+          }
+        },
+        "double": {
+          "adaptive": {
+            "final": 1232.0914107348267,
+            "cash": 1232.0914107348267,
+            "residual_usd": 0.0,
+            "residuals": {},
+            "net_pct": 23.209141073482662,
+            "cash_pct": 23.209141073482662,
+            "max_drawdown_pct": 6.309773166559484,
+            "mean_exposure_pct": 6.18030285171341,
+            "peak_exposure_pct": 18.619122722577288,
+            "fees": 34.688844460062256,
+            "traded": 3854.316051118029,
+            "fills": 339,
+            "smallest_fill": 5.000883426,
+            "gaps": {},
+            "status": {
+              "BUY": 149,
+              "MIN_VALUE": 501,
+              "SELL": 190,
+              "MIN_AT_FILL": 1
+            },
+            "no_rule": [
+              "EOSUSD"
+            ]
+          },
+          "regime": {
+            "final": 1230.178918454956,
+            "cash": 1230.178918454956,
+            "residual_usd": 0.0,
+            "residuals": {},
+            "net_pct": 23.017891845495587,
+            "cash_pct": 23.017891845495587,
+            "max_drawdown_pct": 6.334590206029667,
+            "mean_exposure_pct": 6.1677406236598245,
+            "peak_exposure_pct": 18.619098868364123,
+            "fees": 34.92717013630243,
+            "traded": 3880.796681811381,
+            "fills": 343,
+            "smallest_fill": 5.08746405,
+            "gaps": {},
+            "status": {
+              "BUY": 151,
+              "MIN_VALUE": 491,
+              "SELL": 192
+            },
+            "no_rule": [
+              "EOSUSD"
+            ]
+          },
+          "half": {
+            "final": 1168.6705149272652,
+            "cash": 1150.756355568976,
+            "residual_usd": 17.914159358289226,
+            "residuals": {
+              "LINKUSD": {
+                "value": 3.9337195589514002,
+                "lots": 17985497,
+                "age": 0
+              },
+              "LTCUSD": {
+                "value": 2.4345236495999996,
+                "lots": 1609496,
+                "age": 0
+              },
+              "DOTUSD": {
+                "value": 2.653166451222,
+                "lots": 8932679,
+                "age": 0
+              },
+              "XDGUSD": {
+                "value": 4.53428522002478,
+                "lots": 2599919278,
+                "age": 0
+              },
+              "ALGOUSD": {
+                "value": 4.358464478491,
+                "lots": 260141605,
+                "age": 0
+              }
+            },
+            "net_pct": 16.867051492726514,
+            "cash_pct": 15.075635556897593,
+            "max_drawdown_pct": 5.502718454709477,
+            "mean_exposure_pct": 5.025847648905216,
+            "peak_exposure_pct": 10.426745592874756,
+            "fees": 10.930670558973937,
+            "traded": 1214.5189509971042,
+            "fills": 157,
+            "smallest_fill": 5.01857265819402,
+            "gaps": {},
+            "status": {
+              "BUY": 70,
+              "MIN_VALUE": 1010,
+              "SELL": 87,
+              "MIN_AT_FILL": 1
+            },
+            "no_rule": [
+              "EOSUSD"
+            ]
+          },
+          "v30": {
+            "final": 1276.8960473073919,
+            "cash": 1269.1772911899166,
+            "residual_usd": 7.718756117475323,
+            "residuals": {
+              "XDGUSD": {
+                "value": 3.50705419315639,
+                "lots": 2010914039,
+                "age": 0
+              },
+              "ETCUSD": {
+                "value": 2.08041411545,
+                "lots": 5879035,
+                "age": 0
+              },
+              "XTZUSD": {
+                "value": 2.131287808869,
+                "lots": 45634923,
+                "age": 0
+              }
+            },
+            "net_pct": 27.68960473073918,
+            "cash_pct": 26.917729118991662,
+            "max_drawdown_pct": 6.198744952519952,
+            "mean_exposure_pct": 5.882326190934364,
+            "peak_exposure_pct": 17.379301230934793,
+            "fees": 37.99474095515994,
+            "traded": 4221.63788390666,
+            "fills": 365,
+            "smallest_fill": 5.03296794,
+            "gaps": {},
+            "status": {
+              "BUY": 160,
+              "MIN_VALUE": 554,
+              "SELL": 205,
+              "NO_FILL": 3
+            },
+            "no_rule": [
+              "EOSUSD"
+            ]
+          },
+          "full": {
+            "final": 1342.7727900206078,
+            "cash": 1342.7727900206078,
+            "residual_usd": 0.0,
+            "residuals": {},
+            "net_pct": 34.277279002060766,
+            "cash_pct": 34.277279002060766,
+            "max_drawdown_pct": 10.62377209951456,
+            "mean_exposure_pct": 10.06472808551274,
+            "peak_exposure_pct": 18.848850654849233,
+            "fees": 29.84542844657607,
+            "traded": 3316.15871628623,
+            "fills": 302,
+            "smallest_fill": 5.040476143609,
+            "gaps": {},
+            "status": {
+              "BUY": 139,
+              "MIN_VALUE": 820,
+              "SELL": 163,
+              "NO_FILL": 2
+            },
+            "no_rule": [
+              "EOSUSD"
+            ]
+          }
+        },
+        "venue": {
+          "adaptive": {
+            "final": 1228.4519625428675,
+            "cash": 1224.2607133635074,
+            "residual_usd": 4.191249179360057,
+            "residuals": {
+              "XLMUSD": {
+                "value": 4.19124917936,
+                "lots": 1435359308,
+                "age": 0
+              }
+            },
+            "net_pct": 22.845196254286737,
+            "cash_pct": 22.426071336350752,
+            "max_drawdown_pct": 5.5131097658583155,
+            "mean_exposure_pct": 5.336004136023423,
+            "peak_exposure_pct": 18.599889492405786,
+            "fees": 12.899937077235524,
+            "traded": 2866.652683830117,
+            "fills": 226,
+            "smallest_fill": 5.043977504,
+            "gaps": {},
+            "status": {
+              "BUY": 96,
+              "MIN_VOLUME": 473,
+              "MIN_VALUE": 125,
+              "SELL": 130,
+              "MIN_AT_FILL": 1
+            },
+            "no_rule": [
+              "EOSUSD"
+            ]
+          },
+          "regime": {
+            "final": 1227.7617322166914,
+            "cash": 1223.5677626660513,
+            "residual_usd": 4.193969550640077,
+            "residuals": {
+              "XLMUSD": {
+                "value": 4.193969550639999,
+                "lots": 1436290942,
+                "age": 0
+              }
+            },
+            "net_pct": 22.77617322166914,
+            "cash_pct": 22.356776266605127,
+            "max_drawdown_pct": 5.449340284092363,
+            "mean_exposure_pct": 5.314903642370255,
+            "peak_exposure_pct": 18.59987088182133,
+            "fees": 12.983697767740162,
+            "traded": 2885.266170608925,
+            "fills": 229,
+            "smallest_fill": 5.114453568,
+            "gaps": {},
+            "status": {
+              "BUY": 97,
+              "MIN_VOLUME": 471,
+              "MIN_VALUE": 116,
+              "SELL": 132,
+              "MIN_AT_FILL": 1
+            },
+            "no_rule": [
+              "EOSUSD"
+            ]
+          },
+          "half": {
+            "final": 1190.7573277307927,
+            "cash": 1175.7722263234914,
+            "residual_usd": 14.985101407301272,
+            "residuals": {
+              "ETHUSD": {
+                "value": 7.323718400000001,
+                "lots": 191120,
+                "age": 0
+              },
+              "LINKUSD": {
+                "value": 3.9341414625012003,
+                "lots": 17987426,
+                "age": 0
+              },
+              "BCHUSD": {
+                "value": 1.2043079378,
+                "lots": 268543,
+                "age": 0
+              },
+              "LTCUSD": {
+                "value": 2.5229336069999997,
+                "lots": 1667945,
+                "age": 0
+              }
+            },
+            "net_pct": 19.075732773079256,
+            "cash_pct": 17.577222632349134,
+            "max_drawdown_pct": 5.657048545730802,
+            "mean_exposure_pct": 5.667058367787572,
+            "peak_exposure_pct": 12.277138247083531,
+            "fees": 4.270364540682923,
+            "traded": 948.9698979295385,
+            "fills": 111,
+            "smallest_fill": 5.003786573999999,
+            "gaps": {},
+            "status": {
+              "BUY": 49,
+              "MIN_VOLUME": 730,
+              "MIN_VALUE": 320,
+              "SELL": 62
+            },
+            "no_rule": [
+              "EOSUSD"
+            ]
+          },
+          "v30": {
+            "final": 1247.797294973701,
+            "cash": 1225.1158668127805,
+            "residual_usd": 22.681428160920404,
+            "residuals": {
+              "ADAUSD": {
+                "value": 11.0614518518805,
+                "lots": 802774350,
+                "age": 0
+              },
+              "BCHUSD": {
+                "value": 6.8849283348,
+                "lots": 1535238,
+                "age": 0
+              },
+              "XLMUSD": {
+                "value": 4.73504797424,
+                "lots": 1621591772,
+                "age": 0
+              }
+            },
+            "net_pct": 24.779729497370084,
+            "cash_pct": 22.51158668127804,
+            "max_drawdown_pct": 7.128504183515405,
+            "mean_exposure_pct": 5.5476556951384,
+            "peak_exposure_pct": 15.688819170825628,
+            "fees": 13.964297134648838,
+            "traded": 3103.1771410330753,
+            "fills": 244,
+            "smallest_fill": 5.1848838797816,
+            "gaps": {},
+            "status": {
+              "BUY": 107,
+              "MIN_VALUE": 109,
+              "SELL": 137,
+              "MIN_VOLUME": 576,
+              "NO_FILL": 2,
+              "MIN_AT_FILL": 1
+            },
+            "no_rule": [
+              "EOSUSD"
+            ]
+          },
+          "full": {
+            "final": 1309.2011459204725,
+            "cash": 1297.7614590344326,
+            "residual_usd": 11.439686886039908,
+            "residuals": {
+              "BCHUSD": {
+                "value": 6.778105162799999,
+                "lots": 1511418,
+                "age": 0
+              },
+              "XLMUSD": {
+                "value": 4.661581723239999,
+                "lots": 1596432097,
+                "age": 0
+              }
+            },
+            "net_pct": 30.92011459204724,
+            "cash_pct": 29.776145903443265,
+            "max_drawdown_pct": 9.544367688067501,
+            "mean_exposure_pct": 10.09529207622496,
+            "peak_exposure_pct": 18.829337947979212,
+            "fees": 11.328874158851557,
+            "traded": 2517.527590855902,
+            "fills": 217,
+            "smallest_fill": 5.0380346904648,
+            "gaps": {},
+            "status": {
+              "BUY": 100,
+              "MIN_VOLUME": 698,
+              "SELL": 117,
+              "MIN_VALUE": 235,
+              "NO_FILL": 2,
+              "MIN_AT_FILL": 1
+            },
+            "no_rule": [
+              "EOSUSD"
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "regime": {
+          "mean_excess_bp_per_week": 0.0717664691468042,
+          "interval95_bp_per_week": [
+            -0.1681913824581331,
+            0.2742662639538842
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223,
+          "net_pp": 0.14216431650046957
+        },
+        "half": {
+          "mean_excess_bp_per_week": 4.32281111645621,
+          "interval95_bp_per_week": [
+            -5.538058157390408,
+            14.94388961715157
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223,
+          "net_pp": 7.668760361621608
+        },
+        "v30": {
+          "mean_excess_bp_per_week": -2.4007231194390095,
+          "interval95_bp_per_week": [
+            -11.008973429615821,
+            6.176386288979448
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223,
+          "net_pp": -4.6968557878377375
+        },
+        "full": {
+          "mean_excess_bp_per_week": -5.65668047740676,
+          "interval95_bp_per_week": [
+            -17.126582844729207,
+            5.487074991501412
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223,
+          "net_pp": -10.969102132050779
+        }
+      },
+      "criteria": {
+        "positive_net": true,
+        "positive_double": true,
+        "beats_three": false,
+        "drawdown": false,
+        "lower_bounds": false
+      },
+      "passes": false
+    },
+    "development": {
+      "start": "2022-01-03T00:00:00+00:00",
+      "end": "2025-06-30T00:00:00+00:00",
+      "weeks": 182,
+      "markets": {
+        "XBTUSD": 182,
+        "ETHUSD": 182,
+        "DOTUSD": 100,
+        "ADAUSD": 158,
+        "LINKUSD": 105,
+        "ATOMUSD": 43,
+        "XRPUSD": 177,
+        "MANAUSD": 8,
+        "LTCUSD": 100,
+        "XDGUSD": 158,
+        "CRVUSD": 8,
+        "FLOWUSD": 2,
+        "ZECUSD": 10,
+        "XMRUSD": 17,
+        "MATICUSD": 91,
+        "SOLUSD": 158,
+        "AVAXUSD": 43,
+        "MINAUSD": 1,
+        "BCHUSD": 7,
+        "EOSUSD": 8,
+        "INJUSD": 9,
+        "ICPUSD": 8,
+        "RNDRUSD": 7,
+        "FETUSD": 27,
+        "SHIBUSD": 8,
+        "NEARUSD": 25,
+        "PEPEUSD": 54,
+        "UNIUSD": 1,
+        "FTMUSD": 11,
+        "AAVEUSD": 4,
+        "SUIUSD": 40,
+        "SEIUSD": 7,
+        "TIAUSD": 3,
+        "XLMUSD": 6,
+        "XCNUSD": 5,
+        "WIFUSD": 5
+      },
+      "states": {
+        "down": 74,
+        "stress": 3,
+        "mixed": 26,
+        "up": 79
+      },
+      "avg_weekly_bp": {
+        "up": {
+          "adaptive": 9.774658555322583,
+          "regime": 9.789834533089094,
+          "half": 5.035232422570711,
+          "v30": 9.789254610530302,
+          "full": 11.083212838012042
+        },
+        "mixed": {
+          "adaptive": 0.23167229911857934,
+          "regime": -1.2017741353678937,
+          "half": 1.8726724115975408,
+          "v30": 13.188224480644461,
+          "full": 3.824889983471627
+        },
+        "down": {
+          "adaptive": 1.2709155712583455,
+          "regime": 1.366202908497394,
+          "half": 5.924388179687872,
+          "v30": 0.38720190031259094,
+          "full": 6.415385485281959
+        },
+        "stress": {
+          "adaptive": -0.6959788793677497,
+          "regime": -2.118321648493978,
+          "half": -1.3567364042351335,
+          "v30": -6.508715441977397,
+          "full": 4.0200551786073735
+        }
+      },
+      "cases": {
+        "standard": {
+          "adaptive": {
+            "final": 1083.1642630465403,
+            "cash": 1073.5573720493958,
+            "residual_usd": 9.606890997144546,
+            "residuals": {
+              "ADAUSD": {
+                "value": 4.63497414774464,
+                "lots": 802581808,
+                "age": 0
+              },
+              "SOLUSD": {
+                "value": 4.9719168494,
+                "lots": 3240934,
+                "age": 0
+              }
+            },
+            "net_pct": 8.316426304654033,
+            "cash_pct": 7.355737204939583,
+            "max_drawdown_pct": 8.977648587613851,
+            "mean_exposure_pct": 6.89860608447106,
+            "peak_exposure_pct": 23.943204457718785,
+            "fees": 15.903416190050944,
+            "traded": 3534.092486677988,
+            "fills": 385,
+            "smallest_fill": 5.013340229700001,
+            "gaps": {},
+            "status": {
+              "BUY": 189,
+              "MIN_VALUE": 843,
+              "SELL": 196
+            },
+            "no_rule": [
+              "EOSUSD",
+              "FTMUSD",
+              "MATICUSD",
+              "RNDRUSD"
+            ]
+          },
+          "regime": {
+            "final": 1079.4219373675712,
+            "cash": 1074.9781537170913,
+            "residual_usd": 4.4437836504798724,
+            "residuals": {
+              "ADAUSD": {
+                "value": 4.44378365047996,
+                "lots": 769475687,
+                "age": 0
+              }
+            },
+            "net_pct": 7.9421937367571305,
+            "cash_pct": 7.497815371709127,
+            "max_drawdown_pct": 9.086571299024493,
+            "mean_exposure_pct": 6.942950394925473,
+            "peak_exposure_pct": 23.914866833270175,
+            "fees": 15.951720101517985,
+            "traded": 3544.826689226219,
+            "fills": 388,
+            "smallest_fill": 5.028337732300001,
+            "gaps": {},
+            "status": {
+              "BUY": 190,
+              "MIN_VALUE": 850,
+              "SELL": 198
+            },
+            "no_rule": [
+              "EOSUSD",
+              "FTMUSD",
+              "MATICUSD",
+              "RNDRUSD"
+            ]
+          },
+          "half": {
+            "final": 1088.3944647966387,
+            "cash": 1065.766974247845,
+            "residual_usd": 22.62749054879373,
+            "residuals": {
+              "ATOMUSD": {
+                "value": 1.350593066878,
+                "lots": 32130967,
+                "age": 0
+              },
+              "RNDRUSD": {
+                "value": 0.0,
+                "lots": 31421395,
+                "age": 8
+              },
+              "XDGUSD": {
+                "value": 2.1993613239193017,
+                "lots": 1297840842,
+                "age": 0
+              },
+              "ICPUSD": {
+                "value": 1.7350381042199998,
+                "lots": 34161018,
+                "age": 0
+              },
+              "PEPEUSD": {
+                "value": 1.8218252618028108,
+                "lots": 17509132741978,
+                "age": 0
+              },
+              "SUIUSD": {
+                "value": 3.888523684389,
+                "lots": 133999231,
+                "age": 0
+              },
+              "ADAUSD": {
+                "value": 2.91028100607256,
+                "lots": 503937782,
+                "age": 0
+              },
+              "LINKUSD": {
+                "value": 2.3698104165119998,
+                "lots": 17282496,
+                "age": 0
+              },
+              "AVAXUSD": {
+                "value": 2.336761125,
+                "lots": 12462726,
+                "age": 0
+              },
+              "LTCUSD": {
+                "value": 4.01529656,
+                "lots": 4562837,
+                "age": 0
+              }
+            },
+            "net_pct": 8.83944647966386,
+            "cash_pct": 6.576697424784483,
+            "max_drawdown_pct": 4.402792315901616,
+            "mean_exposure_pct": 6.183118074737988,
+            "peak_exposure_pct": 13.768213085363781,
+            "fees": 5.21485213954922,
+            "traded": 1158.8560310109378,
+            "fills": 166,
+            "smallest_fill": 5.0087663279807995,
+            "gaps": {
+              "carried": 7,
+              "zero_mark": 358
+            },
+            "status": {
+              "BUY": 82,
+              "MIN_VALUE": 2116,
+              "SELL": 84,
+              "MIN_AT_FILL": 1,
+              "NO_MARK": 51
+            },
+            "no_rule": [
+              "EOSUSD",
+              "FTMUSD",
+              "MATICUSD",
+              "RNDRUSD"
+            ]
+          },
+          "v30": {
+            "final": 1110.4978026120598,
+            "cash": 1107.9976547663991,
+            "residual_usd": 2.500147845660649,
+            "residuals": {
+              "PEPEUSD": {
+                "value": 2.500147845660728,
+                "lots": 24028331049118,
+                "age": 0
+              }
+            },
+            "net_pct": 11.049780261205978,
+            "cash_pct": 10.799765476639923,
+            "max_drawdown_pct": 7.853497632796014,
+            "mean_exposure_pct": 7.026852994899735,
+            "peak_exposure_pct": 23.431834673953958,
+            "fees": 30.970389083462386,
+            "traded": 6882.308685213864,
+            "fills": 554,
+            "smallest_fill": 5.003805753,
+            "gaps": {},
+            "status": {
+              "BUY": 265,
+              "SELL": 289,
+              "MIN_VALUE": 589
+            },
+            "no_rule": [
+              "FTMUSD",
+              "MATICUSD",
+              "RNDRUSD"
+            ]
+          },
+          "full": {
+            "final": 1141.6866915133198,
+            "cash": 1136.9518752455438,
+            "residual_usd": 4.734816267776068,
+            "residuals": {
+              "WIFUSD": {
+                "value": 4.734816267776,
+                "lots": 542859008,
+                "age": 0
+              }
+            },
+            "net_pct": 14.168669151331992,
+            "cash_pct": 13.695187524554386,
+            "max_drawdown_pct": 12.54079060995339,
+            "mean_exposure_pct": 12.327987763964954,
+            "peak_exposure_pct": 25.70427031280236,
+            "fees": 15.09120582467095,
+            "traded": 3353.6012943713226,
+            "fills": 345,
+            "smallest_fill": 5.0245779768,
+            "gaps": {},
+            "status": {
+              "BUY": 173,
+              "MIN_VALUE": 1711,
+              "SELL": 172
+            },
+            "no_rule": [
+              "EOSUSD",
+              "FTMUSD",
+              "MATICUSD",
+              "RNDRUSD"
+            ]
+          }
+        },
+        "double": {
+          "adaptive": {
+            "final": 1065.8072735154708,
+            "cash": 1055.9519862276418,
+            "residual_usd": 9.855287287829015,
+            "residuals": {
+              "XDGUSD": {
+                "value": 4.954880975829078,
+                "lots": 2923870138,
+                "age": 0
+              },
+              "SOLUSD": {
+                "value": 4.900406311999999,
+                "lots": 3194320,
+                "age": 0
+              }
+            },
+            "net_pct": 6.580727351547089,
+            "cash_pct": 5.595198622764186,
+            "max_drawdown_pct": 9.439545368466018,
+            "mean_exposure_pct": 6.91429484893114,
+            "peak_exposure_pct": 23.9554543769104,
+            "fees": 31.57504617817314,
+            "traded": 3508.3384642414603,
+            "fills": 384,
+            "smallest_fill": 5.0222438632874145,
+            "gaps": {},
+            "status": {
+              "BUY": 189,
+              "MIN_VALUE": 844,
+              "SELL": 195
+            },
+            "no_rule": [
+              "EOSUSD",
+              "FTMUSD",
+              "MATICUSD",
+              "RNDRUSD"
+            ]
+          },
+          "regime": {
+            "final": 1063.4344596539586,
+            "cash": 1059.0540101392723,
+            "residual_usd": 4.380449514686234,
+            "residuals": {
+              "ADAUSD": {
+                "value": 4.38044951468612,
+                "lots": 758508889,
+                "age": 0
+              }
+            },
+            "net_pct": 6.343445965395866,
+            "cash_pct": 5.905401013927225,
+            "max_drawdown_pct": 9.521608019215144,
+            "mean_exposure_pct": 6.952164687776685,
+            "peak_exposure_pct": 23.926854422329132,
+            "fees": 31.67633223701386,
+            "traded": 3519.592470779318,
+            "fills": 388,
+            "smallest_fill": 5.002574532263,
+            "gaps": {},
+            "status": {
+              "BUY": 190,
+              "MIN_VALUE": 852,
+              "SELL": 198
+            },
+            "no_rule": [
+              "EOSUSD",
+              "FTMUSD",
+              "MATICUSD",
+              "RNDRUSD"
+            ]
+          },
+          "half": {
+            "final": 1085.132848644393,
+            "cash": 1061.0707307544444,
+            "residual_usd": 24.062117889948695,
+            "residuals": {
+              "ATOMUSD": {
+                "value": 1.3502281697240002,
+                "lots": 32122286,
+                "age": 0
+              },
+              "RNDRUSD": {
+                "value": 0.0,
+                "lots": 31323531,
+                "age": 8
+              },
+              "XDGUSD": {
+                "value": 2.192077057632924,
+                "lots": 1293542404,
+                "age": 0
+              },
+              "ICPUSD": {
+                "value": 1.72931676309,
+                "lots": 34048371,
+                "age": 0
+              },
+              "PEPEUSD": {
+                "value": 1.8157913922788418,
+                "lots": 17451142645640,
+                "age": 0
+              },
+              "SUIUSD": {
+                "value": 3.875644936113,
+                "lots": 133555427,
+                "age": 0
+              },
+              "ADAUSD": {
+                "value": 2.90011125766988,
+                "lots": 502176811,
+                "age": 0
+              },
+              "AVAXUSD": {
+                "value": 2.3299734375,
+                "lots": 12426525,
+                "age": 0
+              },
+              "LINKUSD": {
+                "value": 3.86228383594,
+                "lots": 28166770,
+                "age": 0
+              },
+              "LTCUSD": {
+                "value": 4.00669104,
+                "lots": 4553058,
+                "age": 0
+              }
+            },
+            "net_pct": 8.513284864439319,
+            "cash_pct": 6.107073075444447,
+            "max_drawdown_pct": 4.419945521541924,
+            "mean_exposure_pct": 6.193170409814875,
+            "peak_exposure_pct": 13.774178079342745,
+            "fees": 10.417670352390187,
+            "traded": 1157.5189280433542,
+            "fills": 166,
+            "smallest_fill": 5.007622778473599,
+            "gaps": {
+              "carried": 7,
+              "zero_mark": 358
+            },
+            "status": {
+              "BUY": 82,
+              "MIN_VALUE": 2119,
+              "SELL": 84,
+              "NO_MARK": 51,
+              "MIN_AT_FILL": 1
+            },
+            "no_rule": [
+              "EOSUSD",
+              "FTMUSD",
+              "MATICUSD",
+              "RNDRUSD"
+            ]
+          },
+          "v30": {
+            "final": 1077.6991947383624,
+            "cash": 1071.501704252397,
+            "residual_usd": 6.197490485965318,
+            "residuals": {
+              "PEPEUSD": {
+                "value": 2.432727709757085,
+                "lots": 23380372030342,
+                "age": 0
+              },
+              "XCNUSD": {
+                "value": 3.7647627762082,
+                "lots": 24542130223,
+                "age": 0
+              }
+            },
+            "net_pct": 7.769919473836229,
+            "cash_pct": 7.15017042523971,
+            "max_drawdown_pct": 8.773045558646563,
+            "mean_exposure_pct": 7.0529005259575985,
+            "peak_exposure_pct": 23.444910807359165,
+            "fees": 60.962512623631845,
+            "traded": 6773.612513736872,
+            "fills": 552,
+            "smallest_fill": 5.004339274911,
+            "gaps": {},
+            "status": {
+              "BUY": 263,
+              "SELL": 289,
+              "MIN_VALUE": 603,
+              "MIN_AT_FILL": 1
+            },
+            "no_rule": [
+              "FTMUSD",
+              "MATICUSD",
+              "RNDRUSD"
+            ]
+          },
+          "full": {
+            "final": 1125.2211740133705,
+            "cash": 1120.5502763207764,
+            "residual_usd": 4.670897692594053,
+            "residuals": {
+              "WIFUSD": {
+                "value": 4.670897692594,
+                "lots": 535530577,
+                "age": 0
+              }
+            },
+            "net_pct": 12.522117401337042,
+            "cash_pct": 12.055027632077643,
+            "max_drawdown_pct": 12.774188706968403,
+            "mean_exposure_pct": 12.334643785702227,
+            "peak_exposure_pct": 25.720190521243047,
+            "fees": 29.987259437618384,
+            "traded": 3331.917715290932,
+            "fills": 345,
+            "smallest_fill": 5.0190832536,
+            "gaps": {},
+            "status": {
+              "BUY": 173,
+              "MIN_VALUE": 1711,
+              "SELL": 172
+            },
+            "no_rule": [
+              "EOSUSD",
+              "FTMUSD",
+              "MATICUSD",
+              "RNDRUSD"
+            ]
+          }
+        },
+        "venue": {
+          "adaptive": {
+            "final": 1087.7003090903072,
+            "cash": 1071.9811829041962,
+            "residual_usd": 15.719126186110998,
+            "residuals": {
+              "XDGUSD": {
+                "value": 7.532046197120139,
+                "lots": 4444652669,
+                "age": 0
+              },
+              "XRPUSD": {
+                "value": 8.187079988990801,
+                "lots": 370815178,
+                "age": 0
+              }
+            },
+            "net_pct": 8.770030909030723,
+            "cash_pct": 7.198118290419631,
+            "max_drawdown_pct": 7.588328664799004,
+            "mean_exposure_pct": 6.379449378463185,
+            "peak_exposure_pct": 23.943203519460482,
+            "fees": 12.378597925111412,
+            "traded": 2750.7995389136477,
+            "fills": 262,
+            "smallest_fill": 5.014580351940001,
+            "gaps": {},
+            "status": {
+              "BUY": 129,
+              "MIN_VOLUME": 766,
+              "MIN_VALUE": 139,
+              "SELL": 133,
+              "MIN_AT_FILL": 2
+            },
+            "no_rule": [
+              "EOSUSD",
+              "FTMUSD",
+              "MATICUSD",
+              "RNDRUSD"
+            ]
+          },
+          "regime": {
+            "final": 1093.894399735349,
+            "cash": 1085.682030321796,
+            "residual_usd": 8.212369413553006,
+            "residuals": {
+              "XRPUSD": {
+                "value": 8.212369413553,
+                "lots": 371960605,
+                "age": 0
+              }
+            },
+            "net_pct": 9.389439973534897,
+            "cash_pct": 8.5682030321796,
+            "max_drawdown_pct": 7.365774627066635,
+            "mean_exposure_pct": 6.32252971735111,
+            "peak_exposure_pct": 23.914850750010405,
+            "fees": 12.224021554706901,
+            "traded": 2716.4492343793117,
+            "fills": 261,
+            "smallest_fill": 5.0754160635508,
+            "gaps": {},
+            "status": {
+              "MIN_VOLUME": 760,
+              "BUY": 126,
+              "SELL": 135,
+              "MIN_VALUE": 147
+            },
+            "no_rule": [
+              "EOSUSD",
+              "FTMUSD",
+              "MATICUSD",
+              "RNDRUSD"
+            ]
+          },
+          "half": {
+            "final": 1086.3598245460955,
+            "cash": 1067.8620442685267,
+            "residual_usd": 18.497780277568836,
+            "residuals": {
+              "SOLUSD": {
+                "value": 6.3907859961,
+                "lots": 4165821,
+                "age": 0
+              },
+              "XRPUSD": {
+                "value": 4.033519165845201,
+                "lots": 182689082,
+                "age": 0
+              },
+              "ADAUSD": {
+                "value": 8.07347511562364,
+                "lots": 1397984983,
+                "age": 0
+              },
+              "RNDRUSD": {
+                "value": 0.0,
+                "lots": 31350300,
+                "age": 8
+              }
+            },
+            "net_pct": 8.635982454609547,
+            "cash_pct": 6.786204426852671,
+            "max_drawdown_pct": 4.5608234193465265,
+            "mean_exposure_pct": 5.5100745184532265,
+            "peak_exposure_pct": 12.490938243312453,
+            "fees": 3.8352434181161437,
+            "traded": 852.276315136921,
+            "fills": 112,
+            "smallest_fill": 5.050476833599999,
+            "gaps": {
+              "carried": 7,
+              "zero_mark": 358
+            },
+            "status": {
+              "MIN_VOLUME": 1418,
+              "BUY": 54,
+              "MIN_VALUE": 459,
+              "SELL": 58,
+              "NO_MARK": 51,
+              "MIN_AT_FILL": 1
+            },
+            "no_rule": [
+              "EOSUSD",
+              "FTMUSD",
+              "MATICUSD",
+              "RNDRUSD"
+            ]
+          },
+          "v30": {
+            "final": 1130.1161872935556,
+            "cash": 1099.4432871529139,
+            "residual_usd": 30.672900140641786,
+            "residuals": {
+              "AVAXUSD": {
+                "value": 2.5848528749999997,
+                "lots": 13785882,
+                "age": 0
+              },
+              "SUIUSD": {
+                "value": 9.996726291,
+                "lots": 344489,
+                "age": 0
+              },
+              "XDGUSD": {
+                "value": 7.492263436307793,
+                "lots": 4421176903,
+                "age": 0
+              },
+              "LINKUSD": {
+                "value": 3.990092098334,
+                "lots": 29098847,
+                "age": 0
+              },
+              "LTCUSD": {
+                "value": 6.6089654399999995,
+                "lots": 7510188,
+                "age": 0
+              }
+            },
+            "net_pct": 13.011618729355568,
+            "cash_pct": 9.944328715291384,
+            "max_drawdown_pct": 5.806740641174491,
+            "mean_exposure_pct": 6.546236086083388,
+            "peak_exposure_pct": 23.070344553652983,
+            "fees": 25.488415331314656,
+            "traded": 5664.092295847701,
+            "fills": 386,
+            "smallest_fill": 5.148797861675,
+            "gaps": {},
+            "status": {
+              "MIN_VOLUME": 708,
+              "BUY": 180,
+              "SELL": 206,
+              "MIN_VALUE": 50
+            },
+            "no_rule": [
+              "FTMUSD",
+              "MATICUSD",
+              "RNDRUSD"
+            ]
+          },
+          "full": {
+            "final": 1177.7054211510238,
+            "cash": 1170.8720911796681,
+            "residual_usd": 6.833329971355624,
+            "residuals": {
+              "XDGUSD": {
+                "value": 6.833329971355558,
+                "lots": 4032340947,
+                "age": 0
+              }
+            },
+            "net_pct": 17.770542115102383,
+            "cash_pct": 17.087209117966818,
+            "max_drawdown_pct": 8.473534911326253,
+            "mean_exposure_pct": 11.455605516586623,
+            "peak_exposure_pct": 25.617645154952896,
+            "fees": 12.641775162384628,
+            "traded": 2809.283369418806,
+            "fills": 254,
+            "smallest_fill": 5.04756373719,
+            "gaps": {},
+            "status": {
+              "MIN_VOLUME": 1351,
+              "BUY": 126,
+              "SELL": 128,
+              "MIN_VALUE": 251
+            },
+            "no_rule": [
+              "EOSUSD",
+              "FTMUSD",
+              "MATICUSD",
+              "RNDRUSD"
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "regime": {
+          "mean_excess_bp_per_week": 0.182892694531775,
+          "interval95_bp_per_week": [
+            -0.206615397455879,
+            0.554340493223717
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223,
+          "net_pp": 0.37423256789690296
+        },
+        "half": {
+          "mean_excess_bp_per_week": -0.05838482904526278,
+          "interval95_bp_per_week": [
+            -6.494742649736699,
+            6.679132639556814
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223,
+          "net_pp": -0.523020175009826
+        },
+        "v30": {
+          "mean_excess_bp_per_week": -1.4021451854025708,
+          "interval95_bp_per_week": [
+            -8.567546153034375,
+            6.061055796502886
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223,
+          "net_pp": -2.7333539565519445
+        },
+        "full": {
+          "mean_excess_bp_per_week": -3.2507600216336208,
+          "interval95_bp_per_week": [
+            -13.226707209403202,
+            6.671092243307068
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223,
+          "net_pp": -5.852242846677958
+        }
+      },
+      "criteria": {
+        "positive_net": true,
+        "positive_double": true,
+        "beats_three": false,
+        "drawdown": false,
+        "lower_bounds": false
+      },
+      "passes": false
+    },
+    "recent": {
+      "start": "2025-07-07T00:00:00+00:00",
+      "end": "2026-09-28T00:00:00+00:00",
+      "weeks": 64,
+      "markets": {
+        "XBTUSD": 64,
+        "ETHUSD": 64,
+        "XRPUSD": 64,
+        "SOLUSD": 64,
+        "XDGUSD": 61,
+        "SUIUSD": 64,
+        "ADAUSD": 60,
+        "PEPEUSD": 5,
+        "TAOUSD": 39,
+        "WIFUSD": 2,
+        "AAVEUSD": 1,
+        "LINKUSD": 21,
+        "XLMUSD": 16,
+        "BONKUSD": 3,
+        "ENAUSD": 8,
+        "AVAXUSD": 5,
+        "LTCUSD": 7,
+        "ZECUSD": 49,
+        "DASHUSD": 2,
+        "XMRUSD": 30,
+        "FARTCOINUSD": 2,
+        "NEARUSD": 6,
+        "SYNUSD": 1,
+        "PUMPUSD": 1,
+        "UNIUSD": 1
+      },
+      "states": {
+        "mixed": 4,
+        "up": 19,
+        "down": 41
+      },
+      "avg_weekly_bp": {
+        "up": {
+          "adaptive": 15.887278678477122,
+          "regime": 15.930041244004434,
+          "half": 6.267920886956491,
+          "v30": 19.16553188282158,
+          "full": 16.047775181985706
+        },
+        "mixed": {
+          "adaptive": -1.7335442942062462,
+          "regime": -4.580821243428956,
+          "half": -0.7757896438578826,
+          "v30": 39.043560351663956,
+          "full": 20.215413969771056
+        },
+        "down": {
+          "adaptive": -0.2722740656200316,
+          "regime": -0.34884790993011533,
+          "half": -3.254196478069465,
+          "v30": -6.701366457266686,
+          "full": -4.986709103522021
+        }
+      },
+      "cases": {
+        "standard": {
+          "adaptive": {
+            "final": 1027.1958924848957,
+            "cash": 1027.1958924848957,
+            "residual_usd": 0.0,
+            "residuals": {},
+            "net_pct": 2.7195892484895623,
+            "cash_pct": 2.7195892484895623,
+            "max_drawdown_pct": 4.782246543297475,
+            "mean_exposure_pct": 4.529059055834458,
+            "peak_exposure_pct": 18.326222437882137,
+            "fees": 4.323805811587149,
+            "traded": 960.8457359082553,
+            "fills": 91,
+            "smallest_fill": 5.083723522361001,
+            "gaps": {},
+            "status": {
+              "BUY": 43,
+              "MIN_VALUE": 217,
+              "SELL": 48
+            },
+            "no_rule": []
+          },
+          "regime": {
+            "final": 1025.7886942946207,
+            "cash": 1025.7886942946207,
+            "residual_usd": 0.0,
+            "residuals": {},
+            "net_pct": 2.5788694294620607,
+            "cash_pct": 2.5788694294620607,
+            "max_drawdown_pct": 4.832056833382747,
+            "mean_exposure_pct": 4.5663078988971515,
+            "peak_exposure_pct": 18.326116965046058,
+            "fees": 4.333138866963464,
+            "traded": 962.919748214103,
+            "fills": 91,
+            "smallest_fill": 5.07941702972,
+            "gaps": {},
+            "status": {
+              "BUY": 43,
+              "MIN_VALUE": 217,
+              "SELL": 48
+            },
+            "no_rule": []
+          },
+          "half": {
+            "final": 996.8412619156624,
+            "cash": 993.2452678783045,
+            "residual_usd": 3.5959940373578547,
+            "residuals": {
+              "PEPEUSD": {
+                "value": 1.7477817031478027,
+                "lots": 40049993197704,
+                "age": 0
+              },
+              "AVAXUSD": {
+                "value": 1.84821233421,
+                "lots": 16954521,
+                "age": 0
+              }
+            },
+            "net_pct": -0.3158738084337642,
+            "cash_pct": -0.6754732121695528,
+            "max_drawdown_pct": 7.2833635379838,
+            "mean_exposure_pct": 6.8174954677462285,
+            "peak_exposure_pct": 12.924846291667874,
+            "fees": 2.057403355389461,
+            "traded": 457.20074564210245,
+            "fills": 65,
+            "smallest_fill": 5.0183403569000005,
+            "gaps": {},
+            "status": {
+              "BUY": 37,
+              "MIN_VALUE": 801,
+              "SELL": 28
+            },
+            "no_rule": []
+          },
+          "v30": {
+            "final": 1022.8764058184472,
+            "cash": 1018.5045685064069,
+            "residual_usd": 4.37183731204027,
+            "residuals": {
+              "XLMUSD": {
+                "value": 2.55688698975228,
+                "lots": 1184720274,
+                "age": 0
+              },
+              "ENAUSD": {
+                "value": 1.8149503222880001,
+                "lots": 665792488,
+                "age": 0
+              }
+            },
+            "net_pct": 2.2876405818447187,
+            "cash_pct": 1.8504568506406915,
+            "max_drawdown_pct": 6.445020605314012,
+            "mean_exposure_pct": 6.550578884333306,
+            "peak_exposure_pct": 17.840963598110715,
+            "fees": 8.925398792257004,
+            "traded": 1983.42195383489,
+            "fills": 164,
+            "smallest_fill": 5.111356671020459,
+            "gaps": {},
+            "status": {
+              "BUY": 75,
+              "MIN_VALUE": 330,
+              "SELL": 89
+            },
+            "no_rule": []
+          },
+          "full": {
+            "final": 1012.6572239129893,
+            "cash": 1012.6572239129893,
+            "residual_usd": 0.0,
+            "residuals": {},
+            "net_pct": 1.265722391298918,
+            "cash_pct": 1.265722391298918,
+            "max_drawdown_pct": 12.827905170269426,
+            "mean_exposure_pct": 13.11329650715605,
+            "peak_exposure_pct": 25.305841540973127,
+            "fees": 6.212444837143789,
+            "traded": 1380.5432971430644,
+            "fills": 142,
+            "smallest_fill": 5.0589793933000005,
+            "gaps": {},
+            "status": {
+              "BUY": 76,
+              "MIN_VALUE": 545,
+              "SELL": 66,
+              "MIN_AT_FILL": 1
+            },
+            "no_rule": []
+          }
+        },
+        "double": {
+          "adaptive": {
+            "final": 1022.8145354612988,
+            "cash": 1022.8145354612988,
+            "residual_usd": 0.0,
+            "residuals": {},
+            "net_pct": 2.2814535461298746,
+            "cash_pct": 2.2814535461298746,
+            "max_drawdown_pct": 4.971962710129485,
+            "mean_exposure_pct": 4.531884619216432,
+            "peak_exposure_pct": 18.341164960090335,
+            "fees": 8.634592620258918,
+            "traded": 959.3991800287688,
+            "fills": 91,
+            "smallest_fill": 5.078399899524,
+            "gaps": {},
+            "status": {
+              "BUY": 43,
+              "MIN_VALUE": 217,
+              "SELL": 48
+            },
+            "no_rule": []
+          },
+          "regime": {
+            "final": 1021.399455389943,
+            "cash": 1021.399455389943,
+            "residual_usd": 0.0,
+            "residuals": {},
+            "net_pct": 2.1399455389943034,
+            "cash_pct": 2.1399455389943034,
+            "max_drawdown_pct": 5.019832485795894,
+            "mean_exposure_pct": 4.569211794237568,
+            "peak_exposure_pct": 18.3410477120542,
+            "fees": 8.653254237025473,
+            "traded": 961.4726930028305,
+            "fills": 91,
+            "smallest_fill": 5.073930418638,
+            "gaps": {},
+            "status": {
+              "BUY": 43,
+              "MIN_VALUE": 217,
+              "SELL": 48
+            },
+            "no_rule": []
+          },
+          "half": {
+            "final": 994.7546129950799,
+            "cash": 991.1598406570146,
+            "residual_usd": 3.5947723380653542,
+            "residuals": {
+              "PEPEUSD": {
+                "value": 1.747280123915387,
+                "lots": 40038499631425,
+                "age": 0
+              },
+              "AVAXUSD": {
+                "value": 1.8474922141499999,
+                "lots": 16947915,
+                "age": 0
+              }
+            },
+            "net_pct": -0.5245387004920055,
+            "cash_pct": -0.8840159342985432,
+            "max_drawdown_pct": 7.347868654849387,
+            "mean_exposure_pct": 6.819924953195474,
+            "peak_exposure_pct": 12.928986611637889,
+            "fees": 4.111230278710457,
+            "traded": 456.80336430116193,
+            "fills": 65,
+            "smallest_fill": 5.015848664400001,
+            "gaps": {},
+            "status": {
+              "BUY": 37,
+              "MIN_VALUE": 801,
+              "SELL": 28
+            },
+            "no_rule": []
+          },
+          "v30": {
+            "final": 1013.8677837539176,
+            "cash": 1009.5034273259256,
+            "residual_usd": 4.364356427991993,
+            "residuals": {
+              "XLMUSD": {
+                "value": 2.55306379798396,
+                "lots": 1182948818,
+                "age": 0
+              },
+              "ENAUSD": {
+                "value": 1.8112926300080001,
+                "lots": 664450708,
+                "age": 0
+              }
+            },
+            "net_pct": 1.3867783753917617,
+            "cash_pct": 0.9503427325925573,
+            "max_drawdown_pct": 6.885641529499309,
+            "mean_exposure_pct": 6.554872287655006,
+            "peak_exposure_pct": 17.85251650455483,
+            "fees": 17.780791446028292,
+            "traded": 1975.6434940031438,
+            "fills": 164,
+            "smallest_fill": 5.10669434821608,
+            "gaps": {},
+            "status": {
+              "BUY": 75,
+              "MIN_VALUE": 330,
+              "SELL": 89
+            },
+            "no_rule": []
+          },
+          "full": {
+            "final": 1006.2614378596911,
+            "cash": 1006.2614378596911,
+            "residual_usd": 0.0,
+            "residuals": {},
+            "net_pct": 0.6261437859691021,
+            "cash_pct": 0.6261437859691021,
+            "max_drawdown_pct": 13.055036605629711,
+            "mean_exposure_pct": 13.120766661927872,
+            "peak_exposure_pct": 25.320594690650207,
+            "fees": 12.390284343376479,
+            "traded": 1376.6982603751644,
+            "fills": 142,
+            "smallest_fill": 5.0466654268,
+            "gaps": {},
+            "status": {
+              "BUY": 76,
+              "MIN_VALUE": 546,
+              "SELL": 66
+            },
+            "no_rule": []
+          }
+        },
+        "venue": {
+          "adaptive": {
+            "final": 1037.4999413471544,
+            "cash": 1037.4999413471544,
+            "residual_usd": 0.0,
+            "residuals": {},
+            "net_pct": 3.7499941347154397,
+            "cash_pct": 3.7499941347154397,
+            "max_drawdown_pct": 3.3984747514246294,
+            "mean_exposure_pct": 3.8461959455469357,
+            "peak_exposure_pct": 18.32612396656451,
+            "fees": 3.3621468926371523,
+            "traded": 747.1437539193672,
+            "fills": 55,
+            "smallest_fill": 5.1978202200000005,
+            "gaps": {},
+            "status": {
+              "MIN_VOLUME": 234,
+              "BUY": 26,
+              "SELL": 29,
+              "MIN_VALUE": 4
+            },
+            "no_rule": []
+          },
+          "regime": {
+            "final": 1037.6289643317425,
+            "cash": 1037.6289643317425,
+            "residual_usd": 0.0,
+            "residuals": {},
+            "net_pct": 3.7628964331742454,
+            "cash_pct": 3.7628964331742454,
+            "max_drawdown_pct": 3.3936084561858593,
+            "mean_exposure_pct": 3.833513327724251,
+            "peak_exposure_pct": 18.32610957858203,
+            "fees": 3.41203552505487,
+            "traded": 758.2301166788601,
+            "fills": 57,
+            "smallest_fill": 5.41508434,
+            "gaps": {},
+            "status": {
+              "MIN_VOLUME": 231,
+              "BUY": 27,
+              "SELL": 30,
+              "MIN_VALUE": 5
+            },
+            "no_rule": []
+          },
+          "half": {
+            "final": 1018.18290358197,
+            "cash": 1018.18290358197,
+            "residual_usd": 0.0,
+            "residuals": {},
+            "net_pct": 1.8182903581970056,
+            "cash_pct": 1.8182903581970056,
+            "max_drawdown_pct": 3.7937851215297247,
+            "mean_exposure_pct": 4.422979490142727,
+            "peak_exposure_pct": 11.94638651866976,
+            "fees": 1.8375883203448358,
+            "traded": 408.3529600766302,
+            "fills": 51,
+            "smallest_fill": 5.16291598,
+            "gaps": {},
+            "status": {
+              "MIN_VOLUME": 558,
+              "BUY": 28,
+              "MIN_VALUE": 57,
+              "SELL": 23
+            },
+            "no_rule": []
+          },
+          "v30": {
+            "final": 1019.1943688257536,
+            "cash": 1019.1943688257536,
+            "residual_usd": 0.0,
+            "residuals": {},
+            "net_pct": 1.919436882575365,
+            "cash_pct": 1.919436882575365,
+            "max_drawdown_pct": 6.021361428666793,
+            "mean_exposure_pct": 6.363527300543639,
+            "peak_exposure_pct": 17.872763402424468,
+            "fees": 7.99469198371648,
+            "traded": 1776.5982186036624,
+            "fills": 131,
+            "smallest_fill": 5.1598185899999995,
+            "gaps": {},
+            "status": {
+              "BUY": 60,
+              "MIN_VOLUME": 273,
+              "SELL": 71,
+              "MIN_VALUE": 13
+            },
+            "no_rule": []
+          },
+          "full": {
+            "final": 1015.357685215776,
+            "cash": 1015.357685215776,
+            "residual_usd": 0.0,
+            "residuals": {},
+            "net_pct": 1.5357685215775962,
+            "cash_pct": 1.5357685215775962,
+            "max_drawdown_pct": 12.232860740320639,
+            "mean_exposure_pct": 12.988014980662593,
+            "peak_exposure_pct": 24.949855847843217,
+            "fees": 5.445533583130785,
+            "traded": 1210.1185740290634,
+            "fills": 114,
+            "smallest_fill": 5.008192222499999,
+            "gaps": {},
+            "status": {
+              "BUY": 62,
+              "MIN_VOLUME": 522,
+              "SELL": 52,
+              "MIN_VALUE": 40
+            },
+            "no_rule": []
+          }
+        }
+      },
+      "comparisons": {
+        "regime": {
+          "mean_excess_bp_per_week": 0.2143147916966459,
+          "interval95_bp_per_week": [
+            -0.04259521615764157,
+            0.5415304934844921
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223,
+          "net_pp": 0.14071981902750164
+        },
+        "half": {
+          "mean_excess_bp_per_week": 4.7061812241863334,
+          "interval95_bp_per_week": [
+            -9.1559622532211,
+            18.33026088117754
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223,
+          "net_pp": 3.0354630569233265
+        },
+        "v30": {
+          "mean_excess_bp_per_week": 0.5968368529919896,
+          "interval95_bp_per_week": [
+            -8.62740670014932,
+            9.449225953958909
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223,
+          "net_pp": 0.43194866664484355
+        },
+        "full": {
+          "mean_excess_bp_per_week": 1.6007276551782699,
+          "interval95_bp_per_week": [
+            -26.60220678227759,
+            27.95163510526013
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223,
+          "net_pp": 1.4538668571906443
+        }
+      },
+      "criteria": {
+        "positive_net": true,
+        "positive_double": true,
+        "beats_three": true,
+        "drawdown": true,
+        "lower_bounds": false
+      },
+      "passes": false
+    }
+  },
+  "eligible_for_further_study": false
+}

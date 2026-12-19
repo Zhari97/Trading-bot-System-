@@ -68,9 +68,13 @@ The [July–December 2025 direction study](direction_study/README.md) is complet
 
 The [V2 study](shadow_v2/README.md) runs alongside the original V1. The [prespecified protocol](shadow_v2/PROTOCOL.md) and engine were fixed at 5295390f6112b3e807459afbdfcc0a34a3730f65 before the Q1 diagnostic. Of 65,203 historic evaluations, 320 reached the liquidity check. Historical order books were unavailable, so no return or fill rate was inferred. The [development run](https://github.com/Zhari97/Trading-bot-System-/actions/runs/50538578024) reproduced ten decisions on a recent V1 journal. It is excluded from the paired accounts.
 
+## Active research focus on this branch, 2026-12-19
+
+[The V3.0 study](quant_lab/README.md) did not establish a selection advantage. The follow-up [V3.1 experiment](quant_lab/regimes/README.md) used 402 weeks, historical USD market selection, five portfolio policies and three execution assumptions. The adaptive regime filter and mean-reversion tilt failed the [prespecified criteria](quant_lab/regimes/PROTOCOL.md). See the [audit](quant_lab/regimes/evidence/audit.json) and [full results](quant_lab/regimes/evidence/summary.json). V3 stays offline in research. The datasets are historical and the evidence does not support a trading or ML rollout.
+
 ## Next step
 
-Inspect [the paired ledger](https://github.com/Zhari97/Trading-bot-System-/tree/v2-paper), [comparison runs](https://github.com/Zhari97/Trading-bot-System-/actions/workflows/paper-v2.yml) and coverage before interpreting results. The ledger contains two separate paper portfolios with a common start. Review after at least 30 days and 100 closed trades in each portfolio. Assess realized net returns after costs, drawdown, exposure, skipped or ambiguous entries, four-hour direction accuracy and stability over time. Changes to the pinned rules require a separate series. Preserve the existing V1 paper-history ledger. Keep July 2025 through September 2026 outside confirmation and leave real trading and Telegram off.
+Focus on V3. Separate market exposure from coin selection at comparable risk, and measure how minimum quantities affect the gap between the intended and actual holdings. Freeze any new analysis before measuring it. Preserve all prior evidence and keep the V1 and V2 paper comparison separate. No real orders or Telegram changes.
 
 ## Prior 1h research ideas
 
