@@ -1,0 +1,40 @@
+name: V3.2 execution prices
+on:
+  workflow_dispatch:
+  push:
+    branches: [study/kraken-portfolio]
+    paths:
+      - quant_lab/brake/capture.py
+      - .github/workflows/brake-inputs.yml
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q -r requirements.txt
+      - name: Fetch frozen V3.1 data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download 50545735279 -n regime-inputs -D regime-inputs || echo "Rebuild from public archives"
+      - name: Reconcile historical quotes and retrieve separate recent period
+        run: |
+          python -m quant_lab.regimes.restore_inputs
+          python -u -m quant_lab.brake.capture
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: brake-inputs
+          path: brake-inputs/
+          retention-days: 30
+          if-no-files-found: warn
