@@ -1,0 +1,11 @@
+{
+  "original": "4a0bec400272da25bb317ad574aa0ac6eeb54f1f88657df575e06e3d54f5d175",
+  "extension": "f5b4022d5c364821e4a9ad73a95aec7a4ee45790915126b8d780c7cb136bc5f7",
+  "intraday": "3052620745a928ec6a2c58d74c297ddd1e90b1c4b159501799866d2f569a1e9a",
+  "overlap": 13171,
+  "added": 80659,
+  "source": "https://api.kraken.com/0/public/OHLC",
+  "first": "2026-09-28T00:00:00+00:00",
+  "last": "2026-12-14T00:00:00+00:00",
+  "assembled_at": "2026-12-19T22:22:37.740573+00:00"
+}
