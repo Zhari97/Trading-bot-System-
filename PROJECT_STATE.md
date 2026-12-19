@@ -56,9 +56,13 @@ Batch development: BUILD -> BUILD -> BUILD -> CODE QUALITY -> HISTORICAL BACKTES
 ## Earlier research implementation
 The continuous research-scoring batch is validated by Code Quality + Historical Backtest. It is research-only and must not be moved into LIVE based on this result.
 
+## Matched entry study, 2026-12-19
+
+The [January–March 2026 Kraken timing study](entry_study/README.md) is complete. Net paper return was −3.44% versus a median of −3.37% across 4,999 same-day four-hour controls. The prespecified one-sided tail share was 0.5362. The secondary test that held clock time fixed and varied dates gave −5.57% for the median control and a tail share of 0.0128. Both tests used the same fixed December basket. See the [frozen protocol](entry_study/PROTOCOL.md) and [evidence](entry_study/summary.json). No production strategy or trading changes.
+
 ## Next step
 
-Investigate stop timing and after-cost returns on a distinct period. Preserve the observed pair list for each scan and avoid treating the fixed December basket as the historical dynamic universe. Keep the original data split frozen. The automated Historical Backtest now checks Kraken decisions against the paper account and publishes kraken_backtest_results.json. The older BTCUSDT results remain separate for reference.
+Evaluate directional information independently of entry timing on fresh data. Hold timestamps and pairs fixed and prespecify how directions are reassigned. Avoid fitting new rules to January–September 2026. Preserve the observed pair list for each scan and keep real-money trading disabled.
 
 ## Prior 1h research ideas
 

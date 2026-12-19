@@ -1,0 +1,590 @@
+{
+  "protocol": "entry_study/PROTOCOL.md",
+  "commit": "4a39734474dbf8ef4faabdcd5d03df23d4008ff7",
+  "workflow_run": "50502840625",
+  "start": "2026-01-01T00:00:00+00:00",
+  "end_exclusive": "2026-04-01T00:00:00+00:00",
+  "data": {
+    "quarter": "2026Q1",
+    "url": "https://assets.kraken.com/marketing/institutions/Kraken_OHLCVT_2026Q1.zip",
+    "archive_sha256": "9e0e2d35fcacb0281951ebd5863ec118fd1c30f551b22470021ffcd8c5e49ff4",
+    "prices_sha256": "e582ce3543f6e144b34fbdc649f775a042e4a550d5d1768b3ee4b44f9f6d73a5",
+    "bar_counts": {
+      "BNBUSD": 8636,
+      "ETHUSD": 8639,
+      "HYPEUSD": 5973,
+      "SOLUSD": 8639,
+      "TRXUSD": 8639,
+      "XBTUSD": 8639,
+      "XDGUSD": 8639,
+      "XMRUSD": 8639,
+      "XRPUSD": 8639,
+      "ZECUSD": 8639
+    }
+  },
+  "coverage": {
+    "BNBUSD": {
+      "candles": 8636,
+      "first_bar": "2026-01-01T00:00:00+00:00",
+      "last_bar": "2026-03-31T23:45:00+00:00",
+      "evaluations": 4944,
+      "classes": {
+        "WATCH": 3213,
+        "NO TRADE": 1206,
+        "SETUP": 509,
+        "FORTE": 16
+      }
+    },
+    "ETHUSD": {
+      "candles": 8639,
+      "first_bar": "2026-01-01T00:00:00+00:00",
+      "last_bar": "2026-03-31T23:45:00+00:00",
+      "evaluations": 7104,
+      "classes": {
+        "NO TRADE": 1636,
+        "SETUP": 870,
+        "WATCH": 4565,
+        "FORTE": 33
+      }
+    },
+    "HYPEUSD": {
+      "candles": 5973,
+      "first_bar": "2026-01-28T15:00:00+00:00",
+      "last_bar": "2026-03-31T23:45:00+00:00",
+      "evaluations": 2275,
+      "classes": {
+        "WATCH": 1462,
+        "NO TRADE": 576,
+        "SETUP": 228,
+        "FORTE": 9
+      }
+    },
+    "SOLUSD": {
+      "candles": 8639,
+      "first_bar": "2026-01-01T00:00:00+00:00",
+      "last_bar": "2026-03-31T23:45:00+00:00",
+      "evaluations": 7104,
+      "classes": {
+        "WATCH": 4668,
+        "FORTE": 29,
+        "SETUP": 882,
+        "NO TRADE": 1525
+      }
+    },
+    "TRXUSD": {
+      "candles": 8639,
+      "first_bar": "2026-01-01T00:00:00+00:00",
+      "last_bar": "2026-03-31T23:45:00+00:00",
+      "evaluations": 7104,
+      "classes": {
+        "NO TRADE": 1551,
+        "SETUP": 836,
+        "WATCH": 4695,
+        "FORTE": 22
+      }
+    },
+    "XBTUSD": {
+      "candles": 8639,
+      "first_bar": "2026-01-01T00:00:00+00:00",
+      "last_bar": "2026-03-31T23:45:00+00:00",
+      "evaluations": 7104,
+      "classes": {
+        "WATCH": 4565,
+        "SETUP": 950,
+        "NO TRADE": 1558,
+        "FORTE": 31
+      }
+    },
+    "XDGUSD": {
+      "candles": 8639,
+      "first_bar": "2026-01-01T00:00:00+00:00",
+      "last_bar": "2026-03-31T23:45:00+00:00",
+      "evaluations": 7104,
+      "classes": {
+        "WATCH": 4676,
+        "NO TRADE": 1700,
+        "SETUP": 698,
+        "FORTE": 30
+      }
+    },
+    "XMRUSD": {
+      "candles": 8639,
+      "first_bar": "2026-01-01T00:00:00+00:00",
+      "last_bar": "2026-03-31T23:45:00+00:00",
+      "evaluations": 7104,
+      "classes": {
+        "WATCH": 4601,
+        "SETUP": 793,
+        "NO TRADE": 1683,
+        "FORTE": 27
+      }
+    },
+    "XRPUSD": {
+      "candles": 8639,
+      "first_bar": "2026-01-01T00:00:00+00:00",
+      "last_bar": "2026-03-31T23:45:00+00:00",
+      "evaluations": 7104,
+      "classes": {
+        "WATCH": 4604,
+        "NO TRADE": 1605,
+        "SETUP": 859,
+        "FORTE": 36
+      }
+    },
+    "ZECUSD": {
+      "candles": 8639,
+      "first_bar": "2026-01-01T00:00:00+00:00",
+      "last_bar": "2026-03-31T23:45:00+00:00",
+      "evaluations": 7104,
+      "classes": {
+        "WATCH": 4635,
+        "SETUP": 756,
+        "NO TRADE": 1693,
+        "FORTE": 20
+      }
+    }
+  },
+  "config": {
+    "version": 1,
+    "initial_eur": 1000.0,
+    "allocation_pct": 5.0,
+    "target": 100,
+    "costs": {
+      "entry_fee_pct": 0.4,
+      "exit_fee_pct": 0.4,
+      "slippage_pct": 0.05,
+      "spread_pct": 0.05,
+      "funding_pct_per_period": 0.0
+    }
+  },
+  "identity_check": true,
+  "evaluations": 64051,
+  "signal_times": 236,
+  "bot": {
+    "plans": 253,
+    "return_pct": -3.4378741,
+    "net_eur": -34.378741,
+    "balance_eur": 965.621259,
+    "costs_eur": 67.570423,
+    "closed": 152,
+    "wins": 30,
+    "win_rate_pct": 19.736842105263158,
+    "profit_factor": 0.5862182196067892,
+    "max_drawdown_pct": 3.7247673042643816,
+    "mean_net_pct_per_close": -0.4589090699174709,
+    "mean_gross_pct_per_close": 0.4410909300825293,
+    "NO_FILL": 92,
+    "SKIPPED": 9,
+    "SL": 113,
+    "TP": 20,
+    "TIMEOUT": 19,
+    "AMBIGUOUS": 0,
+    "DATA_GAP": 0,
+    "gross_eur": 33.191682,
+    "cost_scenarios": [
+      {
+        "cost_pct": 0.0,
+        "net_eur": 33.963219,
+        "balance_eur": 1033.963219,
+        "closed": 152,
+        "return_pct": 3.3963219000000002
+      },
+      {
+        "cost_pct": 0.45000000000000007,
+        "net_eur": -0.782937,
+        "balance_eur": 999.217063,
+        "closed": 152,
+        "return_pct": -0.07829370000000001
+      },
+      {
+        "cost_pct": 0.9000000000000001,
+        "net_eur": -34.378741,
+        "balance_eur": 965.621259,
+        "closed": 152,
+        "return_pct": -3.4378741
+      }
+    ],
+    "contributions": {
+      "all": {
+        "closed": 152,
+        "gross_eur": 33.191682,
+        "net_eur": -34.378741,
+        "entry_notional_eur": 7507.82481,
+        "weighted_gross_pct": 0.44209452334914273
+      },
+      "pair": {
+        "BNBUSD": {
+          "closed": 11,
+          "gross_eur": -1.709939,
+          "net_eur": -6.624789,
+          "entry_notional_eur": 546.094471,
+          "weighted_gross_pct": -0.3131214212646272
+        },
+        "ETHUSD": {
+          "closed": 21,
+          "gross_eur": 3.459338,
+          "net_eur": -5.865949,
+          "entry_notional_eur": 1036.143023,
+          "weighted_gross_pct": 0.33386685040214037
+        },
+        "HYPEUSD": {
+          "closed": 6,
+          "gross_eur": -1.899,
+          "net_eur": -4.529816,
+          "entry_notional_eur": 292.312917,
+          "weighted_gross_pct": -0.6496461636847438
+        },
+        "SOLUSD": {
+          "closed": 18,
+          "gross_eur": 5.095507,
+          "net_eur": -2.88512,
+          "entry_notional_eur": 886.736309,
+          "weighted_gross_pct": 0.5746360548658215
+        },
+        "TRXUSD": {
+          "closed": 19,
+          "gross_eur": -1.736672,
+          "net_eur": -10.201469,
+          "entry_notional_eur": 940.533024,
+          "weighted_gross_pct": -0.18464761717717237
+        },
+        "XBTUSD": {
+          "closed": 21,
+          "gross_eur": 6.111935,
+          "net_eur": -3.228166,
+          "entry_notional_eur": 1037.789011,
+          "weighted_gross_pct": 0.5889381031051703
+        },
+        "XDGUSD": {
+          "closed": 16,
+          "gross_eur": 7.202286,
+          "net_eur": 0.10644,
+          "entry_notional_eur": 788.427348,
+          "weighted_gross_pct": 0.9135003026923998
+        },
+        "XMRUSD": {
+          "closed": 11,
+          "gross_eur": 6.158236,
+          "net_eur": 1.265715,
+          "entry_notional_eur": 543.613345,
+          "weighted_gross_pct": 1.1328337792464231
+        },
+        "XRPUSD": {
+          "closed": 20,
+          "gross_eur": 6.122848,
+          "net_eur": -2.795708,
+          "entry_notional_eur": 990.950697,
+          "weighted_gross_pct": 0.6178761495512491
+        },
+        "ZECUSD": {
+          "closed": 9,
+          "gross_eur": 4.387143,
+          "net_eur": 0.380121,
+          "entry_notional_eur": 445.224664,
+          "weighted_gross_pct": 0.9853773928903742
+        }
+      },
+      "direction": {
+        "LONG": {
+          "closed": 75,
+          "gross_eur": 8.863066,
+          "net_eur": -24.536104,
+          "entry_notional_eur": 3711.018871,
+          "weighted_gross_pct": 0.23883105968348653
+        },
+        "SHORT": {
+          "closed": 77,
+          "gross_eur": 24.328617,
+          "net_eur": -9.842637,
+          "entry_notional_eur": 3796.805939,
+          "weighted_gross_pct": 0.6407653433555491
+        }
+      },
+      "status": {
+        "SL": {
+          "closed": 113,
+          "gross_eur": -30.368545,
+          "net_eur": -80.574557,
+          "entry_notional_eur": 5578.445825,
+          "weighted_gross_pct": -0.5443907843534306
+        },
+        "TIMEOUT": {
+          "closed": 19,
+          "gross_eur": 13.706523,
+          "net_eur": 5.253428,
+          "entry_notional_eur": 939.232826,
+          "weighted_gross_pct": 1.4593317721719938
+        },
+        "TP": {
+          "closed": 20,
+          "gross_eur": 49.853704,
+          "net_eur": 40.942389,
+          "entry_notional_eur": 990.146159,
+          "weighted_gross_pct": 5.034984356970156
+        }
+      }
+    }
+  },
+  "controls": {
+    "same_day_4h": {
+      "draws": 4999,
+      "at_least_as_good_as_bot": 2680,
+      "positive_accounts": 0,
+      "upper_tail_mc": 0.5362,
+      "bot_minus_median_pp": -0.0706475000000002,
+      "distributions": {
+        "return_pct": {
+          "n": 4999,
+          "p025": -4.940225740000001,
+          "median": -3.3672266,
+          "p975": -1.699338295
+        },
+        "net_eur": {
+          "n": 4999,
+          "p025": -49.402257399999996,
+          "median": -33.672266,
+          "p975": -16.993382949999997
+        },
+        "balance_eur": {
+          "n": 4999,
+          "p025": 950.5977426000002,
+          "median": 966.327734,
+          "p975": 983.00661705
+        },
+        "costs_eur": {
+          "n": 4999,
+          "p025": 62.06067075,
+          "median": 67.501287,
+          "p975": 73.38342125
+        },
+        "closed": {
+          "n": 4999,
+          "p025": 140.0,
+          "median": 152,
+          "p975": 165.0
+        },
+        "wins": {
+          "n": 4999,
+          "p025": 25.0,
+          "median": 32,
+          "p975": 39.0
+        },
+        "win_rate_pct": {
+          "n": 4999,
+          "p025": 16.666666666666668,
+          "median": 21.05263157894737,
+          "p975": 25.641869095816464
+        },
+        "profit_factor": {
+          "n": 4999,
+          "p025": 0.4317015021491467,
+          "median": 0.5916616802651417,
+          "p975": 0.7831410150789042
+        },
+        "max_drawdown_pct": {
+          "n": 4999,
+          "p025": 2.2070065148417455,
+          "median": 3.596228265443119,
+          "p975": 5.026715800822126
+        },
+        "mean_net_pct_per_close": {
+          "n": 4999,
+          "p025": -0.6638719075989021,
+          "median": -0.45061141555266365,
+          "p975": -0.22376952678275708
+        },
+        "mean_gross_pct_per_close": {
+          "n": 4999,
+          "p025": 0.23612809240109808,
+          "median": 0.44938858444733654,
+          "p975": 0.6762304732172432
+        },
+        "NO_FILL": {
+          "n": 4999,
+          "p025": 73.0,
+          "median": 87,
+          "p975": 100.05
+        },
+        "SKIPPED": {
+          "n": 4999,
+          "p025": 9.0,
+          "median": 14,
+          "p975": 19.0
+        },
+        "SL": {
+          "n": 4999,
+          "p025": 98.95,
+          "median": 111,
+          "p975": 123.0
+        },
+        "TP": {
+          "n": 4999,
+          "p025": 14.0,
+          "median": 20,
+          "p975": 27.0
+        },
+        "TIMEOUT": {
+          "n": 4999,
+          "p025": 16.0,
+          "median": 21,
+          "p975": 26.0
+        },
+        "AMBIGUOUS": {
+          "n": 4999,
+          "p025": 0.0,
+          "median": 0,
+          "p975": 0.0
+        },
+        "DATA_GAP": {
+          "n": 4999,
+          "p025": 0.0,
+          "median": 0,
+          "p975": 1.0
+        }
+      },
+      "seed": 20261219,
+      "strata": 185,
+      "candidate_counts_by_plan": {
+        "5": 1,
+        "12": 1,
+        "16": 251
+      }
+    },
+    "same_month_clock": {
+      "draws": 4999,
+      "at_least_as_good_as_bot": 63,
+      "positive_accounts": 0,
+      "upper_tail_mc": 0.0128,
+      "bot_minus_median_pp": 2.1364481,
+      "distributions": {
+        "return_pct": {
+          "n": 4999,
+          "p025": -7.285863860000001,
+          "median": -5.5743222,
+          "p975": -3.721173995
+        },
+        "net_eur": {
+          "n": 4999,
+          "p025": -72.85863859999999,
+          "median": -55.743222,
+          "p975": -37.21173995
+        },
+        "balance_eur": {
+          "n": 4999,
+          "p025": 927.1413614,
+          "median": 944.256778,
+          "p975": 962.7882600500001
+        },
+        "costs_eur": {
+          "n": 4999,
+          "p025": 59.0848251,
+          "median": 64.57054,
+          "p975": 70.0571099
+        },
+        "closed": {
+          "n": 4999,
+          "p025": 135.0,
+          "median": 148,
+          "p975": 161.0
+        },
+        "wins": {
+          "n": 4999,
+          "p025": 17.0,
+          "median": 25,
+          "p975": 35.0
+        },
+        "win_rate_pct": {
+          "n": 4999,
+          "p025": 11.687837709735522,
+          "median": 17.333333333333332,
+          "p975": 23.404255319148938
+        },
+        "profit_factor": {
+          "n": 4999,
+          "p025": 0.19204358331918142,
+          "median": 0.3413278005237922,
+          "p975": 0.5236242324393714
+        },
+        "max_drawdown_pct": {
+          "n": 4999,
+          "p025": 3.8294230520305517,
+          "median": 5.622659477512161,
+          "p975": 7.299588392231817
+        },
+        "mean_net_pct_per_close": {
+          "n": 4999,
+          "p025": -1.0120799285374147,
+          "median": -0.7768174230137036,
+          "p975": -0.5216069131026386
+        },
+        "mean_gross_pct_per_close": {
+          "n": 4999,
+          "p025": -0.11207992853741466,
+          "median": 0.12318257698629649,
+          "p975": 0.3783930868973615
+        },
+        "NO_FILL": {
+          "n": 4999,
+          "p025": 77.0,
+          "median": 90,
+          "p975": 103.0
+        },
+        "SKIPPED": {
+          "n": 4999,
+          "p025": 9.0,
+          "median": 15,
+          "p975": 22.0
+        },
+        "SL": {
+          "n": 4999,
+          "p025": 99.0,
+          "median": 114,
+          "p975": 128.0
+        },
+        "TP": {
+          "n": 4999,
+          "p025": 4.0,
+          "median": 10,
+          "p975": 16.0
+        },
+        "TIMEOUT": {
+          "n": 4999,
+          "p025": 16.0,
+          "median": 24,
+          "p975": 32.0
+        },
+        "AMBIGUOUS": {
+          "n": 4999,
+          "p025": 0.0,
+          "median": 0,
+          "p975": 0.0
+        },
+        "DATA_GAP": {
+          "n": 4999,
+          "p025": 0.0,
+          "median": 1,
+          "p975": 2.0
+        }
+      },
+      "seed": 20261220,
+      "strata": 199,
+      "candidate_counts_by_plan": {
+        "1": 2,
+        "2": 4,
+        "4": 21,
+        "5": 19,
+        "6": 16,
+        "7": 23,
+        "8": 33,
+        "9": 20,
+        "10": 9,
+        "11": 12,
+        "12": 4,
+        "23": 39,
+        "24": 51
+      }
+    }
+  },
+  "timing_threshold_met": false,
+  "positive_after_costs": false
+}
