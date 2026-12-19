@@ -1,5 +1,7 @@
 # V3 | Conviene scegliere le singole criptovalute?
 
+**Aggiornamento V3.2** · [Avviso giornaliero e soglia sugli acquisti](brake/README.md). Il calo massimo si riduce, ma il rendimento a volatilità comparabile rimane inferiore alla V3.1 nelle due finestre storiche esterne allo sviluppo.
+
 **Aggiornamento V3.1** · [Prova su 402 settimane con paniere dinamico, fasi di mercato e minimi d'ordine](regimes/README.md). Il rapporto qui sotto conserva il primo esperimento della V3.0.
 
 **Verdetto del 19 dicembre 2026. La selezione per tendenza non supera i due controlli.** Il prototipo ha reso il 19,42% cumulato in 182 settimane. Distribuire la stessa esposizione obiettivo fra tutte le monete idonee in base alla volatilità ha reso il 22,23%, con un calo massimo leggermente minore. L'esperimento resta separato da V1 e V2.

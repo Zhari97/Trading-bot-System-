@@ -1,0 +1,1438 @@
+{
+  "research_only": true,
+  "source": {
+    "original": "4a0bec400272da25bb317ad574aa0ac6eeb54f1f88657df575e06e3d54f5d175",
+    "extension": "f5b4022d5c364821e4a9ad73a95aec7a4ee45790915126b8d780c7cb136bc5f7",
+    "intraday": "3052620745a928ec6a2c58d74c297ddd1e90b1c4b159501799866d2f569a1e9a",
+    "overlap": 13171,
+    "added": 80659,
+    "source": "https://api.kraken.com/0/public/OHLC",
+    "first": "2026-09-28T00:00:00+00:00",
+    "last": "2026-12-14T00:00:00+00:00",
+    "assembled_at": "2026-12-19T22:22:37.740573+00:00"
+  },
+  "intervals": {
+    "earlier": {
+      "start": "2019-01-07T00:00:00+00:00",
+      "end": "2022-01-03T00:00:00+00:00",
+      "weeks": 156,
+      "rules": "00:15-01:00 UTC",
+      "signals": {
+        "alerts": 48,
+        "valid": 47,
+        "hits": 15,
+        "false_alerts": 32,
+        "unresolved": 1,
+        "no_control": 0,
+        "missing_input": 0,
+        "mean_days_to_hit": 3.066666666666667,
+        "by_weekday": {
+          "4": 6,
+          "0": 24,
+          "2": 5,
+          "3": 4,
+          "1": 6,
+          "5": 3
+        },
+        "matched_hit_pct": 31.914893617021278,
+        "reference_hit_pct": 35.76444178526569
+      },
+      "cases": {
+        "standard": {
+          "v31": {
+            "final": 1251.3509057321703,
+            "cash": 1251.3509057321703,
+            "residual_usd": 0.0,
+            "net_pct": 25.135090573217035,
+            "max_drawdown_pct": 5.906752973500873,
+            "mean_exposure_pct": 6.175496530429632,
+            "annual_vol_pct": 6.812092968364066,
+            "fees": 17.479555999080635,
+            "traded": 3884.345777573475,
+            "fills": 339,
+            "status": {
+              "BUY": 149,
+              "MIN_VALUE": 502,
+              "SELL": 190
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "warning": {
+            "final": 1222.2502639577883,
+            "cash": 1205.2795146536453,
+            "residual_usd": 16.970749304143055,
+            "net_pct": 22.225026395778833,
+            "max_drawdown_pct": 5.35753347472393,
+            "mean_exposure_pct": 5.123371327502639,
+            "annual_vol_pct": 6.219761277460761,
+            "fees": 20.17503677283592,
+            "traded": 4483.34150507465,
+            "fills": 435,
+            "status": {
+              "BUY": 189,
+              "MIN_VALUE": 579,
+              "SELL": 246,
+              "MIN_AT_FILL": 1
+            },
+            "interventions": {
+              "intraweek_sale": 22,
+              "half_weekly_target": 24,
+              "intraweek_no_sale": 2
+            },
+            "marks": {}
+          },
+          "minimum": {
+            "final": 1212.6973968306606,
+            "cash": 1212.6973968306606,
+            "residual_usd": 0.0,
+            "net_pct": 21.26973968306607,
+            "max_drawdown_pct": 5.334949777495412,
+            "mean_exposure_pct": 5.219209785138465,
+            "annual_vol_pct": 5.84927391562368,
+            "fees": 13.342258323232985,
+            "traded": 2964.9462940517747,
+            "fills": 223,
+            "status": {
+              "BUY": 81,
+              "MIN_VALUE": 369,
+              "SELL": 142,
+              "BUY_BUFFER": 198
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "v32": {
+            "final": 1166.69906242791,
+            "cash": 1150.0670274906524,
+            "residual_usd": 16.63203493725746,
+            "net_pct": 16.669906242790987,
+            "max_drawdown_pct": 4.9537868148535775,
+            "mean_exposure_pct": 4.046818445037685,
+            "annual_vol_pct": 5.029281074809348,
+            "fees": 14.085058278663952,
+            "traded": 3130.0129508142118,
+            "fills": 259,
+            "status": {
+              "BUY": 91,
+              "MIN_VALUE": 410,
+              "SELL": 168,
+              "BUY_BUFFER": 240,
+              "MIN_AT_FILL": 3
+            },
+            "interventions": {
+              "intraweek_sale": 20,
+              "half_weekly_target": 24,
+              "intraweek_no_sale": 4
+            },
+            "marks": {}
+          }
+        },
+        "double": {
+          "v31": {
+            "final": 1232.0914107348267,
+            "cash": 1232.0914107348267,
+            "residual_usd": 0.0,
+            "net_pct": 23.209141073482662,
+            "max_drawdown_pct": 6.309773166559484,
+            "mean_exposure_pct": 6.18030285171341,
+            "annual_vol_pct": 6.8152651674179845,
+            "fees": 34.688844460062256,
+            "traded": 3854.316051118029,
+            "fills": 339,
+            "status": {
+              "BUY": 149,
+              "MIN_VALUE": 501,
+              "SELL": 190,
+              "MIN_AT_FILL": 1
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "warning": {
+            "final": 1198.111596402572,
+            "cash": 1181.4637431694005,
+            "residual_usd": 16.647853233171645,
+            "net_pct": 19.811159640257216,
+            "max_drawdown_pct": 5.851884138926167,
+            "mean_exposure_pct": 5.133670989095669,
+            "annual_vol_pct": 6.219132707087807,
+            "fees": 39.65401474778139,
+            "traded": 4406.001638642378,
+            "fills": 431,
+            "status": {
+              "BUY": 188,
+              "MIN_VALUE": 581,
+              "SELL": 243,
+              "MIN_AT_FILL": 2
+            },
+            "interventions": {
+              "intraweek_sale": 22,
+              "half_weekly_target": 24,
+              "intraweek_no_sale": 2
+            },
+            "marks": {}
+          },
+          "minimum": {
+            "final": 1197.838714516863,
+            "cash": 1192.8379033592157,
+            "residual_usd": 5.000811157647377,
+            "net_pct": 19.78387145168632,
+            "max_drawdown_pct": 5.698018619055734,
+            "mean_exposure_pct": 5.221197191686995,
+            "annual_vol_pct": 5.850273103395252,
+            "fees": 26.4806607721666,
+            "traded": 2942.295641351845,
+            "fills": 222,
+            "status": {
+              "BUY": 81,
+              "MIN_VALUE": 370,
+              "SELL": 141,
+              "BUY_BUFFER": 197,
+              "MIN_AT_FILL": 1
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "v32": {
+            "final": 1151.1578856012725,
+            "cash": 1134.7427508324054,
+            "residual_usd": 16.41513476886712,
+            "net_pct": 15.115788560127253,
+            "max_drawdown_pct": 5.47207045090663,
+            "mean_exposure_pct": 4.048701627184026,
+            "annual_vol_pct": 5.044010646806325,
+            "fees": 27.986490927040734,
+            "traded": 3109.610103004526,
+            "fills": 259,
+            "status": {
+              "BUY": 91,
+              "MIN_VALUE": 413,
+              "SELL": 168,
+              "BUY_BUFFER": 237,
+              "MIN_AT_FILL": 3
+            },
+            "interventions": {
+              "intraweek_sale": 20,
+              "half_weekly_target": 24,
+              "intraweek_no_sale": 4
+            },
+            "marks": {}
+          }
+        },
+        "venue": {
+          "v31": {
+            "final": 1228.4519625428675,
+            "cash": 1224.2607133635074,
+            "residual_usd": 4.191249179360057,
+            "net_pct": 22.845196254286737,
+            "max_drawdown_pct": 5.5131097658583155,
+            "mean_exposure_pct": 5.336004136023423,
+            "annual_vol_pct": 6.132653523711466,
+            "fees": 12.899937077235524,
+            "traded": 2866.652683830117,
+            "fills": 226,
+            "status": {
+              "BUY": 96,
+              "MIN_VOLUME": 473,
+              "MIN_VALUE": 125,
+              "SELL": 130,
+              "MIN_AT_FILL": 1
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "warning": {
+            "final": 1213.5017810531804,
+            "cash": 1201.1634855073119,
+            "residual_usd": 12.338295545868505,
+            "net_pct": 21.35017810531803,
+            "max_drawdown_pct": 4.841610490870984,
+            "mean_exposure_pct": 4.582587503297597,
+            "annual_vol_pct": 5.841967849998,
+            "fees": 15.53688222497046,
+            "traded": 3452.6404944378805,
+            "fills": 301,
+            "status": {
+              "BUY": 131,
+              "MIN_VOLUME": 524,
+              "MIN_VALUE": 125,
+              "SELL": 170,
+              "MIN_AT_FILL": 1
+            },
+            "interventions": {
+              "intraweek_sale": 22,
+              "half_weekly_target": 24,
+              "intraweek_no_sale": 2
+            },
+            "marks": {}
+          },
+          "minimum": {
+            "final": 1197.5702349973642,
+            "cash": 1197.5702349973642,
+            "residual_usd": 0.0,
+            "net_pct": 19.757023499736427,
+            "max_drawdown_pct": 5.03724153781564,
+            "mean_exposure_pct": 4.815981285015505,
+            "annual_vol_pct": 5.606044868195977,
+            "fees": 11.273009657316125,
+            "traded": 2505.1132571813614,
+            "fills": 180,
+            "status": {
+              "BUY": 67,
+              "MIN_VOLUME": 405,
+              "MIN_VALUE": 116,
+              "SELL": 113,
+              "BUY_BUFFER": 71,
+              "MIN_AT_FILL": 1
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "v32": {
+            "final": 1167.6381288393832,
+            "cash": 1162.9973009526566,
+            "residual_usd": 4.6408278867265835,
+            "net_pct": 16.76381288393831,
+            "max_drawdown_pct": 4.266600913018492,
+            "mean_exposure_pct": 3.8509136072668286,
+            "annual_vol_pct": 5.016307410933919,
+            "fees": 12.220325256834764,
+            "traded": 2715.62783485217,
+            "fills": 210,
+            "status": {
+              "BUY": 76,
+              "MIN_VOLUME": 429,
+              "MIN_VALUE": 132,
+              "SELL": 134,
+              "BUY_BUFFER": 106
+            },
+            "interventions": {
+              "intraweek_sale": 18,
+              "half_weekly_target": 24,
+              "intraweek_no_sale": 6
+            },
+            "marks": {}
+          }
+        }
+      },
+      "comparisons": {
+        "warning": {
+          "net_pp": -2.9100641774382012,
+          "fee_difference_usd": 2.6954807737552855,
+          "equal_risk": {
+            "candidate_scale": 1.0,
+            "reference_scale": 0.9130470336129964,
+            "difference_pp": -0.5617706295557356
+          },
+          "uncertainty": {
+            "mean_excess_bp_per_week": -1.5846501561626904,
+            "interval95_bp_per_week": [
+              -5.092279793708575,
+              1.9891044380637328
+            ],
+            "draws": 4999,
+            "block_weeks": 4,
+            "seed": 20261223
+          }
+        },
+        "minimum": {
+          "net_pp": -3.865350890150964,
+          "fee_difference_usd": -4.13729767584765,
+          "equal_risk": {
+            "candidate_scale": 1.0,
+            "reference_scale": 0.8586603181706711,
+            "difference_pp": -0.06427797032622085
+          },
+          "uncertainty": {
+            "mean_excess_bp_per_week": -2.129088381663742,
+            "interval95_bp_per_week": [
+              -7.2470864290673855,
+              1.8968023917396635
+            ],
+            "draws": 4999,
+            "block_weeks": 4,
+            "seed": 20261223
+          }
+        },
+        "v32": {
+          "net_pp": -8.465184330426048,
+          "fee_difference_usd": -3.394497720416682,
+          "equal_risk": {
+            "candidate_scale": 1.0,
+            "reference_scale": 0.7382872045589738,
+            "difference_pp": -1.4923271487126355
+          },
+          "uncertainty": {
+            "mean_excess_bp_per_week": -4.696154532290492,
+            "interval95_bp_per_week": [
+              -11.967393972008137,
+              2.144102445998445
+            ],
+            "draws": 4999,
+            "block_weeks": 4,
+            "seed": 20261223
+          }
+        }
+      },
+      "criteria": {
+        "standard": false,
+        "double": false,
+        "equal_risk": false,
+        "fees": true,
+        "drawdown": true,
+        "lower_bound": false
+      }
+    },
+    "development": {
+      "start": "2022-01-03T00:00:00+00:00",
+      "end": "2025-06-30T00:00:00+00:00",
+      "weeks": 182,
+      "rules": "00:15-01:00 UTC",
+      "signals": {
+        "alerts": 62,
+        "valid": 62,
+        "hits": 13,
+        "false_alerts": 49,
+        "unresolved": 0,
+        "no_control": 0,
+        "missing_input": 0,
+        "mean_days_to_hit": 3.6153846153846154,
+        "by_weekday": {
+          "2": 8,
+          "4": 5,
+          "0": 32,
+          "5": 3,
+          "1": 7,
+          "3": 4,
+          "6": 3
+        },
+        "matched_hit_pct": 20.967741935483872,
+        "reference_hit_pct": 24.789937290519166
+      },
+      "cases": {
+        "standard": {
+          "v31": {
+            "final": 1083.1642630465403,
+            "cash": 1073.5573720493958,
+            "residual_usd": 9.606890997144546,
+            "net_pct": 8.316426304654033,
+            "max_drawdown_pct": 8.977648587613851,
+            "mean_exposure_pct": 6.89860608447106,
+            "annual_vol_pct": 6.410279519073399,
+            "fees": 15.903416190050944,
+            "traded": 3534.092486677988,
+            "fills": 385,
+            "status": {
+              "BUY": 189,
+              "MIN_VALUE": 843,
+              "SELL": 196
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "warning": {
+            "final": 1071.2323443226137,
+            "cash": 1054.821874184686,
+            "residual_usd": 16.410470137927632,
+            "net_pct": 7.123234432261372,
+            "max_drawdown_pct": 8.67612886567235,
+            "mean_exposure_pct": 5.857027455017124,
+            "annual_vol_pct": 5.931949479398889,
+            "fees": 21.931809873151618,
+            "traded": 4873.735527367026,
+            "fills": 564,
+            "status": {
+              "BUY": 259,
+              "MIN_VALUE": 1056,
+              "SELL": 305
+            },
+            "interventions": {
+              "intraweek_no_sale": 4,
+              "intraweek_sale": 26,
+              "half_weekly_target": 32
+            },
+            "marks": {}
+          },
+          "minimum": {
+            "final": 1093.382792206053,
+            "cash": 1086.11705405334,
+            "residual_usd": 7.265738152712856,
+            "net_pct": 9.338279220605305,
+            "max_drawdown_pct": 7.0549159307239595,
+            "mean_exposure_pct": 5.613959162292948,
+            "annual_vol_pct": 5.1891220063750945,
+            "fees": 10.838275018068238,
+            "traded": 2408.5055595707195,
+            "fills": 205,
+            "status": {
+              "BUY_BUFFER": 305,
+              "MIN_VALUE": 656,
+              "BUY": 80,
+              "SELL": 125
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "v32": {
+            "final": 1096.8645767380563,
+            "cash": 1083.0612730647083,
+            "residual_usd": 13.803303673347955,
+            "net_pct": 9.686457673805627,
+            "max_drawdown_pct": 5.300574809531355,
+            "mean_exposure_pct": 4.4341669171336155,
+            "annual_vol_pct": 4.37464039389734,
+            "fees": 13.137787263269784,
+            "traded": 2919.508280726619,
+            "fills": 279,
+            "status": {
+              "BUY_BUFFER": 330,
+              "MIN_VALUE": 904,
+              "BUY": 99,
+              "SELL": 180
+            },
+            "interventions": {
+              "intraweek_no_sale": 5,
+              "intraweek_sale": 25,
+              "half_weekly_target": 32
+            },
+            "marks": {}
+          }
+        },
+        "double": {
+          "v31": {
+            "final": 1065.8072735154708,
+            "cash": 1055.9519862276418,
+            "residual_usd": 9.855287287829015,
+            "net_pct": 6.580727351547089,
+            "max_drawdown_pct": 9.439545368466018,
+            "mean_exposure_pct": 6.91429484893114,
+            "annual_vol_pct": 6.416523162519171,
+            "fees": 31.57504617817314,
+            "traded": 3508.3384642414603,
+            "fills": 384,
+            "status": {
+              "BUY": 189,
+              "MIN_VALUE": 844,
+              "SELL": 195
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "warning": {
+            "final": 1051.1582944341787,
+            "cash": 1036.2868067435243,
+            "residual_usd": 14.871487690654476,
+            "net_pct": 5.115829443417885,
+            "max_drawdown_pct": 9.232048562013073,
+            "mean_exposure_pct": 5.866669841025001,
+            "annual_vol_pct": 5.968497565665818,
+            "fees": 43.23030639051992,
+            "traded": 4803.367376724435,
+            "fills": 559,
+            "status": {
+              "BUY": 256,
+              "MIN_VALUE": 1072,
+              "SELL": 303,
+              "MIN_AT_FILL": 1
+            },
+            "interventions": {
+              "intraweek_no_sale": 4,
+              "intraweek_sale": 26,
+              "half_weekly_target": 32
+            },
+            "marks": {}
+          },
+          "minimum": {
+            "final": 1082.260637665071,
+            "cash": 1070.0987579016514,
+            "residual_usd": 12.16187976341962,
+            "net_pct": 8.226063766507096,
+            "max_drawdown_pct": 7.304895774800501,
+            "mean_exposure_pct": 5.617356745677289,
+            "annual_vol_pct": 5.190203515175435,
+            "fees": 21.52900312909278,
+            "traded": 2392.1114587880866,
+            "fills": 204,
+            "status": {
+              "BUY_BUFFER": 303,
+              "MIN_VALUE": 659,
+              "BUY": 80,
+              "SELL": 124
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "v32": {
+            "final": 1083.813801294465,
+            "cash": 1065.2180054674616,
+            "residual_usd": 18.595795827003485,
+            "net_pct": 8.381380129446514,
+            "max_drawdown_pct": 5.5328858498879585,
+            "mean_exposure_pct": 4.473429686789064,
+            "annual_vol_pct": 4.398981915829204,
+            "fees": 26.077762643384986,
+            "traded": 2897.5291825983318,
+            "fills": 278,
+            "status": {
+              "BUY_BUFFER": 319,
+              "MIN_VALUE": 919,
+              "BUY": 99,
+              "SELL": 179,
+              "MIN_AT_FILL": 1
+            },
+            "interventions": {
+              "intraweek_no_sale": 5,
+              "intraweek_sale": 25,
+              "half_weekly_target": 32
+            },
+            "marks": {}
+          }
+        },
+        "venue": {
+          "v31": {
+            "final": 1087.7003090903072,
+            "cash": 1071.9811829041962,
+            "residual_usd": 15.719126186110998,
+            "net_pct": 8.770030909030723,
+            "max_drawdown_pct": 7.588328664799004,
+            "mean_exposure_pct": 6.379449378463185,
+            "annual_vol_pct": 5.787408337905932,
+            "fees": 12.378597925111412,
+            "traded": 2750.7995389136477,
+            "fills": 262,
+            "status": {
+              "BUY": 129,
+              "MIN_VOLUME": 766,
+              "MIN_VALUE": 139,
+              "SELL": 133,
+              "MIN_AT_FILL": 2
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "warning": {
+            "final": 1081.2323463756072,
+            "cash": 1063.284777766058,
+            "residual_usd": 17.947568609549307,
+            "net_pct": 8.123234637560728,
+            "max_drawdown_pct": 7.152949502272399,
+            "mean_exposure_pct": 5.385420954164949,
+            "annual_vol_pct": 5.292893940037054,
+            "fees": 16.735799308346287,
+            "traded": 3719.066512965842,
+            "fills": 380,
+            "status": {
+              "BUY": 173,
+              "MIN_VOLUME": 938,
+              "MIN_VALUE": 181,
+              "SELL": 207,
+              "MIN_AT_FILL": 1
+            },
+            "interventions": {
+              "intraweek_no_sale": 4,
+              "intraweek_sale": 26,
+              "half_weekly_target": 32
+            },
+            "marks": {}
+          },
+          "minimum": {
+            "final": 1086.9268382988967,
+            "cash": 1068.7530688147926,
+            "residual_usd": 18.173769484104014,
+            "net_pct": 8.692683829889658,
+            "max_drawdown_pct": 8.393084815620044,
+            "mean_exposure_pct": 5.793646270224865,
+            "annual_vol_pct": 5.497820820242881,
+            "fees": 10.19060184113217,
+            "traded": 2264.57818691826,
+            "fills": 175,
+            "status": {
+              "BUY_BUFFER": 148,
+              "MIN_VOLUME": 770,
+              "MIN_VALUE": 96,
+              "BUY": 73,
+              "SELL": 102
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "v32": {
+            "final": 1099.6824850357689,
+            "cash": 1083.980873279764,
+            "residual_usd": 15.701611756004922,
+            "net_pct": 9.968248503576893,
+            "max_drawdown_pct": 6.486817493632147,
+            "mean_exposure_pct": 4.696561720955501,
+            "annual_vol_pct": 4.8944968857130755,
+            "fees": 12.637520833498964,
+            "traded": 2808.3379629997703,
+            "fills": 247,
+            "status": {
+              "BUY_BUFFER": 146,
+              "MIN_VOLUME": 882,
+              "MIN_VALUE": 152,
+              "BUY": 92,
+              "SELL": 155
+            },
+            "interventions": {
+              "intraweek_no_sale": 8,
+              "intraweek_sale": 22,
+              "half_weekly_target": 32
+            },
+            "marks": {}
+          }
+        }
+      },
+      "comparisons": {
+        "warning": {
+          "net_pp": -1.1931918723926618,
+          "fee_difference_usd": 6.028393683100674,
+          "equal_risk": {
+            "candidate_scale": 1.0,
+            "reference_scale": 0.9253807828112226,
+            "difference_pp": -0.602197586458697
+          },
+          "uncertainty": {
+            "mean_excess_bp_per_week": -0.6656254130624786,
+            "interval95_bp_per_week": [
+              -2.920680117485206,
+              1.5305606266517406
+            ],
+            "draws": 4999,
+            "block_weeks": 4,
+            "seed": 20261223
+          }
+        },
+        "minimum": {
+          "net_pp": 1.0218529159512713,
+          "fee_difference_usd": -5.065141171982706,
+          "equal_risk": {
+            "candidate_scale": 1.0,
+            "reference_scale": 0.8095001147664739,
+            "difference_pp": 2.540910700010346
+          },
+          "uncertainty": {
+            "mean_excess_bp_per_week": 0.3813044249321919,
+            "interval95_bp_per_week": [
+              -4.098344883049938,
+              4.2225833991829065
+            ],
+            "draws": 4999,
+            "block_weeks": 4,
+            "seed": 20261223
+          }
+        },
+        "v32": {
+          "net_pp": 1.3700313691515937,
+          "fee_difference_usd": -2.76562892678116,
+          "equal_risk": {
+            "candidate_scale": 1.0,
+            "reference_scale": 0.682441441263343,
+            "difference_pp": 3.9205944423177597
+          },
+          "uncertainty": {
+            "mean_excess_bp_per_week": 0.4820438843224892,
+            "interval95_bp_per_week": [
+              -4.804889289547696,
+              5.494556921601926
+            ],
+            "draws": 4999,
+            "block_weeks": 4,
+            "seed": 20261223
+          }
+        }
+      },
+      "criteria": {
+        "standard": true,
+        "double": true,
+        "equal_risk": true,
+        "fees": true,
+        "drawdown": true,
+        "lower_bound": false
+      }
+    },
+    "recent": {
+      "start": "2025-07-07T00:00:00+00:00",
+      "end": "2026-09-28T00:00:00+00:00",
+      "weeks": 64,
+      "rules": "00:15-01:00 UTC",
+      "signals": {
+        "alerts": 15,
+        "valid": 15,
+        "hits": 3,
+        "false_alerts": 12,
+        "unresolved": 0,
+        "no_control": 0,
+        "missing_input": 0,
+        "mean_days_to_hit": 5.333333333333333,
+        "by_weekday": {
+          "2": 2,
+          "0": 7,
+          "1": 3,
+          "5": 1,
+          "4": 2
+        },
+        "matched_hit_pct": 20.0,
+        "reference_hit_pct": 33.001443001443
+      },
+      "cases": {
+        "standard": {
+          "v31": {
+            "final": 1027.1958924848957,
+            "cash": 1027.1958924848957,
+            "residual_usd": 0.0,
+            "net_pct": 2.7195892484895623,
+            "max_drawdown_pct": 4.782246543297475,
+            "mean_exposure_pct": 4.529059055834458,
+            "annual_vol_pct": 5.04601147537092,
+            "fees": 4.323805811587149,
+            "traded": 960.8457359082553,
+            "fills": 91,
+            "status": {
+              "BUY": 43,
+              "MIN_VALUE": 217,
+              "SELL": 48
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "warning": {
+            "final": 999.2332409760368,
+            "cash": 998.1752236001267,
+            "residual_usd": 1.0580173759100262,
+            "net_pct": -0.07667590239632815,
+            "max_drawdown_pct": 5.777507598503151,
+            "mean_exposure_pct": 3.826804928869801,
+            "annual_vol_pct": 4.3410521278302285,
+            "fees": 5.933493247364628,
+            "traded": 1318.5540549699174,
+            "fills": 150,
+            "status": {
+              "BUY": 71,
+              "MIN_VALUE": 327,
+              "SELL": 79
+            },
+            "interventions": {
+              "intraweek_sale": 7,
+              "half_weekly_target": 7,
+              "intraweek_no_sale": 1
+            },
+            "marks": {}
+          },
+          "minimum": {
+            "final": 1012.4641597513125,
+            "cash": 1012.4641597513125,
+            "residual_usd": 0.0,
+            "net_pct": 1.2464159751312431,
+            "max_drawdown_pct": 4.650148795314124,
+            "mean_exposure_pct": 4.597373008776457,
+            "annual_vol_pct": 4.442089741826543,
+            "fees": 3.365933909075692,
+            "traded": 747.9853131279317,
+            "fills": 58,
+            "status": {
+              "BUY_BUFFER": 34,
+              "MIN_VALUE": 323,
+              "BUY": 25,
+              "SELL": 33
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "v32": {
+            "final": 1000.1120963226083,
+            "cash": 998.2628154723783,
+            "residual_usd": 1.8492808502300022,
+            "net_pct": 0.011209632260822389,
+            "max_drawdown_pct": 4.059426705840707,
+            "mean_exposure_pct": 3.683390361907495,
+            "annual_vol_pct": 3.4114489385639035,
+            "fees": 3.6374384848048322,
+            "traded": 808.3196632899627,
+            "fills": 76,
+            "status": {
+              "BUY_BUFFER": 62,
+              "MIN_VALUE": 438,
+              "BUY": 28,
+              "SELL": 48
+            },
+            "interventions": {
+              "intraweek_sale": 7,
+              "half_weekly_target": 7,
+              "intraweek_no_sale": 1
+            },
+            "marks": {}
+          }
+        },
+        "double": {
+          "v31": {
+            "final": 1022.8145354612988,
+            "cash": 1022.8145354612988,
+            "residual_usd": 0.0,
+            "net_pct": 2.2814535461298746,
+            "max_drawdown_pct": 4.971962710129485,
+            "mean_exposure_pct": 4.531884619216432,
+            "annual_vol_pct": 5.026984153514956,
+            "fees": 8.634592620258918,
+            "traded": 959.3991800287688,
+            "fills": 91,
+            "status": {
+              "BUY": 43,
+              "MIN_VALUE": 217,
+              "SELL": 48
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "warning": {
+            "final": 993.3212703287687,
+            "cash": 992.2660608324387,
+            "residual_usd": 1.0552094963300078,
+            "net_pct": -0.6678729671231287,
+            "max_drawdown_pct": 6.130047538872441,
+            "mean_exposure_pct": 3.8292147294299035,
+            "annual_vol_pct": 4.364715901498505,
+            "fees": 11.835797711465283,
+            "traded": 1315.0886346072537,
+            "fills": 150,
+            "status": {
+              "BUY": 71,
+              "MIN_VALUE": 327,
+              "SELL": 79
+            },
+            "interventions": {
+              "intraweek_sale": 7,
+              "half_weekly_target": 7,
+              "intraweek_no_sale": 1
+            },
+            "marks": {}
+          },
+          "minimum": {
+            "final": 1009.0760902489358,
+            "cash": 1009.0760902489358,
+            "residual_usd": 0.0,
+            "net_pct": 0.9076090248935742,
+            "max_drawdown_pct": 4.807280808557691,
+            "mean_exposure_pct": 4.60014525326955,
+            "annual_vol_pct": 4.4219421035026105,
+            "fees": 6.724947509289222,
+            "traded": 747.2163899210246,
+            "fills": 58,
+            "status": {
+              "BUY_BUFFER": 34,
+              "MIN_VALUE": 323,
+              "BUY": 25,
+              "SELL": 33
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "v32": {
+            "final": 996.4705375157729,
+            "cash": 994.6237703271329,
+            "residual_usd": 1.8467671886400012,
+            "net_pct": -0.35294624842271416,
+            "max_drawdown_pct": 4.256839220284958,
+            "mean_exposure_pct": 3.6869958362900284,
+            "annual_vol_pct": 3.4221217966530113,
+            "fees": 7.265484278819672,
+            "traded": 807.2760309799636,
+            "fills": 76,
+            "status": {
+              "BUY_BUFFER": 62,
+              "MIN_VALUE": 438,
+              "BUY": 28,
+              "SELL": 48
+            },
+            "interventions": {
+              "intraweek_sale": 7,
+              "half_weekly_target": 7,
+              "intraweek_no_sale": 1
+            },
+            "marks": {}
+          }
+        },
+        "venue": {
+          "v31": {
+            "final": 1037.4999413471544,
+            "cash": 1037.4999413471544,
+            "residual_usd": 0.0,
+            "net_pct": 3.7499941347154397,
+            "max_drawdown_pct": 3.3984747514246294,
+            "mean_exposure_pct": 3.8461959455469357,
+            "annual_vol_pct": 4.270696935717556,
+            "fees": 3.3621468926371523,
+            "traded": 747.1437539193672,
+            "fills": 55,
+            "status": {
+              "MIN_VOLUME": 234,
+              "BUY": 26,
+              "SELL": 29,
+              "MIN_VALUE": 4
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "warning": {
+            "final": 1015.2243595737511,
+            "cash": 1015.2243595737511,
+            "residual_usd": 0.0,
+            "net_pct": 1.5224359573751123,
+            "max_drawdown_pct": 3.135731774287609,
+            "mean_exposure_pct": 3.214284174583858,
+            "annual_vol_pct": 3.478425568570551,
+            "fees": 4.086215528927416,
+            "traded": 908.0478953172036,
+            "fills": 78,
+            "status": {
+              "MIN_VOLUME": 303,
+              "BUY": 36,
+              "SELL": 42,
+              "MIN_VALUE": 2
+            },
+            "interventions": {
+              "intraweek_sale": 7,
+              "half_weekly_target": 7,
+              "intraweek_no_sale": 1
+            },
+            "marks": {}
+          },
+          "minimum": {
+            "final": 1024.773067437262,
+            "cash": 1024.773067437262,
+            "residual_usd": 0.0,
+            "net_pct": 2.477306743726193,
+            "max_drawdown_pct": 3.452790876062284,
+            "mean_exposure_pct": 3.690101659606889,
+            "annual_vol_pct": 3.794999346457082,
+            "fees": 3.116935125407803,
+            "traded": 692.6522500906229,
+            "fills": 46,
+            "status": {
+              "MIN_VOLUME": 230,
+              "BUY_BUFFER": 11,
+              "BUY": 21,
+              "SELL": 25,
+              "MIN_VALUE": 3
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "v32": {
+            "final": 1008.0348856150126,
+            "cash": 1008.0348856150126,
+            "residual_usd": 0.0,
+            "net_pct": 0.8034885615012533,
+            "max_drawdown_pct": 2.9265644341813224,
+            "mean_exposure_pct": 3.1592922339782277,
+            "annual_vol_pct": 3.0852189443398337,
+            "fees": 3.309400940213684,
+            "traded": 735.4224311585965,
+            "fills": 59,
+            "status": {
+              "MIN_VOLUME": 345,
+              "BUY_BUFFER": 16,
+              "BUY": 24,
+              "SELL": 35,
+              "MIN_VALUE": 1
+            },
+            "interventions": {
+              "intraweek_sale": 4,
+              "half_weekly_target": 7,
+              "intraweek_no_sale": 4
+            },
+            "marks": {}
+          }
+        }
+      },
+      "comparisons": {
+        "warning": {
+          "net_pp": -2.7962651508858904,
+          "fee_difference_usd": 1.609687435777479,
+          "equal_risk": {
+            "candidate_scale": 1.0,
+            "reference_scale": 0.8602937486405792,
+            "difference_pp": -2.430853457885307
+          },
+          "uncertainty": {
+            "mean_excess_bp_per_week": -4.375489446191497,
+            "interval95_bp_per_week": [
+              -9.591709983544437,
+              -0.6809925256534279
+            ],
+            "draws": 4999,
+            "block_weeks": 4,
+            "seed": 20261223
+          }
+        },
+        "minimum": {
+          "net_pp": -1.4731732733583192,
+          "fee_difference_usd": -0.9578719025114566,
+          "equal_risk": {
+            "candidate_scale": 1.0,
+            "reference_scale": 0.8803170114669656,
+            "difference_pp": -1.1604305878584853
+          },
+          "uncertainty": {
+            "mean_excess_bp_per_week": -2.3116761589932375,
+            "interval95_bp_per_week": [
+              -7.217044529735458,
+              1.2148671893904675
+            ],
+            "draws": 4999,
+            "block_weeks": 4,
+            "seed": 20261223
+          }
+        },
+        "v32": {
+          "net_pp": -2.70837961622874,
+          "fee_difference_usd": -0.6863673267823165,
+          "equal_risk": {
+            "candidate_scale": 1.0,
+            "reference_scale": 0.6760684067435926,
+            "difference_pp": -1.853763968552169
+          },
+          "uncertainty": {
+            "mean_excess_bp_per_week": -4.306414972224393,
+            "interval95_bp_per_week": [
+              -14.081987996446406,
+              3.187588383203391
+            ],
+            "draws": 4999,
+            "block_weeks": 4,
+            "seed": 20261223
+          }
+        }
+      },
+      "criteria": {
+        "standard": false,
+        "double": false,
+        "equal_risk": false,
+        "fees": true,
+        "drawdown": true,
+        "lower_bound": false
+      }
+    },
+    "extension": {
+      "start": "2026-09-28T00:00:00+00:00",
+      "end": "2026-12-14T00:00:00+00:00",
+      "weeks": 11,
+      "rules": "04:00 UTC",
+      "signals": {
+        "alerts": 6,
+        "valid": 6,
+        "hits": 1,
+        "false_alerts": 5,
+        "unresolved": 0,
+        "no_control": 1,
+        "missing_input": 0,
+        "mean_days_to_hit": 5.0,
+        "by_weekday": {
+          "3": 1,
+          "0": 5
+        },
+        "matched_hit_pct": 0.0,
+        "reference_hit_pct": 40.0
+      },
+      "cases": {
+        "standard": {
+          "v31": {
+            "final": 955.9178166345064,
+            "cash": 952.7136661837064,
+            "residual_usd": 3.2041504507999434,
+            "net_pct": -4.408218336549363,
+            "max_drawdown_pct": 4.607268977553003,
+            "mean_exposure_pct": 7.111940888853311,
+            "annual_vol_pct": 3.010758279334866,
+            "fees": 1.0443784281568442,
+            "traded": 232.08409514596542,
+            "fills": 26,
+            "status": {
+              "BUY": 13,
+              "MIN_VALUE": 58,
+              "SELL": 13
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "warning": {
+            "final": 967.8368254266118,
+            "cash": 950.0835838005372,
+            "residual_usd": 17.753241626074555,
+            "net_pct": -3.2163174573388242,
+            "max_drawdown_pct": 3.2960244946993233,
+            "mean_exposure_pct": 5.471179831797957,
+            "annual_vol_pct": 1.7727578321352657,
+            "fees": 0.8831711045851679,
+            "traded": 196.26024546337067,
+            "fills": 21,
+            "status": {
+              "BUY": 10,
+              "MIN_VALUE": 93,
+              "SELL": 11
+            },
+            "interventions": {
+              "intraweek_sale": 1,
+              "half_weekly_target": 5
+            },
+            "marks": {}
+          },
+          "minimum": {
+            "final": 963.549901856521,
+            "cash": 963.549901856521,
+            "residual_usd": 0.0,
+            "net_pct": -3.6450098143478993,
+            "max_drawdown_pct": 3.988455048294537,
+            "mean_exposure_pct": 5.952590226967272,
+            "annual_vol_pct": 2.7108826746285097,
+            "fees": 0.8049996219173161,
+            "traded": 178.88880487051472,
+            "fills": 17,
+            "status": {
+              "BUY": 8,
+              "BUY_BUFFER": 17,
+              "MIN_VALUE": 44,
+              "SELL": 9
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "v32": {
+            "final": 972.6335373778394,
+            "cash": 959.6142914990828,
+            "residual_usd": 13.019245878756578,
+            "net_pct": -2.736646262216058,
+            "max_drawdown_pct": 2.943633067436302,
+            "mean_exposure_pct": 4.644350695130935,
+            "annual_vol_pct": 1.8104653696111606,
+            "fees": 0.787209318945471,
+            "traded": 174.93540421010468,
+            "fills": 18,
+            "status": {
+              "BUY": 8,
+              "BUY_BUFFER": 4,
+              "MIN_VALUE": 80,
+              "SELL": 10
+            },
+            "interventions": {
+              "intraweek_sale": 1,
+              "half_weekly_target": 5
+            },
+            "marks": {}
+          }
+        },
+        "double": {
+          "v31": {
+            "final": 954.8800380115109,
+            "cash": 951.675887560711,
+            "residual_usd": 3.2041504507999434,
+            "net_pct": -4.511996198848911,
+            "max_drawdown_pct": 4.630311703891388,
+            "mean_exposure_pct": 7.115628817704165,
+            "annual_vol_pct": 2.979481211798154,
+            "fees": 2.088260338936204,
+            "traded": 232.02892654846713,
+            "fills": 26,
+            "status": {
+              "BUY": 13,
+              "MIN_VALUE": 58,
+              "SELL": 13
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "warning": {
+            "final": 966.9551599973456,
+            "cash": 949.203060824639,
+            "residual_usd": 17.752099172706608,
+            "net_pct": -3.3044840002654396,
+            "max_drawdown_pct": 3.3308130081034726,
+            "mean_exposure_pct": 5.475038637485733,
+            "annual_vol_pct": 1.7390479993196626,
+            "fees": 1.7663662587749638,
+            "traded": 196.26291764166265,
+            "fills": 21,
+            "status": {
+              "BUY": 10,
+              "MIN_VALUE": 93,
+              "SELL": 11
+            },
+            "interventions": {
+              "intraweek_sale": 1,
+              "half_weekly_target": 5
+            },
+            "marks": {}
+          },
+          "minimum": {
+            "final": 962.7454796566093,
+            "cash": 962.7454796566093,
+            "residual_usd": 0.0,
+            "net_pct": -3.725452034339072,
+            "max_drawdown_pct": 3.993960264712515,
+            "mean_exposure_pct": 5.9554879732701655,
+            "annual_vol_pct": 2.6589466763613347,
+            "fees": 1.6100044878286324,
+            "traded": 178.88938753651473,
+            "fills": 17,
+            "status": {
+              "BUY": 8,
+              "BUY_BUFFER": 17,
+              "MIN_VALUE": 44,
+              "SELL": 9
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "v32": {
+            "final": 971.8463280588936,
+            "cash": 958.827082180137,
+            "residual_usd": 13.019245878756578,
+            "net_pct": -2.8153671941106406,
+            "max_drawdown_pct": 2.9754691449344395,
+            "mean_exposure_pct": 4.64731345446546,
+            "annual_vol_pct": 1.7744825802691073,
+            "fees": 1.574418637890942,
+            "traded": 174.93540421010468,
+            "fills": 18,
+            "status": {
+              "BUY": 8,
+              "BUY_BUFFER": 4,
+              "MIN_VALUE": 80,
+              "SELL": 10
+            },
+            "interventions": {
+              "intraweek_sale": 1,
+              "half_weekly_target": 5
+            },
+            "marks": {}
+          }
+        },
+        "venue": {
+          "v31": {
+            "final": 955.918738838947,
+            "cash": 952.714588388147,
+            "residual_usd": 3.2041504507999434,
+            "net_pct": -4.408126116105304,
+            "max_drawdown_pct": 4.607173297269462,
+            "mean_exposure_pct": 7.111807602353878,
+            "annual_vol_pct": 3.0107085334394075,
+            "fees": 1.0443610362618747,
+            "traded": 232.08023028041663,
+            "fills": 26,
+            "status": {
+              "BUY": 13,
+              "MIN_VOLUME": 51,
+              "MIN_VALUE": 7,
+              "SELL": 13
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "warning": {
+            "final": 967.8377531528974,
+            "cash": 950.0845113763548,
+            "residual_usd": 17.75324177654261,
+            "net_pct": -3.216224684710256,
+            "max_drawdown_pct": 3.2959345626401793,
+            "mean_exposure_pct": 5.471046982369284,
+            "annual_vol_pct": 1.7727160484209874,
+            "fees": 0.883153359505425,
+            "traded": 196.25630211231666,
+            "fills": 21,
+            "status": {
+              "BUY": 10,
+              "MIN_VOLUME": 67,
+              "SELL": 11,
+              "MIN_VALUE": 26
+            },
+            "interventions": {
+              "intraweek_sale": 1,
+              "half_weekly_target": 5
+            },
+            "marks": {}
+          },
+          "minimum": {
+            "final": 963.550829782697,
+            "cash": 963.550829782697,
+            "residual_usd": 0.0,
+            "net_pct": -3.6449170217303095,
+            "max_drawdown_pct": 3.9883588686515425,
+            "mean_exposure_pct": 5.952457126280673,
+            "annual_vol_pct": 2.710835215999592,
+            "fees": 0.8049818784213122,
+            "traded": 178.8848618714027,
+            "fills": 17,
+            "status": {
+              "BUY": 8,
+              "BUY_BUFFER": 17,
+              "MIN_VOLUME": 42,
+              "MIN_VALUE": 2,
+              "SELL": 9
+            },
+            "interventions": {},
+            "marks": {}
+          },
+          "v32": {
+            "final": 972.6344653040153,
+            "cash": 959.6152194252587,
+            "residual_usd": 13.019245878756578,
+            "net_pct": -2.7365534695984683,
+            "max_drawdown_pct": 2.9435432079321755,
+            "mean_exposure_pct": 4.644218448966625,
+            "annual_vol_pct": 1.8104292570742222,
+            "fees": 0.7871915754494669,
+            "traded": 174.93146121099267,
+            "fills": 18,
+            "status": {
+              "BUY": 8,
+              "BUY_BUFFER": 4,
+              "MIN_VOLUME": 59,
+              "SELL": 10,
+              "MIN_VALUE": 21
+            },
+            "interventions": {
+              "intraweek_sale": 1,
+              "half_weekly_target": 5
+            },
+            "marks": {}
+          }
+        }
+      },
+      "comparisons": {
+        "warning": {
+          "net_pp": 1.191900879210539,
+          "fee_difference_usd": -0.16120732357167633,
+          "equal_risk": {
+            "candidate_scale": 1.0,
+            "reference_scale": 0.5888077579336266,
+            "difference_pp": -0.6009551018372528
+          },
+          "uncertainty": null
+        },
+        "minimum": {
+          "net_pp": 0.763208522201464,
+          "fee_difference_usd": -0.23937880623952812,
+          "equal_risk": {
+            "candidate_scale": 1.0,
+            "reference_scale": 0.900398644831559,
+            "difference_pp": 0.33144430308418293
+          },
+          "uncertainty": null
+        },
+        "v32": {
+          "net_pp": 1.6715720743333051,
+          "fee_difference_usd": -0.25716910921137326,
+          "equal_risk": {
+            "candidate_scale": 1.0,
+            "reference_scale": 0.6013320239083182,
+            "difference_pp": -0.06627106224127433
+          },
+          "uncertainty": null
+        }
+      },
+      "criteria": {}
+    }
+  },
+  "qualifies": false
+}

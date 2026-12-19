@@ -72,9 +72,11 @@ The [V2 study](shadow_v2/README.md) runs alongside the original V1. The [prespec
 
 [The V3.0 study](quant_lab/README.md) did not establish a selection advantage. The follow-up [V3.1 experiment](quant_lab/regimes/README.md) used 402 weeks, historical USD market selection, five portfolio policies and three execution assumptions. The adaptive regime filter and mean-reversion tilt failed the [prespecified criteria](quant_lab/regimes/PROTOCOL.md). See the [audit](quant_lab/regimes/evidence/audit.json) and [full results](quant_lab/regimes/evidence/summary.json). V3 stays offline in research. The datasets are historical and the evidence does not support a trading or ML rollout.
 
+[V3.2](quant_lab/brake/README.md) measured the daily risk warning and 1% minimum purchase separately and together. On the same 402 historical weeks the warning preceded a 5% BTC decline within seven days in 31 of 124 resolved cases against a 29.94% matched reference rate. The combined rules reduced fees and drawdown but failed both evaluation windows at comparable volatility. The separate 11-week retrospective extension used a narrower universe and a different clock. The [verified run](https://github.com/Zhari97/Trading-bot-System-/actions/runs/50547910097) reconciled 48 simulated accounts. V3.2 remains offline. See [results](quant_lab/brake/evidence/summary.json) and [audit](quant_lab/brake/evidence/audit.json).
+
 ## Next step
 
-Focus on V3. Separate market exposure from coin selection at comparable risk, and measure how minimum quantities affect the gap between the intended and actual holdings. Freeze any new analysis before measuring it. Preserve all prior evidence and keep the V1 and V2 paper comparison separate. No real orders or Telegram changes.
+Focus on V3. Compare the weekly allocation with a simple baseline on the same universe using risk estimates available at decision time. Track order minimums and residual holdings. The V3.2 equal-volatility comparison is ex post only. Freeze the next protocol before evaluation and preserve earlier evidence. Keep V1 and V2 separate. No real orders or Telegram changes.
 
 ## Prior 1h research ideas
 

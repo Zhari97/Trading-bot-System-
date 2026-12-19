@@ -1,0 +1,94 @@
+{
+  "earlier": {
+    "weeks": 156,
+    "days": 1093,
+    "accounts": 12,
+    "orders": 10541,
+    "fills": 3424,
+    "isolated_alerts": {
+      "false": {
+        "count": 32,
+        "mean_delta_bp_to_sunday": -18.79663852741189,
+        "better": 9,
+        "unchanged": 1,
+        "worse": 22
+      },
+      "hit": {
+        "count": 15,
+        "mean_delta_bp_to_sunday": 20.052990377123695,
+        "better": 11,
+        "unchanged": 1,
+        "worse": 3
+      }
+    }
+  },
+  "development": {
+    "weeks": 182,
+    "days": 1275,
+    "accounts": 12,
+    "orders": 16355,
+    "fills": 3922,
+    "isolated_alerts": {
+      "hit": {
+        "count": 13,
+        "mean_delta_bp_to_sunday": 8.587646160576286,
+        "better": 9,
+        "unchanged": 1,
+        "worse": 3
+      },
+      "false": {
+        "count": 49,
+        "mean_delta_bp_to_sunday": -5.4925066419284665,
+        "better": 19,
+        "unchanged": 5,
+        "worse": 25
+      }
+    }
+  },
+  "recent": {
+    "weeks": 64,
+    "days": 449,
+    "accounts": 12,
+    "orders": 4939,
+    "fills": 988,
+    "isolated_alerts": {
+      "false": {
+        "count": 12,
+        "mean_delta_bp_to_sunday": -22.473239567587513,
+        "better": 3,
+        "unchanged": 0,
+        "worse": 9
+      },
+      "hit": {
+        "count": 3,
+        "mean_delta_bp_to_sunday": -1.7580548643154625,
+        "better": 1,
+        "unchanged": 0,
+        "worse": 2
+      }
+    }
+  },
+  "extension": {
+    "weeks": 11,
+    "days": 78,
+    "accounts": 12,
+    "orders": 1134,
+    "fills": 246,
+    "isolated_alerts": {
+      "false": {
+        "count": 5,
+        "mean_delta_bp_to_sunday": 13.79906295890946,
+        "better": 5,
+        "unchanged": 0,
+        "worse": 0
+      },
+      "hit": {
+        "count": 1,
+        "mean_delta_bp_to_sunday": 38.356211638721334,
+        "better": 1,
+        "unchanged": 0,
+        "worse": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="648" viewBox="0 0 1060 648" role="img" aria-labelledby="tit desc">
+<title id="tit">Rendimento netto della V3.2 meno quello della V3.1</title>
+<desc id="desc">Il vantaggio a volatilità pareggiata compare soltanto nella finestra di sviluppo. Le undici settimane finali usano uno scenario separato.</desc>
+<rect width="1060" height="648" fill="#ffffff"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32.00" y="49.00" font-size="30" font-weight="700" text-anchor="start" fill="#112E45">Quanto rende la V3.2 rispetto alla V3.1?</text>
+<text x="32.00" y="84.00" font-size="18" font-weight="400" text-anchor="start" fill="#425D70">Differenza di rendimento netto cumulato in punti percentuali. A destra dello zero vince la V3.2.</text>
+<rect x="34.00" y="107.00" width="24.00" height="14.00" fill="#006E67"/>
+<text x="69.00" y="120.00" font-size="17" font-weight="700" text-anchor="start" fill="#006E67">Con le posizioni simulate</text>
+<rect x="415.00" y="107.00" width="24.00" height="14.00" fill="#BF4709"/>
+<text x="450.00" y="120.00" font-size="17" font-weight="700" text-anchor="start" fill="#BF4709">A parità di volatilità settimanale</text>
+<rect x="20.00" y="448.00" width="1020.00" height="98.00" fill="#F1F6F9"/>
+<rect x="32.00" y="246.00" width="990.00" height="1.00" fill="#C7D5DB"/>
+<rect x="32.00" y="346.00" width="990.00" height="1.00" fill="#C7D5DB"/>
+<rect x="32.00" y="446.00" width="990.00" height="1.00" fill="#C7D5DB"/>
+<rect x="332.00" y="146.00" width="0.70" height="400.00" fill="#C7D5DB"/>
+<text x="332.00" y="572.00" font-size="16" font-weight="400" text-anchor="middle" fill="#425D70">−8</text>
+<rect x="434.00" y="146.00" width="0.70" height="400.00" fill="#C7D5DB"/>
+<text x="434.00" y="572.00" font-size="16" font-weight="400" text-anchor="middle" fill="#425D70">−6</text>
+<rect x="536.00" y="146.00" width="0.70" height="400.00" fill="#C7D5DB"/>
+<text x="536.00" y="572.00" font-size="16" font-weight="400" text-anchor="middle" fill="#425D70">−4</text>
+<rect x="638.00" y="146.00" width="0.70" height="400.00" fill="#C7D5DB"/>
+<text x="638.00" y="572.00" font-size="16" font-weight="400" text-anchor="middle" fill="#425D70">−2</text>
+<rect x="740.00" y="146.00" width="1.80" height="400.00" fill="#425D70"/>
+<text x="740.00" y="572.00" font-size="16" font-weight="400" text-anchor="middle" fill="#425D70">0</text>
+<rect x="842.00" y="146.00" width="0.70" height="400.00" fill="#C7D5DB"/>
+<text x="842.00" y="572.00" font-size="16" font-weight="400" text-anchor="middle" fill="#425D70">2</text>
+<rect x="944.00" y="146.00" width="0.70" height="400.00" fill="#C7D5DB"/>
+<text x="944.00" y="572.00" font-size="16" font-weight="400" text-anchor="middle" fill="#425D70">4</text>
+<text x="32.00" y="192.00" font-size="17" font-weight="700" text-anchor="start" fill="#112E45">2019 – inizio 2022</text>
+<text x="32.00" y="217.00" font-size="16" font-weight="400" text-anchor="start" fill="#425D70">156 settimane</text>
+<rect x="308.28" y="171.50" width="431.72" height="18.00" fill="#006E67"/>
+<text x="299.28" y="186.50" font-size="17" font-weight="700" text-anchor="end" fill="#006E67">−8,47</text>
+<rect x="663.89" y="202.50" width="76.11" height="18.00" fill="#BF4709"/>
+<text x="654.89" y="217.50" font-size="17" font-weight="700" text-anchor="end" fill="#BF4709">−1,49</text>
+<text x="32.00" y="292.00" font-size="17" font-weight="700" text-anchor="start" fill="#112E45">2022 – giu 2025</text>
+<text x="32.00" y="317.00" font-size="16" font-weight="400" text-anchor="start" fill="#425D70">182 sett. · sviluppo</text>
+<rect x="740.00" y="271.50" width="69.87" height="18.00" fill="#006E67"/>
+<text x="818.87" y="286.50" font-size="17" font-weight="700" text-anchor="start" fill="#006E67">+1,37</text>
+<rect x="740.00" y="302.50" width="199.95" height="18.00" fill="#BF4709"/>
+<text x="948.95" y="317.50" font-size="17" font-weight="700" text-anchor="start" fill="#BF4709">+3,92</text>
+<text x="32.00" y="392.00" font-size="17" font-weight="700" text-anchor="start" fill="#112E45">Lug 2025 – set 2026</text>
+<text x="32.00" y="417.00" font-size="16" font-weight="400" text-anchor="start" fill="#425D70">64 settimane</text>
+<rect x="601.87" y="371.50" width="138.13" height="18.00" fill="#006E67"/>
+<text x="592.87" y="386.50" font-size="17" font-weight="700" text-anchor="end" fill="#006E67">−2,71</text>
+<rect x="645.46" y="402.50" width="94.54" height="18.00" fill="#BF4709"/>
+<text x="636.46" y="417.50" font-size="17" font-weight="700" text-anchor="end" fill="#BF4709">−1,85</text>
+<text x="32.00" y="492.00" font-size="17" font-weight="700" text-anchor="start" fill="#112E45">Set – dic 2026</text>
+<text x="32.00" y="517.00" font-size="16" font-weight="400" text-anchor="start" fill="#425D70">11 sett. · prova separata</text>
+<rect x="740.00" y="471.50" width="85.25" height="18.00" fill="#006E67"/>
+<text x="834.25" y="486.50" font-size="17" font-weight="700" text-anchor="start" fill="#006E67">+1,67</text>
+<rect x="736.62" y="502.50" width="3.38" height="18.00" fill="#BF4709"/>
+<text x="727.62" y="517.50" font-size="17" font-weight="700" text-anchor="end" fill="#BF4709">−0,07</text>
+<text x="32.00" y="606.00" font-size="16" font-weight="400" text-anchor="start" fill="#425D70">La volatilità è pareggiata a posteriori, riducendo la serie più volatile. Costi ipotizzati dello 0,45% per lato.</text>
+<text x="32.00" y="631.00" font-size="16" font-weight="400" text-anchor="start" fill="#425D70">Nella prova separata cambiano le monete ammesse e l’orario di esecuzione. Ogni finestra riparte da 1.000 USD.</text>
+</g></svg>
