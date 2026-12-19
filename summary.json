@@ -1,0 +1,19 @@
+{
+  "started": "2026-12-19T20:56:35.158153+00:00",
+  "version": "2.0",
+  "batches": 0,
+  "matched": 0,
+  "attempts": 0,
+  "missed_intervals": 0,
+  "last_candle": null,
+  "latest": [],
+  "last_run": null,
+  "reasons": {},
+  "excluded": {},
+  "history": null,
+  "heads": {
+    "v1": "2587dc89f52dea9a6416e6713a1266d3383691d5c503c1592b6b8f6a25f539cd",
+    "v2": "2587dc89f52dea9a6416e6713a1266d3383691d5c503c1592b6b8f6a25f539cd",
+    "directions": "aef8e40f8431943e6e067339b5940c7ff690bfdb1b60b076a5f38acb332ffdd3"
+  }
+}
