@@ -7,17 +7,12 @@ provider data treats its final row as candle 0 (forming).
 from __future__ import annotations
 
 from candle_index import latest_closed_index
-from signal_engine import (
-    ContestoMercato,
-    tutte_le_strategie,
-    calcola_categorie,
-    classifica_segnale,
-    determina_direzione,
-)
+from signal_engine import ContestoMercato, analizza_contesto
+from signal_quality_guard import applica_filtro_rsi
 from trade_plan import costruisci_trade_plan
 
 
-def analyze_closed_candles(candles: list[dict]) -> dict | None:
+def analyze_closed_candles(candles: list[dict], pair: str = "HISTORICAL") -> dict | None:
     """Analyze the latest CLOSED candle with the production engine logic."""
     if len(candles) < 60:
         return None
@@ -26,27 +21,11 @@ def analyze_closed_candles(candles: list[dict]) -> dict | None:
     # Historical input contains closed candles only: the final row is candle 1.
     ctx.i = latest_closed_index(candles, includes_forming=False)
 
-    risultati = tutte_le_strategie(ctx)
-    categorie = calcola_categorie(risultati)
-    classificazione = classifica_segnale(categorie, risultati)
-    direzione, confluenza, conflitto = determina_direzione(risultati)
+    return analyze_production_context(ctx, pair)
 
-    analysis = {
-        "pair": "HISTORICAL",
-        "prezzo": ctx.chiusure[ctx.i],
-        "ctx": ctx,
-        "risultati": risultati,
-        "categorie": categorie,
-        "classificazione": classificazione,
-        "direzione_dominante": direzione,
-        "confluenza": confluenza,
-        "conflitto": conflitto,
-        "peso_long": categorie["peso_long"],
-        "peso_short": categorie["peso_short"],
-        "score": categorie["score"],
-        "bias": "LONG" if categorie["score"] > 50 else "SHORT" if categorie["score"] < 50 else "NEUTRO",
-    }
 
+def analyze_production_context(ctx, pair):
+    analysis = applica_filtro_rsi(analizza_contesto(pair, ctx))
     plan = costruisci_trade_plan(analysis)
     if plan:
         analysis["trade_plan"] = plan

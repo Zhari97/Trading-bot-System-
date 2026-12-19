@@ -29,8 +29,13 @@ def build_signal_record(pair: str, analysis: dict, trade_plan: dict | None = Non
     ctx = analysis.get("ctx")
     i = getattr(ctx, "i", None)
 
+    last = analysis.get("previous_alert") or {}
+    fields = ("pair", "candle_open_time", "direction", "score", "confluence",
+              "classification", "counter_trend", "categories")
     return {
         "timestamp_utc": datetime.now(timezone.utc).isoformat(),
+        "previous_alert": {k: last[k] for k in fields if k in last} or None,
+        "closed_bar_count": i + 1 if i is not None else None,
         "pair": pair,
         "signal_candle_utc": analysis.get("signal_candle_utc"),
         "paper_eligible": analysis.get("paper_eligible") is True,

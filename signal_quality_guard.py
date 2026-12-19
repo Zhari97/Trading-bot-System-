@@ -12,7 +12,11 @@ RSI_SHORT_EXTREME = 20.0
 
 
 def analizza_coppia_con_guard(pair: str):
-    analisi = _analizza_coppia(pair)
+    return applica_filtro_rsi(_analizza_coppia(pair))
+
+
+def applica_filtro_rsi(analisi: dict) -> dict:
+    """Only alter the per-observation analysis, before building any plan."""
     classificazione = analisi["classificazione"]
     rsi = float(analisi["ctx"].rsi14[analisi["ctx"].i])
     direzione = classificazione.get("direzione")
@@ -34,7 +38,3 @@ def analizza_coppia_con_guard(pair: str):
             )
 
     return analisi
-
-
-# Il runner importa analizza_coppia da signal_engine: sostituiamo il riferimento
-# prima che venga importato il runner, mantenendo invariato il motore centrale.

@@ -4,9 +4,8 @@
 Recovery checkpoint for continuing development in a new ChatGPT conversation. GitHub is the source of truth for code and workflow state; this document records project context and decisions.
 
 ## Current target
-- Target: V1.0 frozen and fully validated by 2026-12-15.
-- Current phase: Research / Signal Analytics / scoring refinement.
-- LIVE trading logic remains isolated from research experiments unless explicitly approved and validated.
+
+As of 2026-12-19 the operational baseline is the [Kraken 15-minute replay](KRAKEN_BACKTEST.md) and the [forward paper account](PAPER_TRADING.md). The historical simulation lost 12.76% at the assumed 0.90% round-trip cost. Keep the system in paper mode. Telegram delivery remains disabled for scheduled scans.
 
 ## Development cadence
 Batch development: BUILD -> BUILD -> BUILD -> CODE QUALITY -> HISTORICAL BACKTEST -> ANALYSIS. Sensitive LIVE/risk/execution changes are validated immediately.
@@ -42,7 +41,7 @@ Batch development: BUILD -> BUILD -> BUILD -> CODE QUALITY -> HISTORICAL BACKTES
 - `execution_realism.py` provides research-only ADV capacity, fixed/linear/square-root impact and explicit net-return calculations.
 - `market_data_quality.py` provides OHLCV integrity and freshness checks.
 
-## Last validated baseline
+## Earlier Binance research baseline
 - Historical Backtest #30 completed successfully on 2026-08-26 after the continuous research-scoring batch.
 - Artifact publication succeeded.
 - The run still reports only Node.js 20 deprecation warnings; no workflow failure.
@@ -54,10 +53,15 @@ Batch development: BUILD -> BUILD -> BUILD -> CODE QUALITY -> HISTORICAL BACKTES
 - 1h currently has the strongest score separation (high-score vs low-score win-rate lift about +4.09 percentage points), but monotonicity is NOT consistent across all train/validation/OOS partitions.
 - Therefore 1h is the primary research timeframe for the next diagnostic cycle, not a LIVE or production recommendation.
 
-## Current implementation state
+## Earlier research implementation
 The continuous research-scoring batch is validated by Code Quality + Historical Backtest. It is research-only and must not be moved into LIVE based on this result.
 
 ## Next step
+
+Investigate stop timing and after-cost returns on a distinct period. Preserve the observed pair list for each scan and avoid treating the fixed December basket as the historical dynamic universe. Keep the original data split frozen. The automated Historical Backtest now checks Kraken decisions against the paper account and publishes kraken_backtest_results.json. The older BTCUSDT results remain separate for reference.
+
+## Prior 1h research ideas
+
 1. Focus the next diagnostic cycle on 1h.
 2. Run a chronological/walk-forward stability analysis of score separation by partition and market regime; do not optimize against OOS.
 3. If the 1h relationship remains stable, expand the analysis to multi-timeframe confirmation (15m + 1h) without changing LIVE logic.

@@ -154,7 +154,7 @@ def reconcile(path, signals, prices, now):
     return account(trades, events[0]["payload"], events[0]["timestamp_utc"])
 
 
-def account(trades, config, started_at):
+def account(trades, config, started_at, *, include_records=False):
     """Replay chronologically. Close simultaneous trades as a batch before new fills."""
     initial = config["initial_eur"]
     costs = CostModel(**config["costs"])
@@ -207,4 +207,5 @@ def account(trades, config, started_at):
         "max_drawdown_pct": drawdown if n else None,
         "counts": dict(Counter(t["status"] for t in ordered)),
         "recent": ordered[-10:][::-1],
+        **({"records": ordered} if include_records else {}),
     }

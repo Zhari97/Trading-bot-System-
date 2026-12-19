@@ -24,6 +24,7 @@ from signal_engine import (
 )
 from signal_history import append_signal, build_signal_record
 from trade_history import append_sent_trade
+from signal_timing_guard import alert_duplicato, firma_alert
 
 logging.basicConfig(level=logging.INFO)
 log = logging.getLogger("segnale_crypto")
@@ -68,24 +69,6 @@ def invia_dashboard(record: dict) -> bool:
         return False
 
 
-def firma_alert(analisi: dict) -> tuple:
-    classificazione = analisi["classificazione"]
-    categorie = analisi["categorie"]
-    return (
-        classificazione.get("livello", "WATCH"),
-        classificazione.get("direzione", "NEUTRO"),
-        classificazione.get("trend_direzione", "NEUTRO"),
-        classificazione.get("setup_direzione", "NEUTRO"),
-        classificazione.get("momentum_direzione", "NEUTRO"),
-        bool(classificazione.get("controtrend")),
-        round(float(analisi["score"])),
-        round(float(analisi["confluenza"])),
-        round(float(categorie["trend"])),
-        round(float(categorie["momentum"])),
-        round(float(categorie["setup"])),
-    )
-
-
 def recupera_ultimo_alert_inviato(pair: str) -> dict | None:
     if not DASHBOARD_URL:
         return None
@@ -102,28 +85,6 @@ def recupera_ultimo_alert_inviato(pair: str) -> dict | None:
     except (requests.RequestException, ValueError, TypeError):
         pass
     return None
-
-
-def alert_duplicato(analisi: dict, ultimo_alert: dict | None) -> bool:
-    if not ultimo_alert:
-        return False
-    c = analisi["classificazione"]
-    cats = analisi["categorie"]
-    previous = ultimo_alert.get("categories", {})
-    firma_precedente = (
-        ultimo_alert.get("classification", "WATCH"),
-        ultimo_alert.get("direction", "NEUTRO"),
-        "LONG" if float(previous.get("trend", 50)) > 55 else "SHORT" if float(previous.get("trend", 50)) < 45 else "NEUTRO",
-        "LONG" if float(previous.get("setup", 50)) > 55 else "SHORT" if float(previous.get("setup", 50)) < 45 else "NEUTRO",
-        "LONG" if float(previous.get("momentum", 50)) > 55 else "SHORT" if float(previous.get("momentum", 50)) < 45 else "NEUTRO",
-        bool(ultimo_alert.get("counter_trend")),
-        round(float(ultimo_alert.get("score", 50))),
-        round(float(ultimo_alert.get("confluence", 50))),
-        round(float(previous.get("trend", 50))),
-        round(float(previous.get("momentum", 50))),
-        round(float(previous.get("setup", 50))),
-    )
-    return firma_alert(analisi) == firma_precedente
 
 
 def invia_telegram(testo: str, pair: str = "") -> bool:

@@ -67,6 +67,7 @@ def scarica_candele_ohlc(pair: str, interval_min: int):
         candele_raw = risultato[chiave_coppia]
         return [
             {
+                "ts": int(c[0]),
                 "open": float(c[1]),
                 "high": float(c[2]),
                 "low": float(c[3]),
@@ -258,17 +259,7 @@ class ContestoMercato:
     def __init__(self, candele):
         self.candele = candele
         self.chiusure = [c["close"] for c in candele]
-        self.ema9 = calcola_ema(self.chiusure, 9)
-        self.ema21 = calcola_ema(self.chiusure, 21)
-        self.ema50 = calcola_ema(self.chiusure, 50)
-        self.rsi14 = calcola_rsi(self.chiusure, 14)
-
-        # MACD: EMA12 - EMA26, linea segnale = EMA9 del MACD
-        ema12 = calcola_ema(self.chiusure, 12)
-        ema26 = calcola_ema(self.chiusure, 26)
-        self.macd_linea = [a - b for a, b in zip(ema12, ema26)]
-        self.macd_segnale = calcola_ema(self.macd_linea, 9)
-        self.macd_istogramma = [a - b for a, b in zip(self.macd_linea, self.macd_segnale)]
+        self._recursive_indicators()
 
         # Bollinger Bands: SMA20 +/- 2 deviazioni standard
         self.bb_centro, self.bb_superiore, self.bb_inferiore = calcola_bollinger(self.chiusure, 20, 2)
@@ -284,6 +275,38 @@ class ContestoMercato:
 
         # indice dell'ultima candela CHIUSA (l'ultima potrebbe essere in formazione)
         self.i = len(candele) - 2
+
+    def _recursive_indicators(self):
+        self.ema9 = calcola_ema(self.chiusure, 9)
+        self.ema21 = calcola_ema(self.chiusure, 21)
+        self.ema50 = calcola_ema(self.chiusure, 50)
+        self.rsi14 = calcola_rsi(self.chiusure, 14)
+
+        # MACD: EMA12 - EMA26, linea segnale = EMA9 del MACD
+        ema12 = calcola_ema(self.chiusure, 12)
+        ema26 = calcola_ema(self.chiusure, 26)
+        self.macd_linea = [a - b for a, b in zip(ema12, ema26)]
+        self.macd_segnale = calcola_ema(self.macd_linea, 9)
+        self.macd_istogramma = [a - b for a, b in zip(self.macd_linea, self.macd_segnale)]
+
+    def closed_window(self, end, size):
+        """Re-seed recursive indicators exactly as in a fresh provider snapshot.
+
+        Bounded indicators only need their trailing values (max lookback 52).
+        The strategy receives no candles or indicator values beyond end.
+        """
+        if not 60 <= size <= end <= len(self.candele):
+            raise ValueError("Invalid closed window")
+        window = slice(end - size, end)
+        view = object.__new__(type(self))
+        view.candele = self.candele[window]
+        view.chiusure = self.chiusure[window]
+        view.i = size - 1
+        view._recursive_indicators()
+        for name in ("bb_centro", "bb_superiore", "bb_inferiore", "atr14",
+                     "tenkan", "kijun", "senkou_a", "senkou_b"):
+            setattr(view, name, getattr(self, name)[window])
+        return view
 
     def abbastanza_dati(self) -> bool:
         return len(self.chiusure) >= 60  # margine sufficiente per tutti i moduli attivi
@@ -678,7 +701,11 @@ def classifica_segnale(categorie: dict, risultati: list) -> dict:
 
 def analizza_coppia(pair: str):
     candele = scarica_candele_ohlc(pair, INTERVAL_MIN)
-    ctx = ContestoMercato(candele)
+    return analizza_contesto(pair, ContestoMercato(candele))
+
+
+def analizza_contesto(pair: str, ctx: ContestoMercato):
+    """Same production votes for live data and an isolated closed-candle window."""
     if not ctx.abbastanza_dati():
         raise RuntimeError(f"Dati insufficienti per {pair}")
 

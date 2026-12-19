@@ -10,11 +10,9 @@ import requests
 snapshot = Path("data/dashboard.json")
 pending = []
 
-from signal_timing_guard import candle_is_closed, should_emit_signal
+from signal_timing_guard import candle_is_closed, alert_gate, paper_eligible
 import signal_engine
 from signal_quality_guard import analizza_coppia_con_guard
-
-signal_engine.analizza_coppia = analizza_coppia_con_guard
 
 import segnale_crypto_binance
 from trade_plan import costruisci_trade_plan, format_trade_plan
@@ -79,32 +77,23 @@ def _ingest_dashboard(
 
 def controlla_coppia_con_timing_guard(pair: str) -> None:
     """Compute once, then guard the same analysis before any live side effect."""
-    analysis = signal_engine.analizza_coppia(pair)
+    analysis = analizza_coppia_con_guard(pair)
     now = dt.datetime.now(dt.timezone.utc)
-    candle_open = getattr(analysis.get("ctx"), "candle_open_time", None) or _expected_closed_candle_open(now, signal_engine.INTERVAL_MIN)
+    ctx = analysis["ctx"]
+    bar_time = ctx.candele[ctx.i].get("ts")
+    candle_open = (dt.datetime.fromtimestamp(bar_time, tz=dt.timezone.utc) if bar_time is not None
+                   else _expected_closed_candle_open(now, signal_engine.INTERVAL_MIN))
     if not candle_is_closed(candle_open, signal_engine.INTERVAL_MIN, now).accepted:
         return
     c = analysis["classificazione"]
     trade_plan = costruisci_trade_plan(analysis)
     last = segnale_crypto_binance.recupera_ultimo_alert_inviato(pair)
-    last_key = None
-    if last:
-        last_key = (str(last.get("pair", pair)).upper(), str(last.get("candle_open_time", candle_open.isoformat())), str(last.get("direction", "NEUTRO")).upper(), float(last.get("score", 50)))
-    signal_decision = should_emit_signal(
-        pair,
-        candle_open,
-        c.get("direzione", "NEUTRO"),
-        float(analysis["score"]),
-        float(analysis["confluenza"]),
-        last_key,
-    )
-    duplicate = bool(signal_decision.accepted and c.get("alert_automatico") and last
-                     and segnale_crypto_binance.alert_duplicato(analysis, last))
+    signal_decision, duplicate = alert_gate(pair, candle_open, analysis, last)
     # Keep every analysis, including blocked signals. Attach eligibility to the
     # journal copy only, independent of dashboard delivery or Telegram settings.
     journal = dict(analysis, signal_candle_utc=candle_open.astimezone(dt.timezone.utc).isoformat(),
-                   paper_eligible=bool(signal_decision.accepted and c.get("alert_automatico")
-                                       and not duplicate and trade_plan))
+                   paper_eligible=paper_eligible(analysis, trade_plan, signal_decision, duplicate),
+                   previous_alert=last)
     record = segnale_crypto_binance.registra_segnale_live(pair, journal, trade_plan)
     if not signal_decision.accepted:
         _ingest_dashboard(

@@ -111,6 +111,9 @@ def capture(root=ROOT):
             manifest["unavailable"].append(quarter)
             continue
         manifest["quarter_sha256"][quarter] = digest
+        missing = [pair for pair in pairs if not values.get(pair)]
+        if missing:
+            manifest["unavailable"].append({"quarter": quarter, "pairs": missing})
         for p, bars in values.items():
             archive[p].extend(bars)
         print(quarter, {p: len(v) for p, v in values.items()}, flush=True)
