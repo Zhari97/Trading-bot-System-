@@ -37,19 +37,18 @@ jobs:
       - name: Esegui test automatici
         run: python -m unittest discover -s tests -p 'test_*.py' -v
 
-      - name: Prepara chiave cache universo crypto
-        id: crypto-cache-key
-        run: echo "key=crypto-universe-v1-$(date -u +%Y%m%d%H)" >> "$GITHUB_OUTPUT"
-
-      - name: Ripristina cache universo crypto
-        uses: actions/cache@v4
+      - name: Ripristina l'ultima classifica completa
+        if: ${{ !inputs.modalita_test }}
+        uses: actions/cache/restore@v4
+        continue-on-error: true
         with:
           path: .cache/crypto_universe.json
-          key: ${{ steps.crypto-cache-key.outputs.key }}
+          key: crypto-universe-v2-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
-            crypto-universe-v1-
+            crypto-universe-v2-
 
       - name: Scopri universo crypto dinamico con cache
+        id: universe
         if: ${{ !inputs.modalita_test }}
         env:
           CRYPTO_TOP_N: 10
@@ -57,9 +56,22 @@ jobs:
           CRYPTO_UNIVERSE_CACHE: .cache/crypto_universe.json
           CRYPTO_UNIVERSE_CACHE_TTL: 3600
         run: |
+          before=$(sha256sum "$CRYPTO_UNIVERSE_CACHE" 2>/dev/null || true)
           PAIRS=$(python crypto_universe_cache.py)
+          after=$(sha256sum "$CRYPTO_UNIVERSE_CACHE" 2>/dev/null || true)
+          if [ -n "$after" ] && [ "$after" != "$before" ]; then
+            echo "refreshed=true" >> "$GITHUB_OUTPUT"
+          fi
           echo "PAIRS=$PAIRS" >> "$GITHUB_ENV"
           echo "Universo crypto: $PAIRS"
+
+      - name: Salva solo una nuova classifica completa
+        if: steps.universe.outputs.refreshed == 'true'
+        uses: actions/cache/save@v4
+        continue-on-error: true
+        with:
+          path: .cache/crypto_universe.json
+          key: crypto-universe-v2-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Restore dashboard snapshot
         if: ${{ !inputs.modalita_test }}

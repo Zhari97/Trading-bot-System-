@@ -14,7 +14,7 @@ import os
 import time
 from pathlib import Path
 
-from market_universe import DEFAULT_CRYPTO_PAIRS, discover_crypto_pairs
+from market_universe import DEFAULT_CRYPTO_PAIRS, DYNAMIC_CRYPTO_UNIVERSE, discover_crypto_pairs
 
 log = logging.getLogger("crypto_universe_cache")
 
@@ -31,7 +31,7 @@ def _read_cache() -> list[str] | None:
         pairs = payload.get("pairs")
         if not isinstance(pairs, list) or not pairs:
             return None
-        if time.time() - created_at >= CACHE_TTL_SECONDS:
+        if not 0 <= time.time() - created_at < CACHE_TTL_SECONDS:
             log.info("Crypto universe cache scaduta.")
             return None
         result = [str(pair).strip().upper() for pair in pairs if str(pair).strip()]
@@ -54,15 +54,24 @@ def _write_cache(pairs: list[str]) -> None:
 
 def get_cached_crypto_pairs(limit: int = 10) -> list[str]:
     """Restituisce la discovery cached; usa API solo quando necessario."""
+    if limit <= 0:
+        return []
+    if not DYNAMIC_CRYPTO_UNIVERSE:
+        return DEFAULT_CRYPTO_PAIRS[:limit]
     cached = _read_cache()
-    if cached:
+    if cached and len(set(cached)) >= limit:
         log.info("Crypto universe cache HIT: %s", ", ".join(cached))
         return cached[:limit]
 
-    pairs = discover_crypto_pairs(limit=limit, fallback=DEFAULT_CRYPTO_PAIRS)
-    if pairs:
-        _write_cache(pairs)
-        log.info("Crypto universe cache MISS -> discovery eseguita e salvata.")
+    # Keep a provider error distinguishable from a successful ranking. A partial
+    # scan remains usable for this run but must not prevent the next refresh.
+    pairs = discover_crypto_pairs(limit=limit, fallback=())
+    if len(set(pairs)) < limit:
+        scan = (pairs or DEFAULT_CRYPTO_PAIRS)[:limit]
+        log.warning("Scansione ridotta a %d/%d coppie. Nuovo tentativo alla prossima scansione.",
+                    len(scan), limit)
+        return scan
+    _write_cache(pairs[:limit])
     return pairs[:limit]
 
 

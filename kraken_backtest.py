@@ -6,9 +6,10 @@ import json
 import math
 import os
 from bisect import bisect_left
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
+from statistics import median
 
 from kraken_data import ROOT, QUARTERS
 from paper_trading import DAY, STEP, CLOSED, account, closed_window, epoch, iso, read_events, resolve_plan
@@ -90,6 +91,34 @@ def attribution(records):
     return out
 
 
+def stopped_paths(records, book):
+    """Descriptive follow-up only, after the account has been settled.
+
+    Start at the next bar to avoid inferring the order of intrabar extremes.
+    Stop at the original 24-hour deadline and exclude missing or empty tails.
+    """
+    times, complete, targets = [], 0, 0
+    for r in records:
+        if r["status"] != "SL":
+            continue
+        at, entered = epoch(r["exit_at"]), epoch(r["entry_at"])
+        times.append((at - entered) / 60)
+        deadline = entered + DAY
+        market = book[r["pair"]]
+        left, right = bisect_left(market.times, at), bisect_left(market.times, deadline)
+        if left == right or (right - left) * STEP != deadline - at:
+            continue
+        complete += 1
+        target = r["trade_plan"]["take_profit"]
+        bars = market.bars[left:right]
+        if r["direction"] == "LONG":
+            targets += any(c["high"] >= target for c in bars)
+        else:
+            targets += any(c["low"] <= target for c in bars)
+    return {"stops": len(times), "median_minutes_to_bar_close": median(times) if times else None,
+            "complete_tails": complete, "target_reached_later": targets}
+
+
 def simulate(signals, book, config, start, end):
     asof = datetime.fromtimestamp(end, timezone.utc)
     unique = {}
@@ -102,6 +131,7 @@ def simulate(signals, book, config, start, end):
     stats["end_exclusive"] = iso(end)
     stats["return_pct"] = 100 * stats["net_eur"] / stats["initial_eur"]
     stats["attribution"] = attribution(stats["records"])
+    stats["after_stop"] = stopped_paths(stats["records"], book)
     stats["gross_eur"] = stats["attribution"]["all"]["gross_eur"]
     if not math.isclose(stats["gross_eur"] - stats["costs_eur"], stats["net_eur"], abs_tol=0.000002):
         raise ValueError("Inconsistent gross, costs and net totals")
@@ -225,7 +255,12 @@ def compare_live(root, events):
     account_diff = [field for field in compare if not equivalent(replay[field], saved["paper"][field])]
     if account_diff:
         errors.append({"account": account_diff})
+    observed = defaultdict(set)
+    for row in history:
+        observed[row["signal_candle_utc"]].add(row["pair"])
     return {"observations": len(history), "pairs": sorted({r["pair"] for r in history}),
+            "pairs_by_candle": {t: sorted(pairs) for t, pairs in sorted(observed.items())},
+            "candles_by_pair_count": dict(Counter(len(pairs) for pairs in observed.values())),
             "from": history[0]["timestamp_utc"], "as_of": asof.isoformat(), "fields": fields,
             "observed_plans": len(expected), "recomputed_plans": len(actual),
             "paper": replay, "mismatches": len(errors), "examples": errors[:10],
@@ -237,7 +272,8 @@ def run(root, out):
     manifest = json.loads((root / "manifest.json").read_text())
     events = read_events(root / "events.jsonl")
     comparison = compare_live(root, events)
-    print("LIVE CHECK", json.dumps(comparison), flush=True)
+    print("LIVE CHECK", json.dumps({k: v for k, v in comparison.items()
+                                    if k not in {"paper", "pairs_by_candle"}}), flush=True)
     report = {"generated_at": datetime.now(timezone.utc).isoformat(),
               "commit": os.getenv("GITHUB_SHA"), "workflow_run": os.getenv("GITHUB_RUN_ID"),
               "lookback_closed_bars": LOOKBACK, "modeled_delay_seconds": 1,

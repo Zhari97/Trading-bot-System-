@@ -8,6 +8,10 @@ Il [risultato più recente](kraken_backtest_results.json) identifica la versione
 
 **Corrispondenza con il bot.** Il registro [50452488835](https://github.com/Zhari97/Trading-bot-System-/actions/runs/50452488835) copre 810 valutazioni successive all'avvio del portafoglio, dal 18 dicembre alle 10:01 UTC al rilevamento del 19 dicembre alle 06:07 UTC. Il ricalcolo riproduce le 810 valutazioni e i due piani ammessi. Su HYPE lo stop realizza −0,62 €, su Bitcoin il piano è ancora aperto a quell'ora. Il saldo realizzato è di 999,38 € virtuali. Questo controllo verifica le decisioni e la contabilità. Una sola chiusura non misura la redditività.
 
+Alle 12:21 italiane il [registro aggiornato](https://github.com/Zhari97/Trading-bot-System-/actions/runs/50481175261) contiene 1.006 valutazioni, che includono le 810 iniziali. Le 102 candele di riferimento comprendono 100 scansioni da dieci coppie e due da tre. Una limitazione di CoinGecko ha ridotto la copertura alle tre coppie di riserva. Il terzo piano, su Monero, è rimasto senza ingresso perché l'apertura era fuori zona. Saldo invariato. Il confronto aggiornato non presenta discrepanze.
+
+Le verifiche successive registrano le coppie osservate per ogni candela in pairs_by_candle e il numero di candele per ampiezza della scansione in candles_by_pair_count. La cache oraria conserva solo classifiche complete. Se il servizio non risponde e la classifica è scaduta, restano le tre coppie di riserva per quel controllo e il sistema riprova al controllo successivo.
+
 **Risultato storico.** Per il periodo 1 aprile – 30 settembre 2026 ho usato le dieci coppie USD del registro di dicembre, mantenute fisse. I dati comprendono 175.674 candele e 163.200 valutazioni utilizzabili dopo il riscaldamento e il taglio finale. Dei 609 piani, 184 hanno trovato un'apertura fuori zona e 43 erano incompatibili con una posizione già presente. Rimangono 382 chiusure, di cui 68 positive dopo i costi.
 
 | Costo ipotizzato per ingresso e uscita insieme | Saldo finale su 1.000 € | Rendimento |
@@ -25,6 +29,8 @@ Ogni riga ricalcola la dimensione delle posizioni sul saldo via via disponibile.
 | Scadenza a 24 ore | 77 | +13,99 € |
 
 Il profit factor netto è 0,35 e il calo massimo del saldo realizzato è il 13,14%. Tutte le dieci coppie hanno un contributo netto negativo. Le operazioni long perdono 67,00 € e le short 60,61 €. Il test separato dal 1° agosto al 30 settembre, con il saldo riportato a 1.000 €, perde il 3,03% su 137 chiusure. Questi 61 giorni sono già inclusi nei sei mesi.
+
+**Dopo lo stop.** La mediana del tempo tra l'ingresso e la chiusura della candela di stop è di tre ore. Solo 33 delle 281 posizioni fermate hanno poi toccato il proprio obiettivo nelle candele successive entro 24 ore dall'ingresso. Il conteggio esclude la candela dello stop per evitare ambiguità. In questo campione tutte le 281 finestre successive sono complete. È un controllo descrittivo. Con uno stop diverso cambierebbero anche perdite, durata e posizioni disponibili.
 
 ## Metodo e limiti
 
@@ -48,4 +54,4 @@ python kraken_backtest.py --inputs replay-inputs --output replay-output
 
 Per una nuova raccolta usare Historical Backtest. Il workflow recupera il registro e il saldo dalla stessa esecuzione di Signal Outcome Tracker, scarica i prezzi e conserva gli artefatti per 30 giorni. L'artefatto kraken-backtest-results contiene comparison.json, trades.jsonl e kraken_backtest_results.json. Un disallineamento o un archivio mancante impedisce la pubblicazione. Il riepilogo verificato viene salvato su main solo se la versione analizzata è ancora quella corrente.
 
-Il prossimo esperimento utile è misurare quanto spesso il prezzo raggiunge lo stop prima di muoversi nella direzione del segnale. Servono un periodo distinto per verificare eventuali nuove regole e lo storico delle coppie selezionate in ogni scansione. Non modificare la strategia operativa sulla base di questi sei mesi.
+Il prossimo esperimento utile è confrontare gli ingressi del bot con ingressi di controllo sulla stessa coppia e nella stessa direzione a parità di fascia oraria, regole di uscita e costi, su un periodo distinto. Questo servirà a misurare il valore informativo del segnale. Lasciare invariate le regole operative durante il confronto.

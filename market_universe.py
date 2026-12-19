@@ -155,11 +155,7 @@ def discover_crypto_pairs(
             log.warning("Universo crypto: %s/%s strumenti tradabili trovati.", len(result), limit)
         return result
     except Exception as exc:
-        log.warning(
-            "Discovery crypto dinamico non disponibile (%s): uso fallback %s",
-            exc,
-            ", ".join(fallback_list),
-        )
+        log.warning("Classifica crypto non disponibile (%s)", exc)
         return fallback_list
 
 

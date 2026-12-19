@@ -9,7 +9,7 @@ from types import SimpleNamespace
 from unittest.mock import patch
 
 from audit_ledger import append_event
-from kraken_backtest import LOOKBACK, START, Timeline, compare_live, simulate
+from kraken_backtest import LOOKBACK, START, Timeline, compare_live, simulate, stopped_paths
 from kraken_data import member_pair, normalize, recent
 from paper_trading import DAY, DEFAULTS, STEP, iso, read_events, reconcile
 from signal_quality_guard import analizza_coppia_con_guard, applica_filtro_rsi
@@ -131,6 +131,20 @@ class TestKrakenReplay(unittest.TestCase):
         self.assertEqual([x["net_eur"] for x in report["cost_scenarios"]], [0, -0.225, -0.45])
         self.assertEqual(DEFAULTS["costs"]["entry_fee_pct"], 0.4)
 
+    def test_follow_up_never_uses_stop_candle_or_extends_deadline(self):
+        bars = [bar(START+i*STEP) for i in range(97)]
+        bars[0]["high"] = bars[96]["high"] = 110
+        record = dict(plan(START), status="SL", entry_at=iso(START), exit_at=iso(START+STEP))
+        def check(b):
+            return stopped_paths([record, dict(record, status="SKIPPED")], {"ETHUSD": Timeline(b)})
+        self.assertEqual(check(bars)["target_reached_later"], 0)
+        bars[95]["high"] = 106
+        self.assertEqual(check(bars)["target_reached_later"], 1)
+        self.assertEqual(check(bars[2:])["complete_tails"], 0)
+        record.update(direction="SHORT", trade_plan={"take_profit": 95})
+        bars[9]["low"] = 94
+        self.assertEqual(check(bars)["target_reached_later"], 1)
+
     def test_account_matches_forward_ledger_including_overlap_fees_and_duplicates(self):
         a = START+2*STEP
         bars = [bar(a), bar(a+STEP, high=106), bar(a+2*STEP, low=98)]
@@ -169,7 +183,10 @@ class TestKrakenReplay(unittest.TestCase):
             summary = dict(evaluated_at_utc=now.isoformat(), paper=stats)
             (self.root / "summary.json").write_text(json.dumps(summary))
             (self.root / "signal_outcomes.jsonl").write_text(json.dumps(data))
-            return compare_live(self.root, events)["passed"]
+            comparison = compare_live(self.root, events)
+            self.assertEqual(comparison["pairs_by_candle"], {iso(t): [pair]})
+            self.assertEqual(comparison["candles_by_pair_count"], {1: 1})
+            return comparison["passed"]
         self.assertTrue(check(row, paper))
         self.assertFalse(check(dict(row, score=0), paper))
         self.assertFalse(check(row, dict(paper, balance_eur=0)))
