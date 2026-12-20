@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="700" viewBox="0 0 1040 700" role="img" aria-labelledby="tit desc">
+<title id="tit">Il saldo da 250 EUR e il valore delle monete rimaste in portafoglio</title>
+<desc id="desc">Nelle 41 settimane in cui era richiesta liquidità completa la V3.4 è uscita del tutto. Il paniere completo ha conservato ogni volta posizioni fino a 16,12 EUR.</desc>
+<rect width="1040" height="700" fill="white"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32.00" y="45.00" font-size="30" font-weight="700" text-anchor="start" fill="#173247">Che cosa resta investito quando il bot vuole uscire?</text>
+<text x="32.00" y="78.00" font-size="18" font-weight="400" text-anchor="start" fill="#475C70">Simulazione con 250 EUR dal 7 luglio 2025 al 28 settembre 2026  ·  64 settimane</text>
+<rect x="34.00" y="103.00" width="23.00" height="12.00" fill="#057568"/>
+<text x="67.00" y="116.00" font-size="17" font-weight="700" text-anchor="start" fill="#057568">V3.4 con paniere ridotto</text>
+<rect x="380.00" y="103.00" width="23.00" height="12.00" fill="#244AB8"/>
+<text x="413.00" y="116.00" font-size="17" font-weight="700" text-anchor="start" fill="#244AB8">Attesa con paniere completo</text>
+<text x="34.00" y="159.00" font-size="19" font-weight="700" text-anchor="start" fill="#173247">Valore del conto a fine settimana, in euro</text>
+<rect x="90.00" y="335.80" width="832.00" height="0.70" fill="#C7D5DB"/>
+<text x="76.00" y="341.80" font-size="15" font-weight="400" text-anchor="end" fill="#475C70">240</text>
+<rect x="90.00" y="294.30" width="832.00" height="0.70" fill="#C7D5DB"/>
+<text x="76.00" y="300.30" font-size="15" font-weight="400" text-anchor="end" fill="#475C70">245</text>
+<rect x="90.00" y="252.80" width="832.00" height="1.30" fill="#475C70"/>
+<text x="76.00" y="258.80" font-size="15" font-weight="400" text-anchor="end" fill="#475C70">250</text>
+<rect x="90.00" y="211.30" width="832.00" height="0.70" fill="#C7D5DB"/>
+<text x="76.00" y="217.30" font-size="15" font-weight="400" text-anchor="end" fill="#475C70">255</text>
+<rect x="90.00" y="169.80" width="832.00" height="0.70" fill="#C7D5DB"/>
+<text x="76.00" y="175.80" font-size="15" font-weight="400" text-anchor="end" fill="#475C70">260</text>
+<polyline points="90.00,252.80 103.00,248.93 116.00,249.28 129.00,250.62 142.00,265.23 155.00,243.32 168.00,242.72 181.00,239.41 194.00,252.88 207.00,247.27 220.00,231.03 233.00,235.04 246.00,250.15 259.00,228.43 272.00,255.73 285.00,266.34 298.00,254.23 311.00,260.99 324.00,269.60 337.00,287.10 350.00,294.51 363.00,290.42 376.00,291.67 389.00,294.62 402.00,296.49 415.00,298.72 428.00,290.19 441.00,288.74 454.00,287.65 467.00,303.07 480.00,318.38 493.00,326.80 506.00,328.45 519.00,330.39 532.00,330.85 545.00,329.93 558.00,321.04 571.00,326.78 584.00,329.42 597.00,327.36 610.00,327.15 623.00,324.75 636.00,320.99 649.00,322.97 662.00,317.86 675.00,324.08 688.00,325.36 701.00,328.19 714.00,339.30 727.00,337.26 740.00,337.75 753.00,340.99 766.00,334.01 779.00,335.53 792.00,334.70 805.00,333.14 818.00,336.35 831.00,335.86 844.00,337.67 857.00,316.96 870.00,312.55 883.00,304.01 896.00,313.94 909.00,301.93 922.00,292.46" fill="none" stroke="#244AB8" stroke-width="3.3" stroke-linejoin="round" />
+<text x="934.00" y="298.46" font-size="17" font-weight="700" text-anchor="start" fill="#244AB8">245,22</text>
+<polyline points="90.00,252.80 103.00,236.45 116.00,223.47 129.00,221.42 142.00,230.12 155.00,213.68 168.00,212.23 181.00,211.11 194.00,222.21 207.00,221.26 220.00,212.37 233.00,212.98 246.00,215.66 259.00,205.38 272.00,211.85 285.00,218.54 298.00,210.45 311.00,216.09 324.00,226.01 337.00,226.48 350.00,226.48 363.00,226.48 376.00,226.48 389.00,226.48 402.00,226.48 415.00,226.48 428.00,226.48 441.00,226.48 454.00,226.48 467.00,226.48 480.00,226.48 493.00,226.48 506.00,226.48 519.00,226.48 532.00,226.48 545.00,226.48 558.00,226.48 571.00,226.48 584.00,226.48 597.00,226.48 610.00,226.48 623.00,226.48 636.00,226.48 649.00,226.48 662.00,226.48 675.00,226.48 688.00,226.48 701.00,226.48 714.00,226.48 727.00,226.48 740.00,226.48 753.00,226.48 766.00,226.48 779.00,226.48 792.00,226.48 805.00,226.48 818.00,226.48 831.00,226.48 844.00,226.48 857.00,226.48 870.00,226.42 883.00,214.44 896.00,229.15 909.00,202.72 922.00,182.09" fill="none" stroke="#057568" stroke-width="3.3" stroke-linejoin="round" />
+<text x="934.00" y="188.09" font-size="17" font-weight="700" text-anchor="start" fill="#057568">258,52</text>
+<text x="34.00" y="411.00" font-size="19" font-weight="700" text-anchor="start" fill="#173247">Monete rimaste dopo gli ordini nelle 41 settimane con obiettivo di liquidità</text>
+<text x="34.00" y="440.00" font-size="17" font-weight="400" text-anchor="start" fill="#475C70">La V3.4 è uscita del tutto ogni volta. Con il paniere completo sono rimasti fino a 16,12 EUR.</text>
+<rect x="90.00" y="595.00" width="832.00" height="0.80" fill="#C7D5DB"/>
+<text x="76.00" y="601.00" font-size="15" font-weight="400" text-anchor="end" fill="#475C70">0</text>
+<rect x="90.00" y="557.50" width="832.00" height="0.80" fill="#C7D5DB"/>
+<text x="76.00" y="563.50" font-size="15" font-weight="400" text-anchor="end" fill="#475C70">5</text>
+<rect x="90.00" y="520.00" width="832.00" height="0.80" fill="#C7D5DB"/>
+<text x="76.00" y="526.00" font-size="15" font-weight="400" text-anchor="end" fill="#475C70">10</text>
+<rect x="90.00" y="482.50" width="832.00" height="0.80" fill="#C7D5DB"/>
+<text x="76.00" y="488.50" font-size="15" font-weight="400" text-anchor="end" fill="#475C70">15</text>
+<rect x="326.00" y="474.13" width="9.00" height="120.87" fill="#244AB8"/>
+<rect x="339.00" y="489.71" width="9.00" height="105.29" fill="#244AB8"/>
+<rect x="352.00" y="496.41" width="9.00" height="98.59" fill="#244AB8"/>
+<rect x="365.00" y="492.72" width="9.00" height="102.28" fill="#244AB8"/>
+<rect x="378.00" y="493.84" width="9.00" height="101.16" fill="#244AB8"/>
+<rect x="391.00" y="496.51" width="9.00" height="98.49" fill="#244AB8"/>
+<rect x="404.00" y="498.20" width="9.00" height="96.80" fill="#244AB8"/>
+<rect x="417.00" y="500.21" width="9.00" height="94.79" fill="#244AB8"/>
+<rect x="430.00" y="492.51" width="9.00" height="102.49" fill="#244AB8"/>
+<rect x="443.00" y="491.20" width="9.00" height="103.80" fill="#244AB8"/>
+<rect x="456.00" y="490.21" width="9.00" height="104.79" fill="#244AB8"/>
+<rect x="469.00" y="504.14" width="9.00" height="90.86" fill="#244AB8"/>
+<rect x="482.00" y="517.98" width="9.00" height="77.02" fill="#244AB8"/>
+<rect x="495.00" y="525.59" width="9.00" height="69.41" fill="#244AB8"/>
+<rect x="508.00" y="527.08" width="9.00" height="67.92" fill="#244AB8"/>
+<rect x="521.00" y="528.83" width="9.00" height="66.17" fill="#244AB8"/>
+<rect x="534.00" y="529.25" width="9.00" height="65.75" fill="#244AB8"/>
+<rect x="547.00" y="528.42" width="9.00" height="66.58" fill="#244AB8"/>
+<rect x="560.00" y="520.38" width="9.00" height="74.62" fill="#244AB8"/>
+<rect x="573.00" y="525.57" width="9.00" height="69.43" fill="#244AB8"/>
+<rect x="586.00" y="527.95" width="9.00" height="67.05" fill="#244AB8"/>
+<rect x="599.00" y="526.09" width="9.00" height="68.91" fill="#244AB8"/>
+<rect x="612.00" y="525.90" width="9.00" height="69.10" fill="#244AB8"/>
+<rect x="625.00" y="523.74" width="9.00" height="71.26" fill="#244AB8"/>
+<rect x="638.00" y="520.34" width="9.00" height="74.66" fill="#244AB8"/>
+<rect x="651.00" y="522.12" width="9.00" height="72.88" fill="#244AB8"/>
+<rect x="664.00" y="517.51" width="9.00" height="77.49" fill="#244AB8"/>
+<rect x="677.00" y="523.12" width="9.00" height="71.88" fill="#244AB8"/>
+<rect x="690.00" y="524.28" width="9.00" height="70.72" fill="#244AB8"/>
+<rect x="703.00" y="526.84" width="9.00" height="68.16" fill="#244AB8"/>
+<rect x="716.00" y="536.88" width="9.00" height="58.12" fill="#244AB8"/>
+<rect x="729.00" y="535.04" width="9.00" height="59.96" fill="#244AB8"/>
+<rect x="742.00" y="535.48" width="9.00" height="59.52" fill="#244AB8"/>
+<rect x="755.00" y="538.41" width="9.00" height="56.59" fill="#244AB8"/>
+<rect x="768.00" y="532.10" width="9.00" height="62.90" fill="#244AB8"/>
+<rect x="781.00" y="533.48" width="9.00" height="61.52" fill="#244AB8"/>
+<rect x="794.00" y="532.73" width="9.00" height="62.27" fill="#244AB8"/>
+<rect x="807.00" y="531.31" width="9.00" height="63.69" fill="#244AB8"/>
+<rect x="820.00" y="534.21" width="9.00" height="60.79" fill="#244AB8"/>
+<rect x="833.00" y="533.77" width="9.00" height="61.23" fill="#244AB8"/>
+<rect x="846.00" y="535.41" width="9.00" height="59.59" fill="#244AB8"/>
+<text x="90.00" y="621.00" font-size="15" font-weight="400" text-anchor="middle" fill="#475C70">Lug 2025</text>
+<text x="259.00" y="621.00" font-size="15" font-weight="400" text-anchor="middle" fill="#475C70">Ott</text>
+<text x="428.00" y="621.00" font-size="15" font-weight="400" text-anchor="middle" fill="#475C70">Gen 2026</text>
+<text x="597.00" y="621.00" font-size="15" font-weight="400" text-anchor="middle" fill="#475C70">Apr</text>
+<text x="766.00" y="621.00" font-size="15" font-weight="400" text-anchor="middle" fill="#475C70">Lug</text>
+<text x="922.00" y="621.00" font-size="15" font-weight="400" text-anchor="middle" fill="#475C70">Set</text>
+<text x="34.00" y="664.00" font-size="16" font-weight="400" text-anchor="start" fill="#475C70">Minimo simulato di 5 EUR per ordine e costo dello 0,45% per lato. I saldi includono le posizioni residue.</text>
+</g></svg>

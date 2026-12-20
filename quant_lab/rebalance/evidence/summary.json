@@ -1,0 +1,1148 @@
+{
+  "research_only": true,
+  "preferred": {
+    "wait": false,
+    "trim": false
+  },
+  "sources": {
+    "original": "4a0bec400272da25bb317ad574aa0ac6eeb54f1f88657df575e06e3d54f5d175",
+    "extension": "f5b4022d5c364821e4a9ad73a95aec7a4ee45790915126b8d780c7cb136bc5f7",
+    "new": "95fe87079a7007a0adda8eae50d7c48c131657537dee62b93823278734c5eb6a",
+    "new_rules": "075a5345a250f331bd1857868b3c722fa93734ab0d24b90565870399112a922e"
+  },
+  "results": {
+    "usd_earlier": {
+      "100": {
+        "scenarios": {
+          "standard": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "double": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "venue": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": 0.0,
+          "interval95_bp_per_week": [
+            0.0,
+            0.0
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {}
+      },
+      "250": {
+        "scenarios": {
+          "standard": {
+            "both": 97,
+            "missing": 0,
+            "gap_pp": 2.2091687762392365,
+            "wait_minus_trim_pp": 4.513495486617547,
+            "full_minus_trim_only_pp": 4.669288667332669,
+            "guard_on_full_pp": 0.10501375652105693,
+            "guard_on_trim_pp": 0.260806937236179
+          },
+          "double": {
+            "both": 97,
+            "missing": 0,
+            "gap_pp": 2.2258649116933644,
+            "wait_minus_trim_pp": 4.838683543782054,
+            "full_minus_trim_only_pp": 8.00713003511866,
+            "guard_on_full_pp": 0.22673671309547672,
+            "guard_on_trim_pp": 3.395183204432083
+          },
+          "venue": {
+            "both": 97,
+            "missing": 0,
+            "gap_pp": 1.9387984122524284,
+            "wait_minus_trim_pp": 3.368383544936826,
+            "full_minus_trim_only_pp": 3.665320179238332,
+            "guard_on_full_pp": 0.45886880155703125,
+            "guard_on_trim_pp": 0.7558054358585373
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": 2.341124693455005,
+          "interval95_bp_per_week": [
+            -4.378616901542992,
+            8.836212591234387
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {
+          "both_active": true,
+          "comparable": false,
+          "wait": {
+            "standard": true,
+            "double": true,
+            "venue": true,
+            "drawdown": false,
+            "interval": false
+          },
+          "trim": {
+            "standard": false,
+            "double": false,
+            "venue": false,
+            "drawdown": true,
+            "interval": false
+          }
+        }
+      },
+      "1000": {
+        "scenarios": {
+          "standard": {
+            "both": 97,
+            "missing": 0,
+            "gap_pp": 0.16522389902072643,
+            "wait_minus_trim_pp": -1.3990399940812424,
+            "full_minus_trim_only_pp": -0.49341700539131494,
+            "guard_on_full_pp": 0.6569369657644302,
+            "guard_on_trim_pp": 1.5625599544543576
+          },
+          "double": {
+            "both": 97,
+            "missing": 0,
+            "gap_pp": 0.17231333341707464,
+            "wait_minus_trim_pp": -1.7233533991894312,
+            "full_minus_trim_only_pp": -0.6853692070660102,
+            "guard_on_full_pp": 0.8877161884932363,
+            "guard_on_trim_pp": 1.9257003806166573
+          },
+          "venue": {
+            "both": 97,
+            "missing": 0,
+            "gap_pp": 1.1827511305969172,
+            "wait_minus_trim_pp": -1.7807456262896686,
+            "full_minus_trim_only_pp": -0.35713433294530716,
+            "guard_on_full_pp": 0.4410228132519798,
+            "guard_on_trim_pp": 1.8646341065963412
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": -0.7234653578383203,
+          "interval95_bp_per_week": [
+            -2.524149940059634,
+            0.7738029723002194
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {
+          "both_active": true,
+          "comparable": true,
+          "wait": {
+            "standard": false,
+            "double": false,
+            "venue": false,
+            "drawdown": true,
+            "interval": false
+          },
+          "trim": {
+            "standard": true,
+            "double": true,
+            "venue": true,
+            "drawdown": true,
+            "interval": false
+          }
+        }
+      }
+    },
+    "usd_development": {
+      "100": {
+        "scenarios": {
+          "standard": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "double": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "venue": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": 0.0,
+          "interval95_bp_per_week": [
+            0.0,
+            0.0
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {}
+      },
+      "250": {
+        "scenarios": {
+          "standard": {
+            "both": 102,
+            "missing": 0,
+            "gap_pp": 2.751169494754011,
+            "wait_minus_trim_pp": 4.831510151947716,
+            "full_minus_trim_only_pp": -0.6149724043944307,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": -5.446482556342147
+          },
+          "double": {
+            "both": 102,
+            "missing": 0,
+            "gap_pp": 2.734276845636926,
+            "wait_minus_trim_pp": 5.788057244761923,
+            "full_minus_trim_only_pp": 1.5791520858930976,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": -4.208905158868825
+          },
+          "venue": {
+            "both": 102,
+            "missing": 0,
+            "gap_pp": 2.6951623885410783,
+            "wait_minus_trim_pp": 1.2733729829441423,
+            "full_minus_trim_only_pp": -2.0833605085457627,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": -3.356733491489905
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": 2.387878964113582,
+          "interval95_bp_per_week": [
+            -3.638557286015101,
+            9.011055780419849
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {}
+      },
+      "1000": {
+        "scenarios": {
+          "standard": {
+            "both": 105,
+            "missing": 0,
+            "gap_pp": 0.2818874370924296,
+            "wait_minus_trim_pp": 1.6422538640025186,
+            "full_minus_trim_only_pp": 0.4487844540353114,
+            "guard_on_full_pp": -0.42581601910349764,
+            "guard_on_trim_pp": -1.6192854290707048
+          },
+          "double": {
+            "both": 105,
+            "missing": 0,
+            "gap_pp": 0.2800861137374599,
+            "wait_minus_trim_pp": 2.5071956109550486,
+            "full_minus_trim_only_pp": 0.7897682111657645,
+            "guard_on_full_pp": -0.30915441932917176,
+            "guard_on_trim_pp": -2.026581819118456
+          },
+          "venue": {
+            "both": 105,
+            "missing": 0,
+            "gap_pp": 1.2811982829178175,
+            "wait_minus_trim_pp": 1.570203658562198,
+            "full_minus_trim_only_pp": 0.4464000260492309,
+            "guard_on_full_pp": -0.7071275664761725,
+            "guard_on_trim_pp": -1.8309311989891395
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": 0.8403652643893497,
+          "interval95_bp_per_week": [
+            -0.17319494165525431,
+            1.9007245475601369
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {}
+      }
+    },
+    "usd_recent": {
+      "100": {
+        "scenarios": {
+          "standard": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "double": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "venue": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": 0.0,
+          "interval95_bp_per_week": [
+            0.0,
+            0.0
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {}
+      },
+      "250": {
+        "scenarios": {
+          "standard": {
+            "both": 22,
+            "missing": 0,
+            "gap_pp": 3.6118840894359834,
+            "wait_minus_trim_pp": -1.709325245904325,
+            "full_minus_trim_only_pp": -1.367574486917067,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.34175075898725815
+          },
+          "double": {
+            "both": 22,
+            "missing": 0,
+            "gap_pp": 3.6145568040345792,
+            "wait_minus_trim_pp": -1.4726709157371953,
+            "full_minus_trim_only_pp": -1.0398499699100672,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.43282094582712816
+          },
+          "venue": {
+            "both": 21,
+            "missing": 0,
+            "gap_pp": 2.8662845590867176,
+            "wait_minus_trim_pp": -2.651208361533297,
+            "full_minus_trim_only_pp": -3.334932722622952,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": -0.6837243610896548
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": -2.69270878992851,
+          "interval95_bp_per_week": [
+            -11.092211901637679,
+            3.714044364590002
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {
+          "both_active": true,
+          "comparable": false,
+          "wait": {
+            "standard": false,
+            "double": false,
+            "venue": false,
+            "drawdown": true,
+            "interval": false
+          },
+          "trim": {
+            "standard": true,
+            "double": true,
+            "venue": true,
+            "drawdown": false,
+            "interval": false
+          }
+        }
+      },
+      "1000": {
+        "scenarios": {
+          "standard": {
+            "both": 23,
+            "missing": 0,
+            "gap_pp": 0.39756771297721516,
+            "wait_minus_trim_pp": -0.18753795239039306,
+            "full_minus_trim_only_pp": -0.18397751298808718,
+            "guard_on_full_pp": 0.14949769991230433,
+            "guard_on_trim_pp": 0.1530581393146102
+          },
+          "double": {
+            "both": 23,
+            "missing": 0,
+            "gap_pp": 0.39785919977473805,
+            "wait_minus_trim_pp": -0.16921486407013298,
+            "full_minus_trim_only_pp": -0.1797599995600585,
+            "guard_on_full_pp": 0.18891300435455172,
+            "guard_on_trim_pp": 0.1783678688646262
+          },
+          "venue": {
+            "both": 23,
+            "missing": 0,
+            "gap_pp": 1.0130193753591477,
+            "wait_minus_trim_pp": -1.4089636079499313,
+            "full_minus_trim_only_pp": -0.7548085702551388,
+            "guard_on_full_pp": -0.08914429672153279,
+            "guard_on_trim_pp": 0.5650107409732597
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": -0.27284208217216727,
+          "interval95_bp_per_week": [
+            -1.6876128328984517,
+            1.0798512868276604
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {
+          "both_active": true,
+          "comparable": true,
+          "wait": {
+            "standard": false,
+            "double": false,
+            "venue": false,
+            "drawdown": false,
+            "interval": false
+          },
+          "trim": {
+            "standard": true,
+            "double": true,
+            "venue": true,
+            "drawdown": true,
+            "interval": false
+          }
+        }
+      }
+    },
+    "usd_early": {
+      "100": {
+        "scenarios": {
+          "standard": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.39904696370773973,
+            "wait_minus_trim_pp": -4.418013156249989,
+            "full_minus_trim_only_pp": -7.034276013001151,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": -2.6162628567511614
+          },
+          "double": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.39910938085054803,
+            "wait_minus_trim_pp": -4.352838812499993,
+            "full_minus_trim_only_pp": -6.910314900534398,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": -2.557476088034405
+          },
+          "venue": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.39904696370773973,
+            "wait_minus_trim_pp": -4.418013156249989,
+            "full_minus_trim_only_pp": -7.034276013001151,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": -2.6162628567511614
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": -4.190504506985532,
+          "interval95_bp_per_week": [
+            -12.571513520956595,
+            0.0
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {}
+      },
+      "250": {
+        "scenarios": {
+          "standard": {
+            "both": 34,
+            "missing": 0,
+            "gap_pp": 0.9635975817151582,
+            "wait_minus_trim_pp": -2.30586810617317,
+            "full_minus_trim_only_pp": -2.3085644649445616,
+            "guard_on_full_pp": -0.15493350969726372,
+            "guard_on_trim_pp": -0.15762986846865523
+          },
+          "double": {
+            "both": 34,
+            "missing": 0,
+            "gap_pp": 0.9639063312846474,
+            "wait_minus_trim_pp": -2.2082754042460415,
+            "full_minus_trim_only_pp": -2.2104976843971613,
+            "guard_on_full_pp": -0.13227173069305742,
+            "guard_on_trim_pp": -0.13449401084417723
+          },
+          "venue": {
+            "both": 34,
+            "missing": 0,
+            "gap_pp": 0.9635975817151582,
+            "wait_minus_trim_pp": -2.30586810617317,
+            "full_minus_trim_only_pp": -2.3085644649445616,
+            "guard_on_full_pp": -0.15493350969726372,
+            "guard_on_trim_pp": -0.15762986846865523
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": -2.0186619461500075,
+          "interval95_bp_per_week": [
+            -4.303261048921954,
+            0.05898015488345766
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {}
+      },
+      "1000": {
+        "scenarios": {
+          "standard": {
+            "both": 34,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.26736372669291697,
+            "guard_on_trim_pp": 0.26736372669291697
+          },
+          "double": {
+            "both": 34,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.2806701683006452,
+            "guard_on_trim_pp": 0.2806701683006452
+          },
+          "venue": {
+            "both": 34,
+            "missing": 0,
+            "gap_pp": 0.04272524073580073,
+            "wait_minus_trim_pp": -0.8928739946945754,
+            "full_minus_trim_only_pp": -0.8226955014558825,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.07017849323869285
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": 0.0,
+          "interval95_bp_per_week": [
+            0.0,
+            0.0
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {}
+      }
+    },
+    "eur_earlier": {
+      "100": {
+        "scenarios": {
+          "standard": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "double": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "venue": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": 0.0,
+          "interval95_bp_per_week": [
+            0.0,
+            0.0
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {}
+      },
+      "250": {
+        "scenarios": {
+          "standard": {
+            "both": 100,
+            "missing": 0,
+            "gap_pp": 2.482558411280286,
+            "wait_minus_trim_pp": -0.8490617003200427,
+            "full_minus_trim_only_pp": -6.1533131041676015,
+            "guard_on_full_pp": -0.16453311059512288,
+            "guard_on_trim_pp": -5.468784514442682
+          },
+          "double": {
+            "both": 100,
+            "missing": 0,
+            "gap_pp": 2.7148834992892956,
+            "wait_minus_trim_pp": -0.15432793825565128,
+            "full_minus_trim_only_pp": -3.508899765170657,
+            "guard_on_full_pp": -0.45505565437262874,
+            "guard_on_trim_pp": -3.8096274812876345
+          },
+          "venue": {
+            "both": 100,
+            "missing": 0,
+            "gap_pp": 1.769820285333872,
+            "wait_minus_trim_pp": -4.401198840081147,
+            "full_minus_trim_only_pp": -4.899380031027036,
+            "guard_on_full_pp": 0.02454247971597212,
+            "guard_on_trim_pp": -0.47363871122991696
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": -0.43540926098688504,
+          "interval95_bp_per_week": [
+            -8.228214162914611,
+            7.838644365797603
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {
+          "both_active": true,
+          "comparable": false,
+          "wait": {
+            "standard": false,
+            "double": false,
+            "venue": false,
+            "drawdown": false,
+            "interval": false
+          },
+          "trim": {
+            "standard": true,
+            "double": true,
+            "venue": true,
+            "drawdown": true,
+            "interval": false
+          }
+        }
+      },
+      "1000": {
+        "scenarios": {
+          "standard": {
+            "both": 100,
+            "missing": 0,
+            "gap_pp": 0.18007378383669448,
+            "wait_minus_trim_pp": -2.0135314161233033,
+            "full_minus_trim_only_pp": -2.400651015672995,
+            "guard_on_full_pp": -3.54519875052366,
+            "guard_on_trim_pp": -3.932318350073352
+          },
+          "double": {
+            "both": 100,
+            "missing": 0,
+            "gap_pp": 0.1860772753928239,
+            "wait_minus_trim_pp": -2.4671953492222833,
+            "full_minus_trim_only_pp": -1.931151909183118,
+            "guard_on_full_pp": -3.6062998538810334,
+            "guard_on_trim_pp": -3.070256413841868
+          },
+          "venue": {
+            "both": 100,
+            "missing": 0,
+            "gap_pp": 0.7169549770423242,
+            "wait_minus_trim_pp": -4.739236706304251,
+            "full_minus_trim_only_pp": -5.024441886024089,
+            "guard_on_full_pp": -4.2017834173768485,
+            "guard_on_trim_pp": -4.486988597096687
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": -1.0489955972508485,
+          "interval95_bp_per_week": [
+            -2.555898807382437,
+            0.20257446203887747
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {
+          "both_active": true,
+          "comparable": true,
+          "wait": {
+            "standard": false,
+            "double": false,
+            "venue": false,
+            "drawdown": true,
+            "interval": false
+          },
+          "trim": {
+            "standard": true,
+            "double": true,
+            "venue": true,
+            "drawdown": true,
+            "interval": false
+          }
+        }
+      }
+    },
+    "eur_development": {
+      "100": {
+        "scenarios": {
+          "standard": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "double": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "venue": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": 0.0,
+          "interval95_bp_per_week": [
+            0.0,
+            0.0
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {}
+      },
+      "250": {
+        "scenarios": {
+          "standard": {
+            "both": 103,
+            "missing": 0,
+            "gap_pp": 1.480724030063885,
+            "wait_minus_trim_pp": 2.9074613219198575,
+            "full_minus_trim_only_pp": 5.711471084683373,
+            "guard_on_full_pp": -5.629925038296069,
+            "guard_on_trim_pp": -2.8259152755325534
+          },
+          "double": {
+            "both": 103,
+            "missing": 0,
+            "gap_pp": 1.466539179521805,
+            "wait_minus_trim_pp": 3.5017418170336434,
+            "full_minus_trim_only_pp": 6.160944654067334,
+            "guard_on_full_pp": -5.576601574021243,
+            "guard_on_trim_pp": -2.9173987369875523
+          },
+          "venue": {
+            "both": 103,
+            "missing": 0,
+            "gap_pp": 2.8307577922659584,
+            "wait_minus_trim_pp": -2.1317961300165926,
+            "full_minus_trim_only_pp": -2.4359374093437367,
+            "guard_on_full_pp": -5.797484735331324,
+            "guard_on_trim_pp": -6.101626014658468
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": 1.5404829980001573,
+          "interval95_bp_per_week": [
+            -6.107250560342158,
+            11.625669934048151
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {}
+      },
+      "1000": {
+        "scenarios": {
+          "standard": {
+            "both": 105,
+            "missing": 0,
+            "gap_pp": 0.05255222590520534,
+            "wait_minus_trim_pp": 0.353229606623362,
+            "full_minus_trim_only_pp": 0.4157366511817955,
+            "guard_on_full_pp": -2.4624209961055623,
+            "guard_on_trim_pp": -2.399913951547129
+          },
+          "double": {
+            "both": 105,
+            "missing": 0,
+            "gap_pp": 0.05858521201313272,
+            "wait_minus_trim_pp": 0.38453805629701243,
+            "full_minus_trim_only_pp": 0.4330934844029688,
+            "guard_on_full_pp": -2.484752710862237,
+            "guard_on_trim_pp": -2.4361972827562806
+          },
+          "venue": {
+            "both": 105,
+            "missing": 0,
+            "gap_pp": 0.4315638617128779,
+            "wait_minus_trim_pp": 0.354801273115779,
+            "full_minus_trim_only_pp": 2.1577965606512475,
+            "guard_on_full_pp": -2.0817476343191412,
+            "guard_on_trim_pp": -0.2787523467836728
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": 0.17540412856540422,
+          "interval95_bp_per_week": [
+            -0.21165933902383333,
+            0.742616183002166
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {}
+      }
+    },
+    "eur_recent": {
+      "100": {
+        "scenarios": {
+          "standard": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "double": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "venue": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": 0.0,
+          "interval95_bp_per_week": [
+            0.0,
+            0.0
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {}
+      },
+      "250": {
+        "scenarios": {
+          "standard": {
+            "both": 23,
+            "missing": 0,
+            "gap_pp": 2.8862204012970984,
+            "wait_minus_trim_pp": -5.319334221161764,
+            "full_minus_trim_only_pp": -2.397358581076392,
+            "guard_on_full_pp": -0.646014457511257,
+            "guard_on_trim_pp": 2.2759611825741155
+          },
+          "double": {
+            "both": 23,
+            "missing": 0,
+            "gap_pp": 2.887645995242113,
+            "wait_minus_trim_pp": -5.233100723512396,
+            "full_minus_trim_only_pp": -2.060892096117284,
+            "guard_on_full_pp": -0.6215902485960934,
+            "guard_on_trim_pp": 2.550618378799019
+          },
+          "venue": {
+            "both": 21,
+            "missing": 0,
+            "gap_pp": 1.3005431200324553,
+            "wait_minus_trim_pp": -1.9342744777146814,
+            "full_minus_trim_only_pp": -1.9961505420868608,
+            "guard_on_full_pp": -0.7840780516859214,
+            "guard_on_trim_pp": -0.8459541160581008
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": -8.20307814836118,
+          "interval95_bp_per_week": [
+            -18.222054084657287,
+            0.9187044421927713
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {
+          "both_active": true,
+          "comparable": false,
+          "wait": {
+            "standard": false,
+            "double": false,
+            "venue": false,
+            "drawdown": false,
+            "interval": false
+          },
+          "trim": {
+            "standard": true,
+            "double": true,
+            "venue": true,
+            "drawdown": true,
+            "interval": false
+          }
+        }
+      },
+      "1000": {
+        "scenarios": {
+          "standard": {
+            "both": 23,
+            "missing": 0,
+            "gap_pp": 0.2126525405605517,
+            "wait_minus_trim_pp": -0.07285320682970386,
+            "full_minus_trim_only_pp": 0.017967432914889336,
+            "guard_on_full_pp": -0.9035794596367275,
+            "guard_on_trim_pp": -0.8127588198921343
+          },
+          "double": {
+            "both": 23,
+            "missing": 0,
+            "gap_pp": 0.21264848061046215,
+            "wait_minus_trim_pp": -0.06857454722455358,
+            "full_minus_trim_only_pp": 0.03148209417578318,
+            "guard_on_full_pp": -0.8557684433306401,
+            "guard_on_trim_pp": -0.7557118019303033
+          },
+          "venue": {
+            "both": 23,
+            "missing": 0,
+            "gap_pp": 0.47533998317478166,
+            "wait_minus_trim_pp": -0.6877777024761667,
+            "full_minus_trim_only_pp": -0.17568838915431595,
+            "guard_on_full_pp": -1.308727029729151,
+            "guard_on_trim_pp": -0.7966377164073002
+          }
+        },
+        "interval": {
+          "mean_excess_bp_per_week": -0.11424350846854503,
+          "interval95_bp_per_week": [
+            -1.2256371750718806,
+            0.9583047904967437
+          ],
+          "draws": 4999,
+          "block_weeks": 4,
+          "seed": 20261223
+        },
+        "criteria": {
+          "both_active": true,
+          "comparable": true,
+          "wait": {
+            "standard": false,
+            "double": false,
+            "venue": false,
+            "drawdown": false,
+            "interval": false
+          },
+          "trim": {
+            "standard": true,
+            "double": true,
+            "venue": true,
+            "drawdown": true,
+            "interval": false
+          }
+        }
+      }
+    },
+    "usd_extension": {
+      "100": {
+        "scenarios": {
+          "standard": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "double": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "venue": {
+            "both": 0,
+            "missing": 0,
+            "gap_pp": 0.0,
+            "wait_minus_trim_pp": 0.0,
+            "full_minus_trim_only_pp": 0.0,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          }
+        },
+        "interval": null,
+        "criteria": {}
+      },
+      "250": {
+        "scenarios": {
+          "standard": {
+            "both": 7,
+            "missing": 0,
+            "gap_pp": 5.2330824647498,
+            "wait_minus_trim_pp": 2.6606451618745863,
+            "full_minus_trim_only_pp": 2.6606451618745863,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "double": {
+            "both": 7,
+            "missing": 0,
+            "gap_pp": 5.236499247270202,
+            "wait_minus_trim_pp": 2.7454676200272647,
+            "full_minus_trim_only_pp": 2.7454676200272647,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "venue": {
+            "both": 7,
+            "missing": 0,
+            "gap_pp": 5.2330824647498,
+            "wait_minus_trim_pp": 2.6606451618745863,
+            "full_minus_trim_only_pp": 2.6606451618745863,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          }
+        },
+        "interval": null,
+        "criteria": {}
+      },
+      "1000": {
+        "scenarios": {
+          "standard": {
+            "both": 7,
+            "missing": 0,
+            "gap_pp": 0.182746721471158,
+            "wait_minus_trim_pp": -0.10141641590716244,
+            "full_minus_trim_only_pp": -0.10141641590716244,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "double": {
+            "both": 7,
+            "missing": 0,
+            "gap_pp": 0.18287887585933002,
+            "wait_minus_trim_pp": -0.1009645243533086,
+            "full_minus_trim_only_pp": -0.1009645243533086,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          },
+          "venue": {
+            "both": 7,
+            "missing": 0,
+            "gap_pp": 0.18127211411527008,
+            "wait_minus_trim_pp": -0.0990553519914723,
+            "full_minus_trim_only_pp": -0.0990553519914723,
+            "guard_on_full_pp": 0.0,
+            "guard_on_trim_pp": 0.0
+          }
+        },
+        "interval": null,
+        "criteria": {}
+      }
+    }
+  }
+}

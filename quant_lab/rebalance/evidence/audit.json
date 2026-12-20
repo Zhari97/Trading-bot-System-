@@ -1,0 +1,396 @@
+{
+  "stats": {
+    "accounts": 288,
+    "references": 144,
+    "proposals": 109242,
+    "fills": 21743,
+    "statuses": {
+      "MIN_VALUE": 64928,
+      "MIN_VOLUME": 20900,
+      "BUY": 9994,
+      "SELL": 11749,
+      "RISK_CAP": 1585,
+      "MIN_AT_FILL": 62,
+      "NO_MARK": 24
+    }
+  },
+  "peak_residuals": {
+    "usd_earlier/250/standard/trim": {
+      "date": "2019-09-30",
+      "value": 13.1122074214,
+      "assets": 3
+    },
+    "usd_earlier/250/standard/wait": {
+      "date": "2020-03-09",
+      "value": 13.176929949614399,
+      "assets": 3
+    },
+    "usd_earlier/250/double/trim": {
+      "date": "2019-09-30",
+      "value": 13.084563787,
+      "assets": 3
+    },
+    "usd_earlier/250/double/wait": {
+      "date": "2021-02-15",
+      "value": 13.061219329997002,
+      "assets": 3
+    },
+    "usd_earlier/250/venue/wait": {
+      "date": "2021-05-17",
+      "value": 22.9626019879552,
+      "assets": 3
+    },
+    "usd_earlier/1000/standard/trim": {
+      "date": "2021-06-28",
+      "value": 7.519014069545601,
+      "assets": 2
+    },
+    "usd_earlier/1000/standard/wait": {
+      "date": "2021-01-25",
+      "value": 8.139678820996279,
+      "assets": 2
+    },
+    "usd_earlier/1000/double/trim": {
+      "date": "2021-01-25",
+      "value": 8.91268741326982,
+      "assets": 2
+    },
+    "usd_earlier/1000/double/wait": {
+      "date": "2021-01-25",
+      "value": 8.064472187364979,
+      "assets": 2
+    },
+    "usd_earlier/1000/venue/trim": {
+      "date": "2021-01-25",
+      "value": 4.6198520241917995,
+      "assets": 1
+    },
+    "usd_earlier/1000/venue/wait": {
+      "date": "2021-01-25",
+      "value": 3.9512365512675,
+      "assets": 1
+    },
+    "usd_development/250/standard/trim": {
+      "date": "2025-03-10",
+      "value": 11.816589469936,
+      "assets": 3
+    },
+    "usd_development/250/standard/wait": {
+      "date": "2024-07-08",
+      "value": 13.816011041559799,
+      "assets": 4
+    },
+    "usd_development/250/double/trim": {
+      "date": "2024-09-16",
+      "value": 8.27504828872235,
+      "assets": 2
+    },
+    "usd_development/250/double/wait": {
+      "date": "2024-07-08",
+      "value": 13.7869432760498,
+      "assets": 4
+    },
+    "usd_development/250/venue/wait": {
+      "date": "2023-08-21",
+      "value": 9.581490518102754,
+      "assets": 3
+    },
+    "usd_development/1000/standard/trim": {
+      "date": "2022-11-28",
+      "value": 8.153168863634027,
+      "assets": 2
+    },
+    "usd_development/1000/standard/wait": {
+      "date": "2024-08-05",
+      "value": 20.790097232957223,
+      "assets": 5
+    },
+    "usd_development/1000/double/trim": {
+      "date": "2022-11-28",
+      "value": 8.153168863634027,
+      "assets": 2
+    },
+    "usd_development/1000/double/wait": {
+      "date": "2024-08-05",
+      "value": 20.61519810819938,
+      "assets": 5
+    },
+    "usd_development/1000/venue/trim": {
+      "date": "2022-12-12",
+      "value": 8.65030081120268,
+      "assets": 2
+    },
+    "usd_development/1000/venue/wait": {
+      "date": "2022-11-14",
+      "value": 15.4206367185769,
+      "assets": 4
+    },
+    "usd_recent/1000/standard/trim": {
+      "date": "2025-11-10",
+      "value": 2.574989721622699,
+      "assets": 1
+    },
+    "usd_recent/1000/standard/wait": {
+      "date": "2025-11-10",
+      "value": 8.39492469258472,
+      "assets": 3
+    },
+    "usd_recent/1000/double/trim": {
+      "date": "2025-11-10",
+      "value": 2.5732979668654847,
+      "assets": 1
+    },
+    "usd_recent/1000/double/wait": {
+      "date": "2025-11-10",
+      "value": 8.38608198305774,
+      "assets": 3
+    },
+    "usd_recent/1000/venue/wait": {
+      "date": "2025-11-10",
+      "value": 4.0394023137,
+      "assets": 1
+    },
+    "usd_early/250/standard/trim": {
+      "date": "2017-07-17",
+      "value": 3.6804917148549006,
+      "assets": 1
+    },
+    "usd_early/250/double/trim": {
+      "date": "2017-07-17",
+      "value": 3.6755951551704,
+      "assets": 1
+    },
+    "usd_early/250/venue/trim": {
+      "date": "2017-07-17",
+      "value": 3.6804917148549006,
+      "assets": 1
+    },
+    "eur_earlier/250/standard/trim": {
+      "date": "2021-02-01",
+      "value": 4.5680947022963,
+      "assets": 1
+    },
+    "eur_earlier/250/standard/wait": {
+      "date": "2021-02-01",
+      "value": 18.353165099715497,
+      "assets": 5
+    },
+    "eur_earlier/250/double/trim": {
+      "date": "2021-02-01",
+      "value": 4.5448504185903,
+      "assets": 1
+    },
+    "eur_earlier/250/double/wait": {
+      "date": "2021-02-01",
+      "value": 17.466687598108003,
+      "assets": 5
+    },
+    "eur_earlier/250/venue/trim": {
+      "date": "2021-02-01",
+      "value": 4.6398642964212,
+      "assets": 1
+    },
+    "eur_earlier/250/venue/wait": {
+      "date": "2021-05-17",
+      "value": 19.886519146500003,
+      "assets": 2
+    },
+    "eur_earlier/1000/standard/trim": {
+      "date": "2021-05-17",
+      "value": 9.199007675130938,
+      "assets": 2
+    },
+    "eur_earlier/1000/standard/wait": {
+      "date": "2021-01-25",
+      "value": 9.646004229373542,
+      "assets": 2
+    },
+    "eur_earlier/1000/double/trim": {
+      "date": "2021-01-25",
+      "value": 4.9399539941232,
+      "assets": 1
+    },
+    "eur_earlier/1000/double/wait": {
+      "date": "2021-01-25",
+      "value": 9.552057343414239,
+      "assets": 2
+    },
+    "eur_earlier/1000/venue/wait": {
+      "date": "2021-05-17",
+      "value": 12.286894192019309,
+      "assets": 1
+    },
+    "eur_development/250/standard/trim": {
+      "date": "2025-04-28",
+      "value": 3.9738647715,
+      "assets": 1
+    },
+    "eur_development/250/standard/wait": {
+      "date": "2025-03-24",
+      "value": 11.503211401654161,
+      "assets": 4
+    },
+    "eur_development/250/double/trim": {
+      "date": "2025-06-23",
+      "value": 8.4024694165,
+      "assets": 2
+    },
+    "eur_development/250/double/wait": {
+      "date": "2025-03-24",
+      "value": 11.398502756593281,
+      "assets": 4
+    },
+    "eur_development/250/venue/wait": {
+      "date": "2025-03-10",
+      "value": 11.74400780001562,
+      "assets": 3
+    },
+    "eur_development/1000/standard/trim": {
+      "date": "2025-06-23",
+      "value": 7.9923055517680455,
+      "assets": 2
+    },
+    "eur_development/1000/standard/wait": {
+      "date": "2022-01-10",
+      "value": 9.403930222308441,
+      "assets": 2
+    },
+    "eur_development/1000/double/trim": {
+      "date": "2025-06-23",
+      "value": 7.827245489493962,
+      "assets": 2
+    },
+    "eur_development/1000/double/wait": {
+      "date": "2022-01-10",
+      "value": 9.403930222308443,
+      "assets": 2
+    },
+    "eur_development/1000/venue/wait": {
+      "date": "2024-07-08",
+      "value": 9.0874091872,
+      "assets": 1
+    },
+    "eur_recent/250/standard/wait": {
+      "date": "2025-11-10",
+      "value": 16.115498185666404,
+      "assets": 4
+    },
+    "eur_recent/250/double/wait": {
+      "date": "2025-11-10",
+      "value": 16.1124957340664,
+      "assets": 4
+    },
+    "eur_recent/250/venue/wait": {
+      "date": "2025-11-10",
+      "value": 2.9744627319999997,
+      "assets": 1
+    },
+    "eur_recent/1000/standard/wait": {
+      "date": "2025-11-10",
+      "value": 7.657583892100999,
+      "assets": 2
+    },
+    "eur_recent/1000/double/wait": {
+      "date": "2025-11-10",
+      "value": 7.64594603183,
+      "assets": 2
+    },
+    "eur_recent/1000/venue/wait": {
+      "date": "2025-11-10",
+      "value": 4.2782808348,
+      "assets": 1
+    },
+    "usd_extension/250/standard/trim": {
+      "date": "2026-11-16",
+      "value": 4.2804535962682,
+      "assets": 1
+    },
+    "usd_extension/250/standard/wait": {
+      "date": "2026-11-16",
+      "value": 8.144527828400001,
+      "assets": 2
+    },
+    "usd_extension/250/double/trim": {
+      "date": "2026-11-16",
+      "value": 4.2804535962682,
+      "assets": 1
+    },
+    "usd_extension/250/double/wait": {
+      "date": "2026-11-16",
+      "value": 8.1441426233,
+      "assets": 2
+    },
+    "usd_extension/250/venue/trim": {
+      "date": "2026-11-16",
+      "value": 4.2804535962682,
+      "assets": 1
+    },
+    "usd_extension/250/venue/wait": {
+      "date": "2026-11-16",
+      "value": 8.144527828400001,
+      "assets": 2
+    },
+    "usd_extension/1000/standard/trim": {
+      "date": "2026-11-16",
+      "value": 4.0079842869,
+      "assets": 1
+    },
+    "usd_extension/1000/standard/wait": {
+      "date": "2026-11-16",
+      "value": 4.0079842869,
+      "assets": 1
+    },
+    "usd_extension/1000/double/trim": {
+      "date": "2026-11-16",
+      "value": 4.0079842869,
+      "assets": 1
+    },
+    "usd_extension/1000/double/wait": {
+      "date": "2026-11-16",
+      "value": 4.0079842869,
+      "assets": 1
+    },
+    "usd_extension/1000/venue/trim": {
+      "date": "2026-11-16",
+      "value": 4.0079842869,
+      "assets": 1
+    },
+    "usd_extension/1000/venue/wait": {
+      "date": "2026-11-16",
+      "value": 4.0079842869,
+      "assets": 1
+    }
+  },
+  "unavailable_risk": {
+    "eur_development/250/standard/trim_only": [
+      "2025-04-07T00:00:00+00:00",
+      "2025-04-14T00:00:00+00:00",
+      "2025-04-21T00:00:00+00:00",
+      "2025-04-28T00:00:00+00:00",
+      "2025-05-05T00:00:00+00:00",
+      "2025-05-12T00:00:00+00:00",
+      "2025-05-19T00:00:00+00:00",
+      "2025-05-26T00:00:00+00:00",
+      "2025-06-02T00:00:00+00:00",
+      "2025-06-09T00:00:00+00:00",
+      "2025-06-16T00:00:00+00:00",
+      "2025-06-23T00:00:00+00:00",
+      "2025-06-30T00:00:00+00:00"
+    ],
+    "eur_development/250/double/trim_only": [
+      "2025-04-07T00:00:00+00:00",
+      "2025-04-14T00:00:00+00:00",
+      "2025-04-21T00:00:00+00:00",
+      "2025-04-28T00:00:00+00:00",
+      "2025-05-05T00:00:00+00:00",
+      "2025-05-12T00:00:00+00:00",
+      "2025-05-19T00:00:00+00:00",
+      "2025-05-26T00:00:00+00:00",
+      "2025-06-02T00:00:00+00:00",
+      "2025-06-09T00:00:00+00:00",
+      "2025-06-16T00:00:00+00:00",
+      "2025-06-23T00:00:00+00:00",
+      "2025-06-30T00:00:00+00:00"
+    ]
+  }
+}
