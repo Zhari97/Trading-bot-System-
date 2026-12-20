@@ -1,38 +1,38 @@
 {
   "started": "2026-12-19T20:56:35.158153+00:00",
   "version": "2.0",
-  "batches": 66,
-  "matched": 660,
-  "attempts": 660,
+  "batches": 67,
+  "matched": 670,
+  "attempts": 670,
   "missed_intervals": 0,
-  "last_candle": "2026-12-20T13:00:00+00:00",
+  "last_candle": "2026-12-20T13:15:00+00:00",
   "latest": [
     {
       "pair": "BNBUSD",
-      "regime": "EXTREME",
-      "reason": "EXTREME",
-      "v1": "LONG",
+      "regime": "UP",
+      "reason": "HOUR_DISAGREES",
+      "v1": "—",
       "v2": "—",
-      "spread_bps": 6.606,
-      "volume_ratio": 3.19
+      "spread_bps": 5.709,
+      "volume_ratio": 2.37
     },
     {
       "pair": "ETHUSD",
-      "regime": "EXTREME",
-      "reason": "EXTREME",
+      "regime": "UP",
+      "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 1.279,
-      "volume_ratio": 2.93
+      "spread_bps": 0.064,
+      "volume_ratio": 3.74
     },
     {
       "pair": "HYPEUSD",
-      "regime": "EXTREME",
-      "reason": "EXTREME",
+      "regime": "UP",
+      "reason": "LOW_TURNOVER",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 2.995,
-      "volume_ratio": 7.73
+      "spread_bps": 2.986,
+      "volume_ratio": 3.45
     },
     {
       "pair": "SOLUSD",
@@ -40,8 +40,8 @@
       "reason": "EXTREME",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 3.283,
-      "volume_ratio": 9.49
+      "spread_bps": 1.634,
+      "volume_ratio": 9.82
     },
     {
       "pair": "TRXUSD",
@@ -49,26 +49,26 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 3.555,
-      "volume_ratio": 4.91
+      "spread_bps": 1.386,
+      "volume_ratio": 0.81
     },
     {
       "pair": "XBTUSD",
-      "regime": "EXTREME",
-      "reason": "EXTREME",
+      "regime": "RANGE",
+      "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 2.315,
-      "volume_ratio": 13.27
+      "spread_bps": 0.021,
+      "volume_ratio": 12.08
     },
     {
       "pair": "XDGUSD",
-      "regime": "EXTREME",
-      "reason": "EXTREME",
+      "regime": "UP",
+      "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 7.752,
-      "volume_ratio": 62.49
+      "spread_bps": 4.262,
+      "volume_ratio": 25.62
     },
     {
       "pair": "XMRUSD",
@@ -76,48 +76,48 @@
       "reason": "HOUR_DISAGREES",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 7.453,
-      "volume_ratio": 1.75
+      "spread_bps": 8.995,
+      "volume_ratio": 0.99
     },
     {
       "pair": "XRPUSD",
-      "regime": "EXTREME",
-      "reason": "EXTREME",
+      "regime": "RANGE",
+      "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 3.143,
-      "volume_ratio": 12.47
+      "spread_bps": 0.125,
+      "volume_ratio": 3.97
     },
     {
       "pair": "ZECUSD",
-      "regime": "EXTREME",
-      "reason": "EXTREME",
+      "regime": "RANGE",
+      "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 4.279,
-      "volume_ratio": 7.52
+      "spread_bps": 4.985,
+      "volume_ratio": 2.03
     }
   ],
-  "last_run": 50629974617,
+  "last_run": 50631544167,
   "reasons": {
-    "RANGE": 184,
-    "HOUR_DISAGREES": 345,
-    "NO_BREAKOUT": 102,
-    "EXTREME": 20,
-    "LOW_TURNOVER": 4,
+    "RANGE": 188,
+    "HOUR_DISAGREES": 347,
+    "NO_BREAKOUT": 104,
+    "EXTREME": 21,
+    "LOW_TURNOVER": 5,
     "LOW_VOLUME": 5
   },
   "excluded": {},
   "history": {
     "day": "2026-12-20",
-    "hash": "54ec6d5d906a427bc43971d286c3d5cb148254620d8d104b1f2f2bccc03a8d42"
+    "hash": "260ac2d1c120fd4a0a6c5ce7f196b8f29a1848c027c5476a7f56fc23671c7734"
   },
   "heads": {
     "v1": "05af2a74c136d7f06e8a00be683dd6b96dc974498baaa6ece020d3ecfcd80d02",
     "v2": "2587dc89f52dea9a6416e6713a1266d3383691d5c503c1592b6b8f6a25f539cd",
     "directions": "aef8e40f8431943e6e067339b5940c7ff690bfdb1b60b076a5f38acb332ffdd3"
   },
-  "as_of": "2026-12-20T13:16:52.248668+00:00",
+  "as_of": "2026-12-20T13:32:18.633447+00:00",
   "source_commit": "cdaf07f466de3317e9bbf186da3769e910f9f417",
   "build": "cdaf07f466de3317e9bbf186da3769e910f9f417",
   "accounts": {
