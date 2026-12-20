@@ -1,11 +1,11 @@
 {
   "started": "2026-12-19T20:56:35.158153+00:00",
   "version": "2.0",
-  "batches": 60,
-  "matched": 600,
-  "attempts": 600,
+  "batches": 61,
+  "matched": 610,
+  "attempts": 610,
   "missed_intervals": 0,
-  "last_candle": "2026-12-20T11:30:00+00:00",
+  "last_candle": "2026-12-20T11:45:00+00:00",
   "latest": [
     {
       "pair": "BNBUSD",
@@ -13,8 +13,8 @@
       "reason": "HOUR_DISAGREES",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 3.544,
-      "volume_ratio": 1.33
+      "spread_bps": 3.328,
+      "volume_ratio": 0.11
     },
     {
       "pair": "ETHUSD",
@@ -22,8 +22,8 @@
       "reason": "HOUR_DISAGREES",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 0.064,
-      "volume_ratio": 1.7
+      "spread_bps": 0.065,
+      "volume_ratio": 1.79
     },
     {
       "pair": "HYPEUSD",
@@ -31,53 +31,53 @@
       "reason": "HOUR_DISAGREES",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 3.015,
-      "volume_ratio": 0.66
+      "spread_bps": 1.507,
+      "volume_ratio": 0.18
     },
     {
       "pair": "SOLUSD",
       "regime": "UP",
-      "reason": "HOUR_DISAGREES",
+      "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
       "spread_bps": 1.671,
-      "volume_ratio": 0.72
+      "volume_ratio": 0.62
     },
     {
       "pair": "TRXUSD",
-      "regime": "UP",
-      "reason": "HOUR_DISAGREES",
-      "v1": "—",
-      "v2": "—",
-      "spread_bps": 1.423,
-      "volume_ratio": 16.59
-    },
-    {
-      "pair": "XBTUSD",
-      "regime": "UP",
-      "reason": "HOUR_DISAGREES",
-      "v1": "—",
-      "v2": "—",
-      "spread_bps": 0.022,
-      "volume_ratio": 0.51
-    },
-    {
-      "pair": "XDGUSD",
-      "regime": "UP",
-      "reason": "HOUR_DISAGREES",
-      "v1": "—",
-      "v2": "—",
-      "spread_bps": 0.02,
-      "volume_ratio": 0.54
-    },
-    {
-      "pair": "XMRUSD",
       "regime": "RANGE",
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 4.299,
-      "volume_ratio": 0.66
+      "spread_bps": 3.273,
+      "volume_ratio": 8.27
+    },
+    {
+      "pair": "XBTUSD",
+      "regime": "RANGE",
+      "reason": "RANGE",
+      "v1": "—",
+      "v2": "—",
+      "spread_bps": 0.022,
+      "volume_ratio": 1.49
+    },
+    {
+      "pair": "XDGUSD",
+      "regime": "UP",
+      "reason": "NO_BREAKOUT",
+      "v1": "—",
+      "v2": "—",
+      "spread_bps": 0.32,
+      "volume_ratio": 0.68
+    },
+    {
+      "pair": "XMRUSD",
+      "regime": "UP",
+      "reason": "HOUR_DISAGREES",
+      "v1": "—",
+      "v2": "—",
+      "spread_bps": 3.216,
+      "volume_ratio": 0.29
     },
     {
       "pair": "XRPUSD",
@@ -86,7 +86,7 @@
       "v1": "—",
       "v2": "—",
       "spread_bps": 0.128,
-      "volume_ratio": 0.4
+      "volume_ratio": 0.91
     },
     {
       "pair": "ZECUSD",
@@ -94,15 +94,15 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 0.745,
-      "volume_ratio": 0.91
+      "spread_bps": 1.794,
+      "volume_ratio": 0.28
     }
   ],
-  "last_run": 50620865167,
+  "last_run": 50622352248,
   "reasons": {
-    "RANGE": 163,
-    "HOUR_DISAGREES": 327,
-    "NO_BREAKOUT": 90,
+    "RANGE": 167,
+    "HOUR_DISAGREES": 331,
+    "NO_BREAKOUT": 92,
     "EXTREME": 11,
     "LOW_TURNOVER": 4,
     "LOW_VOLUME": 5
@@ -110,14 +110,14 @@
   "excluded": {},
   "history": {
     "day": "2026-12-20",
-    "hash": "e2c9f5fe3574ec6b8348e3be3149b40df990639481176b71966b24b33f373642"
+    "hash": "5ad391ed10c6c0db0ca11ef454648e3c3c6b6919ebc463bdecae16001d7b3fce"
   },
   "heads": {
     "v1": "da1b7d235ea129691f93b822437e04429833f7fe7fb2dc1d1d6bb17a76977cdc",
     "v2": "2587dc89f52dea9a6416e6713a1266d3383691d5c503c1592b6b8f6a25f539cd",
     "directions": "aef8e40f8431943e6e067339b5940c7ff690bfdb1b60b076a5f38acb332ffdd3"
   },
-  "as_of": "2026-12-20T11:46:44.793716+00:00",
+  "as_of": "2026-12-20T12:02:33.139039+00:00",
   "source_commit": "cdaf07f466de3317e9bbf186da3769e910f9f417",
   "build": "cdaf07f466de3317e9bbf186da3769e910f9f417",
   "accounts": {
