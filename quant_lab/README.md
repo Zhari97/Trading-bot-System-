@@ -1,5 +1,7 @@
 # V3 | Conviene scegliere le singole criptovalute?
 
+**20 dicembre 2026** · [Ordini piccoli, attesa o riduzione del paniere](rebalance/README.md). La V3.4 è avanti in sette confronti principali su otto, ma nessuna politica supera tutti i criteri. La prova futura in EUR resta invariata.
+
 **Aggiornamento V3.4** · [Rischio e ordini con 100, 250 e 1.000 unità virtuali](sizing/README.md). La V3.4 non supera i criteri storici. La prova in euro del 21 dicembre 2026 – 22 marzo 2027 resta isolata.
 
 **Aggiornamento V3.3** · [Selezione delle monete a rischio comparabile](selection/README.md). La metà più forte batte il paniere semplice solo in una delle sette finestre lunghe. Il risultato cambia con i minimi di ordine. La V3.1 resta il riferimento di ricerca.

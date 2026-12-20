@@ -78,9 +78,11 @@ The [V2 study](shadow_v2/README.md) runs alongside the original V1. The [prespec
 
 [V3.4](quant_lab/sizing/README.md) measured inverse volatility and equal weights with and without a size check, alongside V3.1. The [verified run](https://github.com/Zhari97/Trading-bot-System-/actions/runs/50550556718) passed 172 tests and reconciled 360 paper accounts. V3.4 failed the historical criteria. The EUR 100 account was inactive, EUR 250 had an excessive risk gap, and EUR 1000 trailed the incumbent in all three windows. The [isolated EUR study](https://github.com/Zhari97/Trading-bot-System-/tree/study/kraken-v34-forward/quant_lab/sizing) is frozen at 5183250398d027564cdf42888bf1a515abe3c7b1 except for its observation date. Its preflight verified ten pairs. A weekly task advances the date for 14 Mondays from 2026-12-21 to 2027-03-22. No real orders.
 
+[V3.4 follow-up, 2026-12-20](quant_lab/rebalance/README.md) isolated waiting for executable orders from shrinking the basket with the same incremental risk check. Across 288 portfolios the [verified comparison](https://github.com/Zhari97/Trading-bot-System-/actions/runs/50609626950) replicated 144 references. Reducing the basket led in seven of eight main comparisons. All eight intervals included zero and all four 250-unit risk gaps exceeded 0.50 percentage points. Neither policy qualified. The scheduled EUR experiment is unchanged.
+
 ## Next step
 
-Preserve the isolated EUR experiment and read its completed weeks separately. Keep V3.1 as a research reference. A separate hypothesis could compare waiting for an executable adjustment with reducing the basket, measuring residual positions and risk differences before interpreting returns. Do not mix prior evidence or modify the observation rules. Keep V1, V2, main and Telegram unchanged.
+Keep the isolated EUR observation branch frozen except for its scheduled Monday date. The first decision is on 2026-12-21 and the first completed week on 2026-12-28. Track whether cash targets leave residual inventory, distinguish exchange-specific constraints from the assumed minimum, and assess risk differences before interpreting returns. V3.1 remains a research reference. Keep V1, V2, main and Telegram unchanged.
 
 ## Prior 1h research ideas
 
