@@ -1,29 +1,29 @@
 {
   "started": "2026-12-19T20:56:35.158153+00:00",
   "version": "2.0",
-  "batches": 100,
-  "matched": 1000,
-  "attempts": 1000,
+  "batches": 101,
+  "matched": 1010,
+  "attempts": 1010,
   "missed_intervals": 3,
-  "last_candle": "2026-12-20T22:15:00+00:00",
+  "last_candle": "2026-12-20T22:30:00+00:00",
   "latest": [
     {
       "pair": "BNBUSD",
-      "regime": "UP",
-      "reason": "HOUR_DISAGREES",
+      "regime": "EXTREME",
+      "reason": "EXTREME",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 4.69,
-      "volume_ratio": 0.56
+      "spread_bps": 2.233,
+      "volume_ratio": 4.88
     },
     {
       "pair": "ETHUSD",
-      "regime": "UP",
-      "reason": "HOUR_DISAGREES",
+      "regime": "EXTREME",
+      "reason": "EXTREME",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 2.884,
-      "volume_ratio": 1.57
+      "spread_bps": 0.065,
+      "volume_ratio": 8.17
     },
     {
       "pair": "HYPEUSD",
@@ -31,17 +31,17 @@
       "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 4.52,
-      "volume_ratio": 0.2
+      "spread_bps": 1.505,
+      "volume_ratio": 12.56
     },
     {
       "pair": "SOLUSD",
-      "regime": "UP",
-      "reason": "HOUR_DISAGREES",
+      "regime": "EXTREME",
+      "reason": "EXTREME",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 3.4,
-      "volume_ratio": 0.87
+      "spread_bps": 3.399,
+      "volume_ratio": 8.89
     },
     {
       "pair": "TRXUSD",
@@ -49,26 +49,26 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 4.607,
-      "volume_ratio": 4.87
+      "spread_bps": 0.893,
+      "volume_ratio": 2.87
     },
     {
       "pair": "XBTUSD",
-      "regime": "RANGE",
-      "reason": "RANGE",
+      "regime": "EXTREME",
+      "reason": "EXTREME",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 2.303,
-      "volume_ratio": 0.19
+      "spread_bps": 0.022,
+      "volume_ratio": 4.09
     },
     {
       "pair": "XDGUSD",
-      "regime": "UP",
-      "reason": "HOUR_DISAGREES",
+      "regime": "EXTREME",
+      "reason": "EXTREME",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 2.445,
-      "volume_ratio": 1.25
+      "spread_bps": 3.973,
+      "volume_ratio": 24.5
     },
     {
       "pair": "XMRUSD",
@@ -76,17 +76,17 @@
       "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 20.877,
-      "volume_ratio": 1.28
+      "spread_bps": 8.596,
+      "volume_ratio": 1.79
     },
     {
       "pair": "XRPUSD",
-      "regime": "RANGE",
-      "reason": "RANGE",
+      "regime": "EXTREME",
+      "reason": "EXTREME",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 3.244,
-      "volume_ratio": 1.4
+      "spread_bps": 0.518,
+      "volume_ratio": 6.43
     },
     {
       "pair": "ZECUSD",
@@ -94,30 +94,30 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 18.665,
-      "volume_ratio": 1.57
+      "spread_bps": 4.855,
+      "volume_ratio": 8.63
     }
   ],
-  "last_run": 50688890904,
+  "last_run": 50690424581,
   "reasons": {
-    "RANGE": 357,
+    "RANGE": 359,
     "HOUR_DISAGREES": 428,
-    "NO_BREAKOUT": 166,
-    "EXTREME": 35,
+    "NO_BREAKOUT": 168,
+    "EXTREME": 41,
     "LOW_TURNOVER": 7,
     "LOW_VOLUME": 7
   },
   "excluded": {},
   "history": {
     "day": "2026-12-20",
-    "hash": "e3dfb43e9c221cb7fb48bd96d9b4f632f8c6ed7f20593294b85be314c88ceab4"
+    "hash": "13df0b19da5240fe22af265f44f63ad38e7ad3e5b45755bfad93dbebd862d94e"
   },
   "heads": {
     "v1": "cd77cab18e82af1efdeb7325534d60a524dafd83f9ff085bd658fded95bd2fb0",
     "v2": "2587dc89f52dea9a6416e6713a1266d3383691d5c503c1592b6b8f6a25f539cd",
     "directions": "e81292ec2fd6eb90d190ec25edef186d73b3599ea934c42f664430b31aa1590b"
   },
-  "as_of": "2026-12-20T22:32:15.863008+00:00",
+  "as_of": "2026-12-20T22:46:45.147887+00:00",
   "source_commit": "cdaf07f466de3317e9bbf186da3769e910f9f417",
   "build": "cdaf07f466de3317e9bbf186da3769e910f9f417",
   "accounts": {
