@@ -1,11 +1,11 @@
 {
   "started": "2026-12-19T20:56:35.158153+00:00",
   "version": "2.0",
-  "batches": 447,
-  "matched": 4469,
-  "attempts": 4470,
+  "batches": 448,
+  "matched": 4479,
+  "attempts": 4480,
   "missed_intervals": 3,
-  "last_candle": "2026-12-24T13:00:00+00:00",
+  "last_candle": "2026-12-24T13:15:00+00:00",
   "latest": [
     {
       "pair": "BNBUSD",
@@ -13,8 +13,8 @@
       "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 2.37,
-      "volume_ratio": 0.59
+      "spread_bps": 1.939,
+      "volume_ratio": 1.6
     },
     {
       "pair": "ETHUSD",
@@ -23,7 +23,7 @@
       "v1": "—",
       "v2": "—",
       "spread_bps": 0.064,
-      "volume_ratio": 1.77
+      "volume_ratio": 0.83
     },
     {
       "pair": "HYPEUSD",
@@ -31,8 +31,8 @@
       "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 1.443,
-      "volume_ratio": 2.77
+      "spread_bps": 1.441,
+      "volume_ratio": 0.48
     },
     {
       "pair": "SOLUSD",
@@ -40,8 +40,8 @@
       "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 1.651,
-      "volume_ratio": 1.59
+      "spread_bps": 1.652,
+      "volume_ratio": 0.67
     },
     {
       "pair": "TRXUSD",
@@ -49,8 +49,8 @@
       "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 1.68,
-      "volume_ratio": 0.87
+      "spread_bps": 0.665,
+      "volume_ratio": 1.08
     },
     {
       "pair": "XBTUSD",
@@ -59,7 +59,7 @@
       "v1": "—",
       "v2": "—",
       "spread_bps": 0.021,
-      "volume_ratio": 2.23
+      "volume_ratio": 0.64
     },
     {
       "pair": "XDGUSD",
@@ -67,8 +67,8 @@
       "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 0.258,
-      "volume_ratio": 0.87
+      "spread_bps": 0.974,
+      "volume_ratio": 2.54
     },
     {
       "pair": "XMRUSD",
@@ -76,8 +76,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 7.196,
-      "volume_ratio": 2.51
+      "spread_bps": 2.134,
+      "volume_ratio": 3.08
     },
     {
       "pair": "XRPUSD",
@@ -85,42 +85,42 @@
       "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 0.884,
-      "volume_ratio": 4.88
+      "spread_bps": 0.379,
+      "volume_ratio": 3.12
     },
     {
       "pair": "ZECUSD",
       "regime": "UP",
-      "reason": "NO_BREAKOUT",
+      "reason": "ACCEPTED",
       "v1": "—",
-      "v2": "—",
-      "spread_bps": 4.119,
-      "volume_ratio": 1.65
+      "v2": "LONG",
+      "spread_bps": 3.034,
+      "volume_ratio": 2.57
     }
   ],
-  "last_run": 51592707430,
+  "last_run": 51595208852,
   "reasons": {
-    "RANGE": 2969,
+    "RANGE": 2970,
     "HOUR_DISAGREES": 710,
-    "NO_BREAKOUT": 574,
+    "NO_BREAKOUT": 582,
     "EXTREME": 170,
     "LOW_TURNOVER": 10,
     "LOW_VOLUME": 27,
-    "ACCEPTED": 9
+    "ACCEPTED": 10
   },
   "excluded": {
     "OHLC_UNAVAILABLE": 1
   },
   "history": {
     "day": "2026-12-24",
-    "hash": "a248b388680c246f795894444dce871df67617bb9c02e0e65edf9a6aa1f10e7f"
+    "hash": "7faa328ce0a8803ee2b70092f0b077a6d0601e80aa8b104a0997cae6edb4f9bc"
   },
   "heads": {
     "v1": "f16829c3ce76214a8dd405e0d1692e01e211d7086d58f5f6463c780bbea9e809",
-    "v2": "7749224edf604d769c79692c525d7d563c3c20780d9dfc249e64c4e9e0786c49",
+    "v2": "8320a6e8129b53e985d95792a450bd90d5c4d1a9de788d730207b196de480636",
     "directions": "49c849607aaf6afe82a2d65248abbc9556bcf64bfb5160bf1b66f997fb72a689"
   },
-  "as_of": "2026-12-24T13:16:43.946836+00:00",
+  "as_of": "2026-12-24T13:32:35.461530+00:00",
   "source_commit": "cdaf07f466de3317e9bbf186da3769e910f9f417",
   "build": "cdaf07f466de3317e9bbf186da3769e910f9f417",
   "accounts": {
@@ -151,7 +151,7 @@
       "net_eur": -5.055773,
       "costs_eur": 3.143609,
       "cost_pct": 0.9000000000000001,
-      "plans": 9,
+      "plans": 10,
       "closed": 7,
       "wins": 0,
       "win_rate_pct": 0.0,
@@ -160,7 +160,8 @@
       "counts": {
         "SL": 7,
         "NO_FILL": 1,
-        "OPEN": 1
+        "OPEN": 1,
+        "PENDING": 1
       },
       "return_pct": -0.5055773
     }
@@ -179,7 +180,7 @@
       "counts": {
         "MISS": 7,
         "HIT": 1,
-        "PENDING": 1
+        "PENDING": 2
       },
       "evaluated": 8,
       "accuracy_pct": 12.5
