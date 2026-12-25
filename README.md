@@ -4,9 +4,9 @@
 
 Avvio comune il 2026-12-19 20:56:35 UTC. Il conto storico della V1 resta separato.
 
-Aggiornamento del 2026-12-25 22:16:40 UTC. [Scansione originale](https://github.com/Zhari97/Trading-bot-System-/actions/runs/51856048131) · [Regole e limiti](https://github.com/Zhari97/Trading-bot-System-/tree/main/shadow_v2)
+Aggiornamento del 2026-12-25 22:32:10 UTC. [Scansione originale](https://github.com/Zhari97/Trading-bot-System-/actions/runs/51857777778) · [Regole e limiti](https://github.com/Zhari97/Trading-bot-System-/tree/main/shadow_v2)
 
-Scansioni registrate **579** · Coppie confrontate **5789** su 5790 valutazioni · Intervalli mancanti tra scansioni **3**.
+Scansioni registrate **580** · Coppie confrontate **5799** su 5800 valutazioni · Intervalli mancanti tra scansioni **3**.
 
 | Strategia | Saldo | Netto | Costi | Piani | Chiuse | Aperte | Calo massimo | Direzione a 4 ore |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -19,25 +19,25 @@ Raccolta in corso. Primo riesame dopo almeno 30 giorni e 100 chiusure per ciascu
 
 | Coppia | Regime V2 | V1 | V2 | Motivo V2 | Volume relativo | Spread in punti base |
 | --- | --- | --- | --- | --- | ---: | ---: |
-| BNBUSD | EXTREME | — | — | Volatilità elevata | 1,09× | 3,83 |
-| ETHUSD | EXTREME | — | — | Volatilità elevata | 13,15× | 2,43 |
-| HYPEUSD | RANGE | — | — | Tendenza debole | 2,19× | 1,42 |
-| SOLUSD | EXTREME | — | — | Volatilità elevata | 5,58× | 1,62 |
-| TRXUSD | UP | — | — | Rottura non confermata | 1,46× | 0,45 |
-| XBTUSD | EXTREME | — | — | Volatilità elevata | 16,84× | 0,02 |
-| XDGUSD | EXTREME | — | — | Volatilità elevata | 11,98× | 4,97 |
-| XMRUSD | UP | — | — | Spread alto | 2,12× | 10,07 |
-| XRPUSD | UP | — | — | Manca conferma a 1 ora | 2,50× | 2,06 |
-| ZECUSD | EXTREME | — | — | Volatilità elevata | 4,65× | 6,77 |
+| BNBUSD | EXTREME | — | — | Volatilità elevata | 1,09× | 2,99 |
+| ETHUSD | EXTREME | — | — | Volatilità elevata | 6,95× | 0,06 |
+| HYPEUSD | RANGE | — | — | Tendenza debole | 4,90× | 1,42 |
+| SOLUSD | EXTREME | — | — | Volatilità elevata | 2,20× | 1,63 |
+| TRXUSD | UP | — | — | Rottura non confermata | 0,68× | 1,15 |
+| XBTUSD | EXTREME | — | — | Volatilità elevata | 2,63× | 0,02 |
+| XDGUSD | RANGE | — | — | Tendenza debole | 12,24× | 1,41 |
+| XMRUSD | UP | — | — | Rottura non confermata | 1,46× | 3,40 |
+| XRPUSD | EXTREME | — | — | Volatilità elevata | 2,50× | 1,22 |
+| ZECUSD | UP | — | — | Rottura non confermata | 1,94× | 5,99 |
 
 ## Esiti delle valutazioni V2 dall'avvio
 
 | Primo filtro determinante | Valutazioni |
 | --- | ---: |
-| Tendenza debole | 3307 |
+| Tendenza debole | 3309 |
 | Manca conferma a 1 ora | 1150 |
-| Rottura non confermata | 1026 |
-| Volatilità elevata | 223 |
+| Rottura non confermata | 1029 |
+| Volatilità elevata | 228 |
 | Volume insufficiente | 40 |
 | Piano ammesso | 20 |
 | Controvalore insufficiente | 15 |
