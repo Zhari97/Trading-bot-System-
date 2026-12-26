@@ -71,6 +71,15 @@ class NewsTests(unittest.TestCase):
             self.assertEqual(len(first["errors"]), 4)
             self.assertFalse(json.loads((Path(tmp) / "status.json").read_text())["real_orders"])
 
+    def test_truncated_line_does_not_stop_the_cycle(self):
+        src = {"a": lambda asset: bars(), "b": lambda asset: bars()}
+        item = {"title": "x", "link": "https://x.test/2", "published_at": NOW - 4000,
+                "seen_at": NOW - 3900, "assets": ["BTC"], "topics": []}
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "news.jsonl").write_text('{"link": "tronc')
+            cycle(Path(tmp), NOW, src, {"t": "u"}, lambda *a: [item])
+            self.assertEqual(cycle(Path(tmp), NOW, src, {"t": "u"}, lambda *a: [item])["new_news"], 0)
+
 
 if __name__ == "__main__":
     unittest.main()

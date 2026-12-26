@@ -26,6 +26,7 @@ logging.basicConfig(level=logging.INFO)
 log = logging.getLogger("webhook_server")
 app = Flask(__name__)
 WEBHOOK_SECRET = os.environ.get("WEBHOOK_SECRET", "")
+TELEGRAM_WEBHOOK_SECRET = os.environ.get("TELEGRAM_WEBHOOK_SECRET", "")
 DASHBOARD_INGEST_TOKEN = os.environ.get("DASHBOARD_INGEST_TOKEN", "")
 PAIR = os.environ.get("PAIR", COPPIE_MONITORATE[0] if COPPIE_MONITORATE else "XBTUSD")
 RESEARCH_FILE = Path(__file__).with_name("backtest_results.json")
@@ -46,6 +47,11 @@ def etichetta_categoria(score: float) -> str:
     if score <= 40: return "SETUP"
     if score < 50: return "WATCH"
     return "NO TRADE"
+
+
+def _segreto_valido(ricevuto, atteso: str) -> bool:
+    """Senza un segreto configurato l'endpoint resta chiuso."""
+    return bool(atteso) and isinstance(ricevuto, str) and hmac.compare_digest(ricevuto.encode(), atteso.encode())
 
 
 def risolvi_coppia(testo_comando: str) -> str:
@@ -116,8 +122,9 @@ def _valida_ingest_payload(data):
 
 @app.route("/webhook", methods=["POST"])
 def webhook():
-    data = request.get_json(silent=True) or {}
-    if WEBHOOK_SECRET and data.get("secret") != WEBHOOK_SECRET: return jsonify({"status": "unauthorized"}), 401
+    data = request.get_json(silent=True)
+    data = data if isinstance(data, dict) else {}
+    if not _segreto_valido(data.get("secret"), WEBHOOK_SECRET): return jsonify({"status": "unauthorized"}), 401
     side = str(data.get("side", "N/D")).upper()
     emoji = "🟢" if side == "LONG" else "🔴" if side == "SHORT" else "⚪"
     invia_telegram(f"{emoji} <b>Segnale {html.escape(side)}</b>\nSimbolo: <b>{html.escape(str(data.get('symbol', 'N/D')))}</b>\nPrezzo: {html.escape(str(data.get('price', 'N/D')))}\nOrario: {html.escape(str(data.get('time', 'N/D')))}")
@@ -126,6 +133,8 @@ def webhook():
 
 @app.route("/telegram-webhook", methods=["POST"])
 def telegram_webhook():
+    if not _segreto_valido(request.headers.get("X-Telegram-Bot-Api-Secret-Token"), TELEGRAM_WEBHOOK_SECRET):
+        return jsonify({"status": "unauthorized"}), 401
     update = request.get_json(silent=True) or {}
     messaggio = update.get("message", {})
     testo = (messaggio.get("text") or "").strip()

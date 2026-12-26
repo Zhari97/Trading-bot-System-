@@ -7,7 +7,10 @@ No threshold is selected and no production logic is changed.
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from research_score_analysis import analyze_records
 

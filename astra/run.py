@@ -19,11 +19,20 @@ GIVE_UP_AFTER = 48 * 3600  # oltre, la reazione resta mancante
 def _read(path):
     if not path.exists():
         return []
-    return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line]
+    rows = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        try:
+            rows.append(json.loads(line))
+        except ValueError:
+            log.warning("riga illeggibile ignorata in %s", path.name)
+    return rows
 
 
 def _append(path, rows):
+    broken = path.exists() and path.stat().st_size and not path.read_bytes().endswith(b"\n")
     with path.open("a", encoding="utf-8") as handle:
+        if broken and rows:
+            handle.write("\n")
         for row in rows:
             handle.write(json.dumps(row, ensure_ascii=False, sort_keys=True) + "\n")
 
@@ -92,10 +101,16 @@ def main():
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO)
     while True:
-        status = cycle(args.root, int(time.time()))
-        log.info("mercati=%s notizie=%s reazioni=%s errori=%s",
-                 {a: m["status"] for a, m in status["markets"].items()},
-                 status["new_news"], status["new_reactions"], status["errors"])
+        try:
+            status = cycle(args.root, int(time.time()))
+        except Exception:
+            if not args.loop:
+                raise
+            log.exception("ciclo fallito, riprovo al prossimo")
+        else:
+            log.info("mercati=%s notizie=%s reazioni=%s errori=%s",
+                     {a: m["status"] for a, m in status["markets"].items()},
+                     status["new_news"], status["new_reactions"], status["errors"])
         if not args.loop:
             return 0 if any(m["status"] == "OK" for m in status["markets"].values()) else 1
         time.sleep(LOOP_SECONDS - time.time() % LOOP_SECONDS + 20)
