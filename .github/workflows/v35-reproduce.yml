@@ -1,0 +1,49 @@
+name: V3.5 - riproduci la V3.4
+
+on:
+  push:
+    branches: [dev/v35]
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q -r requirements.txt pytest
+      - run: python -m pytest -q tests entry_study direction_study shadow_v2 quant_lab
+      - name: Recupera gli archivi originali
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 50545735279 -n regime-inputs -D regime-inputs || echo "regime-inputs non disponibile"
+          gh run download 50547218360 -n brake-inputs -D brake-inputs || echo "brake-inputs non disponibile"
+          gh run download 50548756917 -n selection-inputs -D selection-inputs || echo "selection-inputs non disponibile"
+      - run: |
+          python -m quant_lab.regimes.restore_inputs
+          python -m quant_lab.brake.restore
+          python -m quant_lab.selection.restore
+      - name: Ricalcola la V3.4 e confronta le impronte
+        run: |
+          python -m quant_lab.sizing.study
+          python -m quant_lab.sizing.audit
+          (cd sizing-results && sha256sum --quiet -c ../quant_lab/sizing/evidence/SHA256SUMS)
+          echo "Risultati V3.4 identici agli originali" >> "$GITHUB_STEP_SUMMARY"
+      - name: Conserva i dati di partenza
+        uses: actions/upload-artifact@v4
+        with:
+          name: v34-inputs
+          path: |
+            regime-inputs/
+            brake-inputs/
+            selection-inputs/
+          retention-days: 90
