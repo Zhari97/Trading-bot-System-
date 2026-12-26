@@ -1,6 +1,6 @@
 # V3.5 | Regole di lavoro
 
-Base: tag `v3.4-results`. Prova prospettica V3.4: ramo `study/kraken-v34-forward`, da non toccare.
+Base: ramo `baseline/v3.4-results`. Prova prospettica V3.4: ramo `study/kraken-v34-forward`, da non toccare.
 
 1. Prima di ogni modifica alla strategia scrivere qui ipotesi, regola e criterio di successo, e fare commit.
 2. Una sola modifica per volta, confrontata con la V3.4 con stessi dati, costi, saldi e finestre.
