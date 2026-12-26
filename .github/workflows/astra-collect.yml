@@ -1,0 +1,46 @@
+name: Astra - raccolta
+
+on:
+  schedule:
+    - cron: "11,26,41,56 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: astra-collect
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: astra-data
+          path: data/astra
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q -r requirements.txt
+      - run: python -m unittest astra.test_astra
+      - run: python -m astra.run
+      - name: Salva i dati sul ramo astra-data
+        if: ${{ !cancelled() }}
+        working-directory: data/astra
+        run: |
+          set -eu
+          if [ ! -f status.json ]; then exit 0; fi
+          git add -- *.json *.jsonl
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -q -m "Astra data from run $GITHUB_RUN_ID"
+            git push origin HEAD:refs/heads/astra-data
+          fi
