@@ -20,5 +20,6 @@ e' provvisoria; `--loop` non basta per il 24/7 senza un server che lo riavvii.
 
 ## Raccolta programmata
 
-Il workflow `astra-collect.yml` esegue un ciclo circa ogni 15 minuti e salva i file sul
+Il workflow `astra-collect.yml` parte dopo ogni `Controllo Segnale Crypto` (avviato circa ogni 15
+minuti dall'esterno), con l'orario di GitHub come riserva. Esegue un ciclo e salva i file sul
 ramo `astra-data`. GitHub puo' ritardare o saltare esecuzioni: non e' tempo reale.

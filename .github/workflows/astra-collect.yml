@@ -3,6 +3,10 @@ name: Astra - raccolta
 on:
   schedule:
     - cron: "11,26,41,56 * * * *"
+  workflow_run:
+    workflows: ["Controllo Segnale Crypto"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 concurrency:
