@@ -1,5 +1,5 @@
 {
-  "heartbeat": 1798385526,
+  "heartbeat": 1798386210,
   "markets": {
     "BTC": {
       "status": "OK",
@@ -66,9 +66,7 @@
       }
     }
   },
-  "errors": [
-    "Federal Reserve: HTTPError"
-  ],
+  "errors": [],
   "new_news": 0,
   "new_reactions": 0,
   "real_orders": false
