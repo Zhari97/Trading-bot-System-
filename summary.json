@@ -1,11 +1,11 @@
 {
   "started": "2026-12-19T20:56:35.158153+00:00",
   "version": "2.0",
-  "batches": 856,
-  "matched": 8559,
-  "attempts": 8560,
+  "batches": 857,
+  "matched": 8569,
+  "attempts": 8570,
   "missed_intervals": 3,
-  "last_candle": "2026-12-28T19:15:00+00:00",
+  "last_candle": "2026-12-28T19:30:00+00:00",
   "latest": [
     {
       "pair": "BNBUSD",
@@ -13,8 +13,8 @@
       "reason": "HOUR_DISAGREES",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 2.182,
-      "volume_ratio": 3.4
+      "spread_bps": 1.965,
+      "volume_ratio": 0.44
     },
     {
       "pair": "ETHUSD",
@@ -23,7 +23,7 @@
       "v1": "—",
       "v2": "—",
       "spread_bps": 0.065,
-      "volume_ratio": 2.06
+      "volume_ratio": 1.3
     },
     {
       "pair": "HYPEUSD",
@@ -31,8 +31,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 1.467,
-      "volume_ratio": 0.31
+      "spread_bps": 2.934,
+      "volume_ratio": 0.08
     },
     {
       "pair": "SOLUSD",
@@ -40,17 +40,17 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 1.691,
-      "volume_ratio": 0.63
+      "spread_bps": 1.692,
+      "volume_ratio": 0.33
     },
     {
       "pair": "TRXUSD",
-      "regime": "DOWN",
-      "reason": "HOUR_DISAGREES",
+      "regime": "EXTREME",
+      "reason": "EXTREME",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 1.162,
-      "volume_ratio": 0.92
+      "spread_bps": 1.337,
+      "volume_ratio": 0.42
     },
     {
       "pair": "XBTUSD",
@@ -59,16 +59,16 @@
       "v1": "—",
       "v2": "—",
       "spread_bps": 0.021,
-      "volume_ratio": 0.66
+      "volume_ratio": 0.74
     },
     {
       "pair": "XDGUSD",
       "regime": "DOWN",
-      "reason": "NO_BREAKOUT",
+      "reason": "LOW_VOLUME",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 2.47,
-      "volume_ratio": 0.47
+      "spread_bps": 0.341,
+      "volume_ratio": 0.36
     },
     {
       "pair": "XMRUSD",
@@ -76,8 +76,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 9.861,
-      "volume_ratio": 3.28
+      "spread_bps": 2.528,
+      "volume_ratio": 2.63
     },
     {
       "pair": "XRPUSD",
@@ -85,8 +85,8 @@
       "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 0.131,
-      "volume_ratio": 0.21
+      "spread_bps": 0.132,
+      "volume_ratio": 0.39
     },
     {
       "pair": "ZECUSD",
@@ -94,18 +94,18 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 3.15,
-      "volume_ratio": 1.01
+      "spread_bps": 4.296,
+      "volume_ratio": 1.52
     }
   ],
-  "last_run": 52369195477,
+  "last_run": 52371735541,
   "reasons": {
-    "RANGE": 5327,
-    "HOUR_DISAGREES": 1445,
-    "NO_BREAKOUT": 1392,
-    "EXTREME": 299,
+    "RANGE": 5333,
+    "HOUR_DISAGREES": 1446,
+    "NO_BREAKOUT": 1393,
+    "EXTREME": 300,
     "LOW_TURNOVER": 18,
-    "LOW_VOLUME": 48,
+    "LOW_VOLUME": 49,
     "ACCEPTED": 21,
     "QUOTE_OUTSIDE_ZONE": 3,
     "WIDE_SPREAD": 6
@@ -115,14 +115,14 @@
   },
   "history": {
     "day": "2026-12-28",
-    "hash": "536b825e82382ff7cb81a233427f7cacc6b8b88c3f77d8e2bb964d60539423da"
+    "hash": "6752201d7eb8d483c144eed0935ef72cda1e781fb250fdb4d1b3ca6a2a3c6013"
   },
   "heads": {
     "v1": "1faba6371dacd1259fb148515163b25f3e8ece7daeb7e7104f960872ae961ac4",
     "v2": "c19af2edd22c6329dfb1129fb61c6c7851cf623a0af8b35c884484ea6ef57fa8",
     "directions": "e1b8532957fd626138c290cb84abb7d24eac39c638bb7aa46500c1f93944a592"
   },
-  "as_of": "2026-12-28T19:32:30.341542+00:00",
+  "as_of": "2026-12-28T19:46:45.129950+00:00",
   "source_commit": "9b1d7ee2a9872ada4d6d0d447886410681106af5",
   "build": "9b1d7ee2a9872ada4d6d0d447886410681106af5",
   "accounts": {
