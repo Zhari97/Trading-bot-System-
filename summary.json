@@ -1,11 +1,11 @@
 {
   "started": "2026-12-19T20:56:35.158153+00:00",
   "version": "2.0",
-  "batches": 933,
-  "matched": 9329,
-  "attempts": 9330,
+  "batches": 934,
+  "matched": 9339,
+  "attempts": 9340,
   "missed_intervals": 4,
-  "last_candle": "2026-12-29T14:45:00+00:00",
+  "last_candle": "2026-12-29T15:00:00+00:00",
   "latest": [
     {
       "pair": "BNBUSD",
@@ -13,8 +13,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 2.827,
-      "volume_ratio": 1.96
+      "spread_bps": 4.573,
+      "volume_ratio": 5.18
     },
     {
       "pair": "ETHUSD",
@@ -22,8 +22,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 1.937,
-      "volume_ratio": 2.79
+      "spread_bps": 0.065,
+      "volume_ratio": 2.38
     },
     {
       "pair": "HYPEUSD",
@@ -31,8 +31,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 2.956,
-      "volume_ratio": 0.53
+      "spread_bps": 1.479,
+      "volume_ratio": 0.88
     },
     {
       "pair": "SOLUSD",
@@ -40,8 +40,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 3.353,
-      "volume_ratio": 0.92
+      "spread_bps": 1.68,
+      "volume_ratio": 1.9
     },
     {
       "pair": "TRXUSD",
@@ -49,8 +49,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 0.035,
-      "volume_ratio": 1.25
+      "spread_bps": 1.433,
+      "volume_ratio": 6.09
     },
     {
       "pair": "XBTUSD",
@@ -58,8 +58,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 0.911,
-      "volume_ratio": 2.82
+      "spread_bps": 0.021,
+      "volume_ratio": 4.01
     },
     {
       "pair": "XDGUSD",
@@ -67,8 +67,8 @@
       "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 2.635,
-      "volume_ratio": 0.9
+      "spread_bps": 0.564,
+      "volume_ratio": 3.32
     },
     {
       "pair": "XMRUSD",
@@ -76,8 +76,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 4.281,
-      "volume_ratio": 3.15
+      "spread_bps": 6.064,
+      "volume_ratio": 2.48
     },
     {
       "pair": "XRPUSD",
@@ -85,8 +85,8 @@
       "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 0.93,
-      "volume_ratio": 1.37
+      "spread_bps": 0.133,
+      "volume_ratio": 14.58
     },
     {
       "pair": "ZECUSD",
@@ -94,15 +94,15 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 9.549,
-      "volume_ratio": 16.38
+      "spread_bps": 5.023,
+      "volume_ratio": 6.47
     }
   ],
-  "last_run": 52547410675,
+  "last_run": 52550160125,
   "reasons": {
-    "RANGE": 5899,
+    "RANGE": 5907,
     "HOUR_DISAGREES": 1551,
-    "NO_BREAKOUT": 1461,
+    "NO_BREAKOUT": 1463,
     "EXTREME": 314,
     "LOW_TURNOVER": 20,
     "LOW_VOLUME": 52,
@@ -115,14 +115,14 @@
   },
   "history": {
     "day": "2026-12-29",
-    "hash": "1baba09c8867ec5d6f074fe193144c37a5652da4303438512ee66b1dc06e0530"
+    "hash": "21f33a376eacd642f171236d84c334be6c2df201fe5e9574ee4dc286edc4d81f"
   },
   "heads": {
     "v1": "6fa822d74f74f406fff1d866d700baf21816e3f63cce568ad16a78bedae5af7d",
     "v2": "677fea61d78f872f719024ccdbead60fcf737fe06eb688e207708fbb17661449",
-    "directions": "a7c00161f76c9a1164b996001311ac377e86809011b6f17bacea5181ce192c7d"
+    "directions": "f0b7b64841201a0d2dbdeffa3ea74a1d8ad887093743701c48a8f386350a1250"
   },
-  "as_of": "2026-12-29T15:02:52.359116+00:00",
+  "as_of": "2026-12-29T15:17:25.557930+00:00",
   "source_commit": "9b1d7ee2a9872ada4d6d0d447886410681106af5",
   "build": "9b1d7ee2a9872ada4d6d0d447886410681106af5",
   "accounts": {
@@ -179,11 +179,10 @@
     "v2": {
       "counts": {
         "MISS": 12,
-        "HIT": 10,
-        "PENDING": 1
+        "HIT": 11
       },
-      "evaluated": 22,
-      "accuracy_pct": 45.45454545454545
+      "evaluated": 23,
+      "accuracy_pct": 47.82608695652174
     }
   },
   "difference_pp": 0.0002405999999999242,
