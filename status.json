@@ -1,14 +1,14 @@
 {
-  "heartbeat": 1798638383,
+  "heartbeat": 1798639347,
   "markets": {
     "BTC": {
       "status": "OK",
       "last": {
-        "ts": 1798637400,
-        "open": 48543.8,
-        "high": 48656.21,
-        "low": 48535.4,
-        "close": 48655.04,
+        "ts": 1798638300,
+        "open": 48655.04,
+        "high": 48774.1,
+        "low": 48642.8,
+        "close": 48760.0,
         "sources": [
           "binance",
           "coinbase",
@@ -20,11 +20,11 @@
     "ETH": {
       "status": "OK",
       "last": {
-        "ts": 1798637400,
-        "open": 1572.77,
-        "high": 1575.84,
-        "low": 1572.36,
-        "close": 1575.6,
+        "ts": 1798638300,
+        "open": 1575.8,
+        "high": 1579.9,
+        "low": 1575.8,
+        "close": 1579.04,
         "sources": [
           "binance",
           "coinbase",
@@ -36,11 +36,11 @@
     "SOL": {
       "status": "OK",
       "last": {
-        "ts": 1798637400,
-        "open": 60.16,
-        "high": 60.27,
-        "low": 60.13,
-        "close": 60.25,
+        "ts": 1798638300,
+        "open": 60.27,
+        "high": 60.38,
+        "low": 60.27,
+        "close": 60.37,
         "sources": [
           "binance",
           "coinbase",
@@ -52,11 +52,11 @@
     "XRP": {
       "status": "OK",
       "last": {
-        "ts": 1798637400,
-        "open": 0.7535,
-        "high": 0.7543,
-        "low": 0.75312,
-        "close": 0.7542,
+        "ts": 1798638300,
+        "open": 0.7542,
+        "high": 0.7551,
+        "low": 0.754,
+        "close": 0.75463,
         "sources": [
           "binance",
           "coinbase",
@@ -67,7 +67,7 @@
     }
   },
   "errors": [],
-  "new_news": 0,
+  "new_news": 1,
   "new_reactions": 0,
   "real_orders": false
 }
