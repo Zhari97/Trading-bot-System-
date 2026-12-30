@@ -1,11 +1,11 @@
 {
   "started": "2026-12-19T20:56:35.158153+00:00",
   "version": "2.0",
-  "batches": 997,
-  "matched": 9969,
-  "attempts": 9970,
+  "batches": 998,
+  "matched": 9979,
+  "attempts": 9980,
   "missed_intervals": 4,
-  "last_candle": "2026-12-30T06:45:00+00:00",
+  "last_candle": "2026-12-30T07:00:00+00:00",
   "latest": [
     {
       "pair": "BNBUSD",
@@ -13,8 +13,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 2.621,
-      "volume_ratio": 1.61
+      "spread_bps": 2.62,
+      "volume_ratio": 0.23
     },
     {
       "pair": "ETHUSD",
@@ -22,8 +22,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 1.021,
-      "volume_ratio": 1.18
+      "spread_bps": 1.784,
+      "volume_ratio": 0.49
     },
     {
       "pair": "HYPEUSD",
@@ -31,8 +31,8 @@
       "reason": "HOUR_DISAGREES",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 3.058,
-      "volume_ratio": 0.63
+      "spread_bps": 1.532,
+      "volume_ratio": 1.12
     },
     {
       "pair": "SOLUSD",
@@ -40,8 +40,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 1.671,
-      "volume_ratio": 0.72
+      "spread_bps": 1.667,
+      "volume_ratio": 1.47
     },
     {
       "pair": "TRXUSD",
@@ -49,8 +49,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 1.294,
-      "volume_ratio": 0.54
+      "spread_bps": 1.015,
+      "volume_ratio": 16.79
     },
     {
       "pair": "XBTUSD",
@@ -59,7 +59,7 @@
       "v1": "—",
       "v2": "—",
       "spread_bps": 0.021,
-      "volume_ratio": 0.88
+      "volume_ratio": 0.31
     },
     {
       "pair": "XDGUSD",
@@ -67,8 +67,8 @@
       "reason": "HOUR_DISAGREES",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 0.582,
-      "volume_ratio": 0.29
+      "spread_bps": 0.065,
+      "volume_ratio": 0.1
     },
     {
       "pair": "XMRUSD",
@@ -76,8 +76,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 23.93,
-      "volume_ratio": 1.72
+      "spread_bps": 0.253,
+      "volume_ratio": 2.07
     },
     {
       "pair": "XRPUSD",
@@ -85,8 +85,8 @@
       "reason": "HOUR_DISAGREES",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 0.929,
-      "volume_ratio": 0.36
+      "spread_bps": 0.928,
+      "volume_ratio": 0.26
     },
     {
       "pair": "ZECUSD",
@@ -94,15 +94,15 @@
       "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 2.89,
-      "volume_ratio": 0.87
+      "spread_bps": 4.382,
+      "volume_ratio": 0.73
     }
   ],
-  "last_run": 52699335081,
+  "last_run": 52701416509,
   "reasons": {
-    "RANGE": 6210,
-    "HOUR_DISAGREES": 1653,
-    "NO_BREAKOUT": 1657,
+    "RANGE": 6216,
+    "HOUR_DISAGREES": 1656,
+    "NO_BREAKOUT": 1658,
     "EXTREME": 339,
     "LOW_TURNOVER": 22,
     "LOW_VOLUME": 56,
@@ -115,14 +115,14 @@
   },
   "history": {
     "day": "2026-12-30",
-    "hash": "ff341959145ba65ff87b5f1c5a193895b69a4a4751832727f8f3c4245af2f139"
+    "hash": "2527e0972fe58eb07b66ff2c675e3485c30fc83e85854a8dfc4810304a3e7f7b"
   },
   "heads": {
     "v1": "f59e90b8b1df6c94eda9d11ce25cbbd6afa1167935ce882e8ce5b8d52bb313d4",
     "v2": "677fea61d78f872f719024ccdbead60fcf737fe06eb688e207708fbb17661449",
-    "directions": "5999ad39e800f7c1f134a6e41f1f7bcbd43cf5bf11d115a7219ff185393cf59d"
+    "directions": "1d700774a14a90d0f2a83fdab7261f28fc0a95209721aa503c8659c7574a90f5"
   },
-  "as_of": "2026-12-30T07:02:29.199046+00:00",
+  "as_of": "2026-12-30T07:17:11.572395+00:00",
   "source_commit": "9b1d7ee2a9872ada4d6d0d447886410681106af5",
   "build": "9b1d7ee2a9872ada4d6d0d447886410681106af5",
   "accounts": {
@@ -169,12 +169,11 @@
   "four_hours": {
     "v1": {
       "counts": {
-        "HIT": 24,
-        "MISS": 22,
-        "PENDING": 1
+        "HIT": 25,
+        "MISS": 22
       },
-      "evaluated": 46,
-      "accuracy_pct": 52.17391304347826
+      "evaluated": 47,
+      "accuracy_pct": 53.191489361702125
     },
     "v2": {
       "counts": {
