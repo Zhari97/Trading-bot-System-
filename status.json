@@ -1,5 +1,5 @@
 {
-  "heartbeat": 1798716711,
+  "heartbeat": 1798716742,
   "markets": {
     "BTC": {
       "status": "OK",
@@ -40,7 +40,7 @@
         "open": 60.92,
         "high": 61.02,
         "low": 60.87,
-        "close": 60.97,
+        "close": 60.96,
         "sources": [
           "binance",
           "coinbase",
@@ -56,7 +56,7 @@
         "open": 0.7589,
         "high": 0.75961,
         "low": 0.75747,
-        "close": 0.7576,
+        "close": 0.7577,
         "sources": [
           "binance",
           "coinbase",
@@ -68,6 +68,6 @@
   },
   "errors": [],
   "new_news": 0,
-  "new_reactions": 5,
+  "new_reactions": 0,
   "real_orders": false
 }
