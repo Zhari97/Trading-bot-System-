@@ -1,11 +1,11 @@
 {
   "started": "2026-12-19T20:56:35.158153+00:00",
   "version": "2.0",
-  "batches": 1069,
-  "matched": 10689,
-  "attempts": 10690,
+  "batches": 1070,
+  "matched": 10699,
+  "attempts": 10700,
   "missed_intervals": 4,
-  "last_candle": "2026-12-31T00:45:00+00:00",
+  "last_candle": "2026-12-31T01:00:00+00:00",
   "latest": [
     {
       "pair": "BNBUSD",
@@ -13,8 +13,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 7.179,
-      "volume_ratio": 1.11
+      "spread_bps": 3.164,
+      "volume_ratio": 2.46
     },
     {
       "pair": "ETHUSD",
@@ -22,8 +22,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 3.82,
-      "volume_ratio": 20.01
+      "spread_bps": 2.488,
+      "volume_ratio": 14.07
     },
     {
       "pair": "HYPEUSD",
@@ -31,8 +31,8 @@
       "reason": "HOUR_DISAGREES",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 4.404,
-      "volume_ratio": 1.52
+      "spread_bps": 5.868,
+      "volume_ratio": 6.06
     },
     {
       "pair": "SOLUSD",
@@ -40,26 +40,26 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 4.85,
-      "volume_ratio": 1.08
+      "spread_bps": 1.621,
+      "volume_ratio": 8.34
     },
     {
       "pair": "TRXUSD",
       "regime": "RANGE",
       "reason": "RANGE",
-      "v1": "—",
+      "v1": "LONG",
       "v2": "—",
-      "spread_bps": 2.091,
-      "volume_ratio": 3.86
+      "spread_bps": 1.811,
+      "volume_ratio": 3.16
     },
     {
       "pair": "XBTUSD",
-      "regime": "RANGE",
-      "reason": "RANGE",
+      "regime": "EXTREME",
+      "reason": "EXTREME",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 3.092,
-      "volume_ratio": 2.32
+      "spread_bps": 0.019,
+      "volume_ratio": 4.1
     },
     {
       "pair": "XDGUSD",
@@ -67,8 +67,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 6.956,
-      "volume_ratio": 0.66
+      "spread_bps": 1.996,
+      "volume_ratio": 13.13
     },
     {
       "pair": "XMRUSD",
@@ -76,8 +76,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 8.498,
-      "volume_ratio": 0.88
+      "spread_bps": 5.983,
+      "volume_ratio": 4.55
     },
     {
       "pair": "XRPUSD",
@@ -85,25 +85,25 @@
       "reason": "HOUR_DISAGREES",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 5.824,
-      "volume_ratio": 2.24
+      "spread_bps": 0.129,
+      "volume_ratio": 7.43
     },
     {
       "pair": "ZECUSD",
-      "regime": "EXTREME",
-      "reason": "EXTREME",
+      "regime": "UP",
+      "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 17.098,
-      "volume_ratio": 5.36
+      "spread_bps": 10.192,
+      "volume_ratio": 5.14
     }
   ],
-  "last_run": 52875148672,
+  "last_run": 52877131409,
   "reasons": {
-    "RANGE": 6720,
-    "HOUR_DISAGREES": 1725,
-    "NO_BREAKOUT": 1760,
-    "EXTREME": 372,
+    "RANGE": 6726,
+    "HOUR_DISAGREES": 1727,
+    "NO_BREAKOUT": 1761,
+    "EXTREME": 373,
     "LOW_TURNOVER": 22,
     "LOW_VOLUME": 58,
     "ACCEPTED": 23,
@@ -115,14 +115,14 @@
   },
   "history": {
     "day": "2026-12-31",
-    "hash": "de1c99b4c410e3132e2f4aaeb87044c6acc01cd6b7bda951fb2019b59187c792"
+    "hash": "f8842047dd4c07ec37b48a8a072456e16c5b93031bb64d61877ff0cb716ff461"
   },
   "heads": {
-    "v1": "efefe05ef3c9b26b1a5208db75d21b9360fa61ffe767585a203959a02a9ce168",
+    "v1": "434e041cd35fbc6e83ae97645d16c69c669b585f4cd7ef1e42186553282b53df",
     "v2": "677fea61d78f872f719024ccdbead60fcf737fe06eb688e207708fbb17661449",
     "directions": "7db9b72ff278266e22897360ef052ab4ca914962d1617c37254b011037db1aa0"
   },
-  "as_of": "2026-12-31T01:02:25.842823+00:00",
+  "as_of": "2026-12-31T01:16:55.539017+00:00",
   "source_commit": "9b1d7ee2a9872ada4d6d0d447886410681106af5",
   "build": "9b1d7ee2a9872ada4d6d0d447886410681106af5",
   "accounts": {
@@ -132,7 +132,7 @@
       "net_eur": -15.161788,
       "costs_eur": 11.173695,
       "cost_pct": 0.9000000000000001,
-      "plans": 48,
+      "plans": 49,
       "closed": 25,
       "wins": 2,
       "win_rate_pct": 8.0,
@@ -143,7 +143,8 @@
         "NO_FILL": 14,
         "TIMEOUT": 4,
         "SKIPPED": 8,
-        "OPEN": 1
+        "OPEN": 1,
+        "PENDING": 1
       },
       "return_pct": -1.5161787999999998
     },
@@ -171,7 +172,8 @@
     "v1": {
       "counts": {
         "HIT": 26,
-        "MISS": 22
+        "MISS": 22,
+        "PENDING": 1
       },
       "evaluated": 48,
       "accuracy_pct": 54.166666666666664
