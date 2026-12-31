@@ -1,5 +1,5 @@
 {
-  "heartbeat": 1798742770,
+  "heartbeat": 1798743486,
   "markets": {
     "BTC": {
       "status": "OK",
@@ -68,6 +68,6 @@
   },
   "errors": [],
   "new_news": 0,
-  "new_reactions": 1,
+  "new_reactions": 0,
   "real_orders": false
 }
