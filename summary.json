@@ -1,11 +1,11 @@
 {
   "started": "2026-12-19T20:56:35.158153+00:00",
   "version": "2.0",
-  "batches": 1115,
-  "matched": 11149,
-  "attempts": 11150,
+  "batches": 1116,
+  "matched": 11159,
+  "attempts": 11160,
   "missed_intervals": 4,
-  "last_candle": "2026-12-31T12:15:00+00:00",
+  "last_candle": "2026-12-31T12:30:00+00:00",
   "latest": [
     {
       "pair": "BNBUSD",
@@ -13,8 +13,8 @@
       "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 3.375,
-      "volume_ratio": 4.52
+      "spread_bps": 1.896,
+      "volume_ratio": 0.41
     },
     {
       "pair": "ETHUSD",
@@ -22,8 +22,8 @@
       "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 1.345,
-      "volume_ratio": 0.84
+      "spread_bps": 0.976,
+      "volume_ratio": 0.78
     },
     {
       "pair": "HYPEUSD",
@@ -31,17 +31,17 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 2.806,
-      "volume_ratio": 1.47
+      "spread_bps": 2.789,
+      "volume_ratio": 0.73
     },
     {
       "pair": "SOLUSD",
-      "regime": "UP",
-      "reason": "QUOTE_OUTSIDE_ZONE",
+      "regime": "EXTREME",
+      "reason": "EXTREME",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 3.237,
-      "volume_ratio": 2.59
+      "spread_bps": 1.605,
+      "volume_ratio": 10.71
     },
     {
       "pair": "TRXUSD",
@@ -49,8 +49,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 0.035,
-      "volume_ratio": 0.44
+      "spread_bps": 1.539,
+      "volume_ratio": 3.08
     },
     {
       "pair": "XBTUSD",
@@ -59,7 +59,7 @@
       "v1": "—",
       "v2": "—",
       "spread_bps": 0.02,
-      "volume_ratio": 1.25
+      "volume_ratio": 0.68
     },
     {
       "pair": "XDGUSD",
@@ -67,8 +67,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 0.439,
-      "volume_ratio": 0.68
+      "spread_bps": 1.999,
+      "volume_ratio": 2.1
     },
     {
       "pair": "XMRUSD",
@@ -76,8 +76,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 0.252,
-      "volume_ratio": 0.82
+      "spread_bps": 7.031,
+      "volume_ratio": 1.81
     },
     {
       "pair": "XRPUSD",
@@ -85,8 +85,8 @@
       "reason": "RANGE",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 0.132,
-      "volume_ratio": 1.32
+      "spread_bps": 0.131,
+      "volume_ratio": 1.23
     },
     {
       "pair": "ZECUSD",
@@ -94,16 +94,16 @@
       "reason": "NO_BREAKOUT",
       "v1": "—",
       "v2": "—",
-      "spread_bps": 4.477,
-      "volume_ratio": 1.68
+      "spread_bps": 4.744,
+      "volume_ratio": 0.76
     }
   ],
-  "last_run": 52965005021,
+  "last_run": 52967075380,
   "reasons": {
-    "RANGE": 7017,
+    "RANGE": 7022,
     "HOUR_DISAGREES": 1770,
-    "NO_BREAKOUT": 1870,
-    "EXTREME": 377,
+    "NO_BREAKOUT": 1874,
+    "EXTREME": 378,
     "LOW_TURNOVER": 22,
     "LOW_VOLUME": 60,
     "ACCEPTED": 23,
@@ -115,14 +115,14 @@
   },
   "history": {
     "day": "2026-12-31",
-    "hash": "805b1f8ef0afcc3da78f3a1b563382a34d21bfaa39faf3e444227c48fc7580b5"
+    "hash": "908245af1f18f12e4d401cc39e1b9394426c7987991fe1a69ad148f158de2b0e"
   },
   "heads": {
     "v1": "6a03271324001f641183b1f2e59cd0ed2b7f0dec98c1e4f78a3f3811a4e9294f",
     "v2": "677fea61d78f872f719024ccdbead60fcf737fe06eb688e207708fbb17661449",
-    "directions": "4bdbabaa7e2da30a54475f9a0cff4b1e4cb5244cc8314d1de71e585b0db233c6"
+    "directions": "ebd5b432e83b7bb691b2f29443016a26892546e98fc138f4269b401f13b2afb8"
   },
-  "as_of": "2026-12-31T12:32:39.055585+00:00",
+  "as_of": "2026-12-31T12:46:43.155706+00:00",
   "source_commit": "9b1d7ee2a9872ada4d6d0d447886410681106af5",
   "build": "9b1d7ee2a9872ada4d6d0d447886410681106af5",
   "accounts": {
@@ -171,11 +171,11 @@
     "v1": {
       "counts": {
         "HIT": 26,
-        "MISS": 23,
-        "PENDING": 2
+        "MISS": 24,
+        "PENDING": 1
       },
-      "evaluated": 49,
-      "accuracy_pct": 53.06122448979592
+      "evaluated": 50,
+      "accuracy_pct": 52.0
     },
     "v2": {
       "counts": {
