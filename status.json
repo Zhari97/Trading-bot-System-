@@ -1,5 +1,5 @@
 {
-  "heartbeat": 1798762608,
+  "heartbeat": 1798762628,
   "markets": {
     "BTC": {
       "status": "OK",
@@ -66,9 +66,7 @@
       }
     }
   },
-  "errors": [
-    "CoinDesk: HTTPError"
-  ],
+  "errors": [],
   "new_news": 0,
   "new_reactions": 0,
   "real_orders": false
