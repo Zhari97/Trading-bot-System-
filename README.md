@@ -4,9 +4,9 @@
 
 Avvio comune il 2026-12-19 20:56:35 UTC. Il conto storico della V1 resta separato.
 
-Aggiornamento del 2027-01-02 04:16:44 UTC. [Scansione originale](https://github.com/Zhari97/Trading-bot-System-/actions/runs/53246919634) · [Regole e limiti](https://github.com/Zhari97/Trading-bot-System-/tree/main/shadow_v2)
+Aggiornamento del 2027-01-02 04:32:09 UTC. [Scansione originale](https://github.com/Zhari97/Trading-bot-System-/actions/runs/53248487218) · [Regole e limiti](https://github.com/Zhari97/Trading-bot-System-/tree/main/shadow_v2)
 
-Scansioni registrate **1274** · Coppie confrontate **12732** su 12733 valutazioni · Intervalli mancanti tra scansioni **4**.
+Scansioni registrate **1275** · Coppie confrontate **12742** su 12743 valutazioni · Intervalli mancanti tra scansioni **4**.
 
 | Strategia | Saldo | Netto | Costi | Piani | Chiuse | Aperte | Calo massimo | Direzione a 4 ore |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -19,23 +19,23 @@ Raccolta in corso. Primo riesame dopo almeno 30 giorni e 100 chiusure per ciascu
 
 | Coppia | Regime V2 | V1 | V2 | Motivo V2 | Volume relativo | Spread in punti base |
 | --- | --- | --- | --- | --- | ---: | ---: |
-| BNBUSD | DOWN | — | — | Rottura non confermata | 0,52× | 2,23 |
-| ETHUSD | RANGE | — | — | Tendenza debole | 0,24× | 0,78 |
-| HYPEUSD | RANGE | — | — | Tendenza debole | 0,07× | 2,90 |
-| SOLUSD | RANGE | — | — | Tendenza debole | 0,28× | 1,73 |
-| TRXUSD | RANGE | — | — | Tendenza debole | 0,92× | 1,73 |
-| XBTUSD | DOWN | — | — | Rottura non confermata | 0,75× | 0,02 |
-| XDGUSD | DOWN | — | — | Rottura non confermata | 0,30× | 0,78 |
-| XMRUSD | RANGE | — | — | Tendenza debole | 0,61× | 7,81 |
-| XRPUSD | DOWN | — | — | Rottura non confermata | 0,40× | 1,11 |
-| ZECUSD | RANGE | — | — | Tendenza debole | 0,59× | 0,42 |
+| BNBUSD | DOWN | — | — | Rottura non confermata | 1,24× | 3,80 |
+| ETHUSD | RANGE | — | — | Tendenza debole | 0,25× | 0,07 |
+| HYPEUSD | RANGE | — | — | Tendenza debole | 0,61× | 2,91 |
+| SOLUSD | RANGE | — | — | Tendenza debole | 0,15× | 1,73 |
+| TRXUSD | RANGE | — | — | Tendenza debole | 0,54× | 0,71 |
+| XBTUSD | DOWN | — | — | Rottura non confermata | 0,57× | 0,02 |
+| XDGUSD | DOWN | — | — | Rottura non confermata | 0,35× | 0,78 |
+| XMRUSD | RANGE | — | — | Tendenza debole | 0,19× | 7,56 |
+| XRPUSD | DOWN | — | — | Rottura non confermata | 0,48× | 0,14 |
+| ZECUSD | RANGE | — | — | Tendenza debole | 0,88× | 7,00 |
 
 ## Esiti delle valutazioni V2 dall'avvio
 
 | Primo filtro determinante | Valutazioni |
 | --- | ---: |
-| Tendenza debole | 8145 |
-| Rottura non confermata | 2045 |
+| Tendenza debole | 8151 |
+| Rottura non confermata | 2049 |
 | Manca conferma a 1 ora | 1967 |
 | Volatilità elevata | 449 |
 | Volume insufficiente | 66 |
